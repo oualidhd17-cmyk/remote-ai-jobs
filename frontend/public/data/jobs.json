@@ -1,5 +1,141 @@
 [
   {
+    "id": "senior-product-manager-offers-loyalty-partnerships-hopper-canada-remoteok-1138234",
+    "slug": "senior-product-manager-offers-loyalty-partnerships-hopper-canada-remoteok-1138234",
+    "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+    "seo_title": "Remote Senior Product Manager, Offers & Loyalty Partnerships Job in Canada | Machine Learning Jobs",
+    "seo_description": "Apply for a remote Senior Product Manager, Offers & Loyalty Partnerships job at Hopper in Canada. Explore RAG, product and remote AI jobs.",
+    "company": {
+      "name": "Hopper",
+      "slug": "hopper",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Canada",
+    "city": null,
+    "location": "Canada Only",
+    "location_label": "Remote - Canada",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": 299000,
+    "salary_max": 380000,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "product"
+    ],
+    "category": "Machine Learning",
+    "description_summary": "About the Role As a Senior Product Manager, Offers & Loyalty Partnerships, you will own a high-visibility offers and loyalty product area that we build and run with large financial-institution partners, setting the product direction, running the roadmap and...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-offers-loyalty-partnerships-hopper-1138234",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138234",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 100,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+      "description": "About the Role As a Senior Product Manager, Offers & Loyalty Partnerships, you will own a high-visibility offers and loyalty product area that we build and run with large financial-institution partners, setting the product direction, running the roadmap and...",
+      "datePosted": "2026-11-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Hopper"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138234",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "Canada"
+      },
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 299000,
+          "maxValue": 380000,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-usa-remoteok-1138233",
+    "slug": "threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-usa-remoteok-1138233",
+    "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+    "seo_title": "Remote Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote Threat Intelligence Analyst, Crypto (Transnational Crime Organizations) job at TRM Labs in USA. Explore LLM, RAG, AWS, programming and...",
+    "company": {
+      "name": "TRM Labs",
+      "slug": "trm-labs",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": 85770,
+    "salary_max": 168333,
+    "salary_currency": "USD",
+    "skills": [
+      "LLM",
+      "RAG",
+      "AWS",
+      "programming"
+    ],
+    "category": "Data Science",
+    "description_summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-threat-intelligence-analyst-crypto-transnational-crime-organizations-trm-labs-1138233",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138233",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 100,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Threat Intelligence Analyst, Crypto (Transnational Crime Organizations)",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures...",
+      "datePosted": "2026-11-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "TRM Labs"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138233",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      },
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 85770,
+          "maxValue": 168333,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "data-center-controls-engineer-anthropic-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-anthropic-data-center-controls-engineer",
     "slug": "data-center-controls-engineer-anthropic-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-anthropic-data-center-controls-engineer",
     "title": "Data Center Controls Engineer",
@@ -219,6 +355,468 @@
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/hr-a-la-carte-senior-word-press-woocommerce-engineer",
       "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-research-director-customer-success-nielseniq-usa-remoteok-1138245",
+    "slug": "senior-research-director-customer-success-nielseniq-usa-remoteok-1138245",
+    "title": "Senior Research Director, Customer Success",
+    "seo_title": "Remote Senior Research Director, Customer Success Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Senior Research Director, Customer Success job at NielsenIQ in USA. Explore AWS, customer support and remote AI jobs.",
+    "company": {
+      "name": "NielsenIQ",
+      "slug": "nielseniq",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "AWS",
+      "customer support"
+    ],
+    "category": "Robotics",
+    "description_summary": "Company Description This aÂ REMOTEÂ position for candidates currently based in the United States. Candidates must be physically located in the US to be considered.Â Â Job Description NIQ isÂ seekingÂ a dynamic and visionary Senior Research Director of...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-research-director-customer-success-nielseniq-1138245",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138245",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Research Director, Customer Success",
+      "description": "Company Description This aÂ REMOTEÂ position for candidates currently based in the United States. Candidates must be physically located in the US to be considered.Â Â Job Description NIQ isÂ seekingÂ a dynamic and visionary Senior Research Director of...",
+      "datePosted": "2026-11-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "NielsenIQ"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138245",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "commercial-counsel-germany-elevenlabs-worldwide-remoteok-1138243",
+    "slug": "commercial-counsel-germany-elevenlabs-worldwide-remoteok-1138243",
+    "title": "Commercial Counsel - Germany",
+    "seo_title": "Remote Commercial Counsel - Germany Job | Data Science Jobs",
+    "seo_description": "Apply for a remote Commercial Counsel - Germany job at ElevenLabs in Worldwide. Explore RAG, other and remote AI jobs.",
+    "company": {
+      "name": "ElevenLabs",
+      "slug": "elevenlabs",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Europe",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "other"
+    ],
+    "category": "Data Science",
+    "description_summary": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-commercial-counsel-germany-elevenlabs-1138243",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138243",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Commercial Counsel - Germany",
+      "description": "About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from...",
+      "datePosted": "2026-11-28",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "ElevenLabs"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138243",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "talent-operations-specialist-trm-labs-usa-remoteok-1138242",
+    "slug": "talent-operations-specialist-trm-labs-usa-remoteok-1138242",
+    "title": "Talent Operations Specialist",
+    "seo_title": "Remote Talent Operations Specialist Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote Talent Operations Specialist job at TRM Labs in USA. Explore RAG, AWS, exec and remote AI jobs.",
+    "company": {
+      "name": "TRM Labs",
+      "slug": "trm-labs",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "exec"
+    ],
+    "category": "Data Science",
+    "description_summary": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-talent-operations-specialist-trm-labs-1138242",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138242",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Talent Operations Specialist",
+      "description": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures...",
+      "datePosted": "2026-11-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "TRM Labs"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138242",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "logistics-analyst-vultr-usa-remoteok-1138240",
+    "slug": "logistics-analyst-vultr-usa-remoteok-1138240",
+    "title": "Logistics Analyst",
+    "seo_title": "Remote Logistics Analyst Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Logistics Analyst job at Vultr in USA. Explore RAG, AWS, other and remote AI jobs.",
+    "company": {
+      "name": "Vultr",
+      "slug": "vultr",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "other"
+    ],
+    "category": "Robotics",
+    "description_summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-logistics-analyst-vultr-1138240",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138240",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Logistics Analyst",
+      "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of...",
+      "datePosted": "2026-11-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Vultr"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138240",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-software-engineer-cloud-networking-vultr-usa-remoteok-1138239",
+    "slug": "senior-software-engineer-cloud-networking-vultr-usa-remoteok-1138239",
+    "title": "Senior Software Engineer, Cloud Networking",
+    "seo_title": "Remote Senior Software Engineer, Cloud Networking Job in USA | MLOps Jobs",
+    "seo_description": "Apply for a remote Senior Software Engineer, Cloud Networking job at Vultr in USA. Explore SQL, RAG, Kubernetes, AWS and remote AI jobs.",
+    "company": {
+      "name": "Vultr",
+      "slug": "vultr",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "SQL",
+      "RAG",
+      "Kubernetes",
+      "AWS",
+      "devops"
+    ],
+    "category": "MLOps",
+    "description_summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138239",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Software Engineer, Cloud Networking",
+      "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of...",
+      "datePosted": "2026-11-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Vultr"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138239",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-usa-remoteok-1138238",
+    "slug": "senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-usa-remoteok-1138238",
+    "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote",
+    "seo_title": "Remote Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote job at Truelogic Software in USA. Explore SQL,...",
+    "company": {
+      "name": "Truelogic Software",
+      "slug": "truelogic-software",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "Latin America",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "SQL",
+      "RAG",
+      "exec"
+    ],
+    "category": "Robotics",
+    "description_summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138238",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to...",
+      "datePosted": "2026-11-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Truelogic Software"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138238",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-data-engineer-real-estate-truelogic-software-usa-remoteok-1138237",
+    "slug": "senior-data-engineer-real-estate-truelogic-software-usa-remoteok-1138237",
+    "title": "Senior Data Engineer - Real Estate",
+    "seo_title": "Remote Senior Data Engineer - Real Estate Job in USA | MLOps Jobs",
+    "seo_description": "Apply for a remote Senior Data Engineer - Real Estate job at Truelogic Software in USA. Explore Python, SQL, RAG, exec and remote AI jobs.",
+    "company": {
+      "name": "Truelogic Software",
+      "slug": "truelogic-software",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "Latin America",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "RAG",
+      "exec"
+    ],
+    "category": "MLOps",
+    "description_summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138237",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Data Engineer - Real Estate",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to...",
+      "datePosted": "2026-11-28",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Truelogic Software"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138237",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-data-engineer-real-estate-brazil-truelogic-software-usa-remoteok-1138236",
+    "slug": "senior-data-engineer-real-estate-brazil-truelogic-software-usa-remoteok-1138236",
+    "title": "Senior Data Engineer - Real Estate - Brazil",
+    "seo_title": "Remote Senior Data Engineer - Real Estate - Brazil Job in USA | MLOps Jobs",
+    "seo_description": "Apply for a remote Senior Data Engineer - Real Estate - Brazil job at Truelogic Software in USA. Explore Python, SQL, RAG, exec and remote AI jobs.",
+    "company": {
+      "name": "Truelogic Software",
+      "slug": "truelogic-software",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "Latin America",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "RAG",
+      "exec"
+    ],
+    "category": "MLOps",
+    "description_summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138236",
+    "published_at": "2026-11-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Data Engineer - Real Estate - Brazil",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to...",
+      "datePosted": "2026-11-28",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Truelogic Software"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138236",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
     },
     "ai_relevant": true
   },
@@ -712,60 +1310,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/clover-health-lead-medical-director-utilization-management",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "commercial-account-executive-named-west-gitlab-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gitlab-commercial-account-executive-named-west",
-    "slug": "commercial-account-executive-named-west-gitlab-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gitlab-commercial-account-executive-named-west",
-    "title": "Commercial Account Executive, Named - West",
-    "seo_title": "Remote Commercial Account Executive, Named - West Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Commercial Account Executive, Named - West job at GitLab in Worldwide. Explore RAG, Sales and Marketing, Remote and remote AI jobs.",
-    "company": {
-      "name": "GitLab",
-      "slug": "gitlab",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Sales and Marketing",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-commercial-account-executive-named-west",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/gitlab-commercial-account-executive-named-west",
-    "published_at": "2026-11-28",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Commercial Account Executive, Named - West",
-      "description": "Headquarters: Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital...",
-      "datePosted": "2026-11-28",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "GitLab"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-commercial-account-executive-named-west",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -2375,61 +2919,6 @@
     "ai_relevant": true
   },
   {
-    "id": "staff-technical-program-manager-r14286-oportun-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-oportun-staff-technical-program-manager-r14286",
-    "slug": "staff-technical-program-manager-r14286-oportun-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-oportun-staff-technical-program-manager-r14286",
-    "title": "Staff Technical Program Manager (R14286)",
-    "seo_title": "Remote Staff Technical Program Manager (R14286) Job | Data Science Jobs",
-    "seo_description": "Apply for a remote Staff Technical Program Manager (R14286) job at Oportun in Worldwide. Explore RAG, AWS, Full-Stack Programming, Remote and remote AI...",
-    "company": {
-      "name": "Oportun",
-      "slug": "oportun",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "Full-Stack Programming",
-      "Remote"
-    ],
-    "category": "Data Science",
-    "description_summary": "Headquarters: Remote - US Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286",
-    "published_at": "2026-11-28",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Staff Technical Program Manager (R14286)",
-      "description": "Headquarters: Remote - US Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the...",
-      "datePosted": "2026-11-28",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Oportun"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "director-professional-services-consulting-zscaler-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-zscaler-director-professional-services-consultin",
     "slug": "director-professional-services-consulting-zscaler-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-zscaler-director-professional-services-consultin",
     "title": "Director, Professional Services & Consulting",
@@ -3400,6 +3889,72 @@
     "ai_relevant": true
   },
   {
+    "id": "data-scientist-enterprise-analytics-gitlab-uk-remoteok-1138232",
+    "slug": "data-scientist-enterprise-analytics-gitlab-uk-remoteok-1138232",
+    "title": "Data Scientist, Enterprise Analytics",
+    "seo_title": "Remote Data Scientist, Enterprise Analytics Job in UK | Machine Learning Jobs",
+    "seo_description": "Apply for a remote Data Scientist, Enterprise Analytics job at GitLab in UK. Explore Python, SQL, Machine Learning, Scikit-learn and remote AI jobs.",
+    "company": {
+      "name": "GitLab",
+      "slug": "gitlab",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "Remote - UK",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "MLOps",
+      "MLflow",
+      "Tableau",
+      "Statistics",
+      "programming"
+    ],
+    "category": "Machine Learning",
+    "description_summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-data-scientist-enterprise-analytics-gitlab-1138232",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138232",
+    "published_at": "2026-11-27",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Data Scientist, Enterprise Analytics",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million...",
+      "datePosted": "2026-11-27",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "GitLab"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138232",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "UK"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "demo-specialist-i-highlevel-usa-remoteok-1138228",
     "slug": "demo-specialist-i-highlevel-usa-remoteok-1138228",
     "title": "Demo Specialist I",
@@ -4069,6 +4624,60 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "email-deliverability-consultant-braze-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-braze-email-deliverability-consultant",
+    "slug": "email-deliverability-consultant-braze-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-braze-email-deliverability-consultant",
+    "title": "Email Deliverability Consultant",
+    "seo_title": "Remote Email Deliverability Consultant Job | Robotics Jobs",
+    "seo_description": "Apply for a remote Email Deliverability Consultant job at Braze in Worldwide. Explore RAG, Customer Support, Remote and remote AI jobs.",
+    "company": {
+      "name": "Braze",
+      "slug": "braze",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Customer Support",
+      "Remote"
+    ],
+    "category": "Robotics",
+    "description_summary": "Headquarters: Remote - France At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/braze-email-deliverability-consultant",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/braze-email-deliverability-consultant",
+    "published_at": "2026-11-27",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Email Deliverability Consultant",
+      "description": "Headquarters: Remote - France At Braze, we have found our people. We’re a genuinely approachable, exceptionally kind, and intensely passionate crew. We seek to ignite that passion by setting high standards, championing teamwork, and creating work-life harmony...",
+      "datePosted": "2026-11-27",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Braze"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/braze-email-deliverability-consultant",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -5307,121 +5916,6 @@
     "ai_relevant": true
   },
   {
-    "id": "client-account-executive-jobgether-usa-remoteok-1138156",
-    "slug": "client-account-executive-jobgether-usa-remoteok-1138156",
-    "title": "Client Account Executive",
-    "seo_title": "Remote Client Account Executive Job in USA | MLOps Jobs",
-    "seo_description": "Apply for a remote Client Account Executive job at Jobgether in USA. Explore RAG, AWS, sales and remote AI jobs.",
-    "company": {
-      "name": "Jobgether",
-      "slug": "jobgether",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "sales"
-    ],
-    "category": "MLOps",
-    "description_summary": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Client Account Executive based in the United States. As a Client Account Executive, you will drive revenue growth and new...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-client-account-executive-jobgether-1138156",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138156",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Client Account Executive",
-      "description": "This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is looking for a Client Account Executive based in the United States. As a Client Account Executive, you will drive revenue growth and new...",
-      "datePosted": "2026-11-26",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Jobgether"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138156",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "product-marketing-manager-ostro-veeva-systems-usa-remoteok-1138153",
-    "slug": "product-marketing-manager-ostro-veeva-systems-usa-remoteok-1138153",
-    "title": "Product Marketing Manager - Ostro",
-    "seo_title": "Remote Product Marketing Manager - Ostro Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Product Marketing Manager - Ostro job at Veeva Systems in USA. Explore AWS, marketing and remote AI jobs.",
-    "company": {
-      "name": "Veeva Systems",
-      "slug": "veeva-systems",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "AWS",
-      "marketing"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-ostro-veeva-systems-1138153",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138153",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Product Marketing Manager - Ostro",
-      "description": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with...",
-      "datePosted": "2026-11-26",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Veeva Systems"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138153",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "district-manager-majors-financial-services-snowflake-usa-remoteok-1138196",
     "slug": "district-manager-majors-financial-services-snowflake-usa-remoteok-1138196",
     "title": "District Manager, Majors Financial Services",
@@ -5668,388 +6162,6 @@
           "maxValue": 145333,
           "unitText": "YEAR"
         }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "strategic-account-executive-nyc-saviynt-usa-remoteok-1138157",
-    "slug": "strategic-account-executive-nyc-saviynt-usa-remoteok-1138157",
-    "title": "Strategic Account Executive - NYC",
-    "seo_title": "Remote Strategic Account Executive - NYC Job in USA | Machine Learning Jobs",
-    "seo_description": "Apply for a remote Strategic Account Executive - NYC job at Saviynt in USA. Explore Machine Learning, sales and remote AI jobs.",
-    "company": {
-      "name": "Saviynt",
-      "slug": "saviynt",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "US Only",
-    "remote_type": "unknown",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": 180000,
-    "salary_max": 200000,
-    "salary_currency": "USD",
-    "skills": [
-      "Machine Learning",
-      "sales"
-    ],
-    "category": "Machine Learning",
-    "description_summary": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-strategic-account-executive-nyc-saviynt-1138157",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138157",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 80,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Strategic Account Executive - NYC",
-      "description": "Saviynt's AI-powered identity platform manages and governs human and non-human access to all of an organization's applications, data, and business processes. Customers trust Saviynt to safeguard their digital assets, drive operational efficiency, and reduce...",
-      "datePosted": "2026-11-26",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Saviynt"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138157",
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 180000,
-          "maxValue": 200000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "commercial-manager-europe-lyra-health-uk-remoteok-1138149",
-    "slug": "commercial-manager-europe-lyra-health-uk-remoteok-1138149",
-    "title": "Commercial Manager - Europe",
-    "seo_title": "Remote Commercial Manager - Europe Job in UK | Data Science Jobs",
-    "seo_description": "Apply for a remote Commercial Manager - Europe job at Lyra Health in UK. Explore RAG, sales and remote AI jobs.",
-    "company": {
-      "name": "Lyra Health",
-      "slug": "lyra-health",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "UK",
-    "city": null,
-    "location": "UK Only",
-    "location_label": "Remote - UK",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": 51000,
-    "salary_max": 70000,
-    "salary_currency": "USD",
-    "skills": [
-      "RAG",
-      "sales"
-    ],
-    "category": "Data Science",
-    "description_summary": "About Lyra Lyra Health is the leading provider of mental health solutions for employers supporting more than 20 million people globally. The company has delivered 13 million sessions of mental health care, published more than 20 peer-reviewed studies, and...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-commercial-manager-europe-lyra-health-1138149",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138149",
-    "published_at": "2026-11-25",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Commercial Manager - Europe",
-      "description": "About Lyra Lyra Health is the leading provider of mental health solutions for employers supporting more than 20 million people globally. The company has delivered 13 million sessions of mental health care, published more than 20 peer-reviewed studies, and...",
-      "datePosted": "2026-11-25",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Lyra Health"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138149",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "UK"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 51000,
-          "maxValue": 70000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "creative-director-luxury-presence-usa-remoteok-1138146",
-    "slug": "creative-director-luxury-presence-usa-remoteok-1138146",
-    "title": "Creative Director",
-    "seo_title": "Remote Creative Director Job in USA | Robotics Jobs",
-    "seo_description": "Apply for a remote Creative Director job at Luxury Presence in USA. Explore RAG, marketing and remote AI jobs.",
-    "company": {
-      "name": "Luxury Presence",
-      "slug": "luxury-presence",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": 185000,
-    "salary_max": 215000,
-    "salary_currency": "USD",
-    "skills": [
-      "RAG",
-      "marketing"
-    ],
-    "category": "Robotics",
-    "description_summary": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-creative-director-luxury-presence-1138146",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138146",
-    "published_at": "2026-11-25",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Creative Director",
-      "description": "Luxury Presence is building the AI growth platform for real estate. Backed by Bessemer Venture Partners and other top investors, we're a Series C company that has hit $100M in annual recurring revenue. More than 100,000 real estate professionals, including...",
-      "datePosted": "2026-11-25",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Luxury Presence"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138146",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 185000,
-          "maxValue": 215000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "lifecycle-marketing-manager-lifeforce-usa-remoteok-1138144",
-    "slug": "lifecycle-marketing-manager-lifeforce-usa-remoteok-1138144",
-    "title": "Lifecycle Marketing Manager",
-    "seo_title": "Remote Lifecycle Marketing Manager Job in USA | Prompt Engineering Jobs",
-    "seo_description": "Apply for a remote Lifecycle Marketing Manager job at Lifeforce in USA. Explore SQL, RAG, marketing and remote AI jobs.",
-    "company": {
-      "name": "Lifeforce",
-      "slug": "lifeforce",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": 85000,
-    "salary_max": 135000,
-    "salary_currency": "USD",
-    "skills": [
-      "SQL",
-      "RAG",
-      "marketing"
-    ],
-    "category": "Prompt Engineering",
-    "description_summary": "Employment type: Full-time Experience: 4+ years Reports to: Chris Stella, VP Growth About Lifeforce We are in the early stages of a generational shift in how people approach their health. No longer satisfied with the reactive, fragmented care offered by the...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138144",
-    "published_at": "2026-11-25",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Lifecycle Marketing Manager",
-      "description": "Employment type: Full-time Experience: 4+ years Reports to: Chris Stella, VP Growth About Lifeforce We are in the early stages of a generational shift in how people approach their health. No longer satisfied with the reactive, fragmented care offered by the...",
-      "datePosted": "2026-11-25",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Lifeforce"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138144",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 85000,
-          "maxValue": 135000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "seo-manager-bounteous-usa-remoteok-1138148",
-    "slug": "seo-manager-bounteous-usa-remoteok-1138148",
-    "title": "SEO - Manager",
-    "seo_title": "Remote SEO - Manager Job in USA | Data Science Jobs",
-    "seo_description": "Apply for a remote SEO - Manager job at Bounteous in USA. Explore Python, SQL, LLM, RAG and remote AI jobs.",
-    "company": {
-      "name": "Bounteous",
-      "slug": "bounteous",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "LLM",
-      "RAG",
-      "Tableau",
-      "marketing"
-    ],
-    "category": "Data Science",
-    "description_summary": "Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-seo-manager-bounteous-1138148",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138148",
-    "published_at": "2026-11-25",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "SEO - Manager",
-      "description": "Bounteous is a global AI Services firm where agentic engineering and human experience converge to deliver transformative business outcomes for the enterprise. We help organizations design, build, and scale AI-driven products, platforms, and processes. With...",
-      "datePosted": "2026-11-25",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Bounteous"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138148",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "account-executive-idmworks-usa-remoteok-1138145",
-    "slug": "account-executive-idmworks-usa-remoteok-1138145",
-    "title": "Account Executive",
-    "seo_title": "Remote Account Executive Job in USA | Data Science Jobs",
-    "seo_description": "Apply for a remote Account Executive job at IDMWORKS in USA. Explore RAG, sales and remote AI jobs.",
-    "company": {
-      "name": "IDMWORKS",
-      "slug": "idmworks",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "sales"
-    ],
-    "category": "Data Science",
-    "description_summary": "IDMWORKS is an award-winning identity and access management (IAM) solutions firm that has been serving a wide range of sectors since its inception in 2004. As a firm thatâs purely focused on IAM, IDMWORKS offers a comprehensive range of services designed to...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-idmworks-1138145",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138145",
-    "published_at": "2026-11-25",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Account Executive",
-      "description": "IDMWORKS is an award-winning identity and access management (IAM) solutions firm that has been serving a wide range of sectors since its inception in 2004. As a firm thatâs purely focused on IAM, IDMWORKS offers a comprehensive range of services designed to...",
-      "datePosted": "2026-11-25",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "IDMWORKS"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138145",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
       }
     },
     "ai_relevant": true
@@ -6935,7 +7047,7 @@
     "source_url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
     "published_at": "2026-11-14",
     "expires_at": null,
-    "quality_score": 100,
+    "quality_score": 90,
     "status": "published",
     "schema": {
       "@context": "https://schema.org",

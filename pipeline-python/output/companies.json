@@ -11,7 +11,21 @@
     "slug": "vultr",
     "logo_url": null,
     "website": null,
+    "jobs_count": 8
+  },
+  {
+    "name": "Truelogic Software",
+    "slug": "truelogic-software",
+    "logo_url": null,
+    "website": null,
     "jobs_count": 6
+  },
+  {
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
   },
   {
     "name": "Talkspace",
@@ -35,22 +49,8 @@
     "jobs_count": 3
   },
   {
-    "name": "Truelogic Software",
-    "slug": "truelogic-software",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
     "name": "Lemon.io",
     "slug": "lemon-io",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -68,6 +68,20 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 3
+  },
+  {
+    "name": "TRM Labs",
+    "slug": "trm-labs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "ElevenLabs",
+    "slug": "elevenlabs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "Fortune Brands",
@@ -154,6 +168,13 @@
     "jobs_count": 2
   },
   {
+    "name": "Braze",
+    "slug": "braze",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "LiveKit",
     "slug": "livekit",
     "logo_url": null,
@@ -168,11 +189,11 @@
     "jobs_count": 2
   },
   {
-    "name": "Saviynt",
-    "slug": "saviynt",
+    "name": "Hopper",
+    "slug": "hopper",
     "logo_url": null,
     "website": null,
-    "jobs_count": 2
+    "jobs_count": 1
   },
   {
     "name": "Docker",
@@ -205,13 +226,6 @@
   {
     "name": "Sutherland",
     "slug": "sutherland",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "GitLab",
-    "slug": "gitlab",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -252,13 +266,6 @@
     "jobs_count": 1
   },
   {
-    "name": "ElevenLabs",
-    "slug": "elevenlabs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Bon Secours Mercy Health",
     "slug": "bon-secours-mercy-health",
     "logo_url": null,
@@ -275,13 +282,6 @@
   {
     "name": "Bitwarden",
     "slug": "bitwarden",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Oportun",
-    "slug": "oportun",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -322,6 +322,13 @@
     "jobs_count": 1
   },
   {
+    "name": "GitLab",
+    "slug": "gitlab",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Wiser Solutions",
     "slug": "wiser-solutions",
     "logo_url": null,
@@ -338,13 +345,6 @@
   {
     "name": "Keeper Security",
     "slug": "keeper-security",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Braze",
-    "slug": "braze",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -406,15 +406,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Jobgether",
-    "slug": "jobgether",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Veeva Systems",
-    "slug": "veeva-systems",
+    "name": "Saviynt",
+    "slug": "saviynt",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -429,41 +422,6 @@
   {
     "name": "Coupa",
     "slug": "coupa",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Lyra Health",
-    "slug": "lyra-health",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Luxury Presence",
-    "slug": "luxury-presence",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Lifeforce",
-    "slug": "lifeforce",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Bounteous",
-    "slug": "bounteous",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "IDMWORKS",
-    "slug": "idmworks",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
