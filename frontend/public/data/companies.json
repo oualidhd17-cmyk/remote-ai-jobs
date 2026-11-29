@@ -4,7 +4,7 @@
     "slug": "anthropic",
     "logo_url": null,
     "website": null,
-    "jobs_count": 22
+    "jobs_count": 21
   },
   {
     "name": "Vultr",
@@ -18,7 +18,7 @@
     "slug": "truelogic-software",
     "logo_url": null,
     "website": null,
-    "jobs_count": 6
+    "jobs_count": 5
   },
   {
     "name": "NielsenIQ",
@@ -28,22 +28,29 @@
     "jobs_count": 4
   },
   {
-    "name": "Talkspace",
-    "slug": "talkspace",
+    "name": "Arista Networks",
+    "slug": "arista-networks",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
   },
   {
-    "name": "OKX",
-    "slug": "okx",
+    "name": "Glean",
+    "slug": "glean",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
   },
   {
-    "name": "Pinterest",
-    "slug": "pinterest",
+    "name": "Smartsheet",
+    "slug": "smartsheet",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "AbbVie",
+    "slug": "abbvie",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -56,18 +63,88 @@
     "jobs_count": 3
   },
   {
-    "name": "Coder Technologies Inc.",
-    "slug": "coder-technologies-inc",
+    "name": "Clover Health",
+    "slug": "clover-health",
     "logo_url": null,
     "website": null,
-    "jobs_count": 3
+    "jobs_count": 2
   },
   {
-    "name": "Welo Data",
-    "slug": "welo-data",
+    "name": "Airbnb",
+    "slug": "airbnb",
     "logo_url": null,
     "website": null,
-    "jobs_count": 3
+    "jobs_count": 2
+  },
+  {
+    "name": "Maven Clinic",
+    "slug": "maven-clinic",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Stripe",
+    "slug": "stripe",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Reddit",
+    "slug": "reddit",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Databricks",
+    "slug": "databricks",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Fivetran",
+    "slug": "fivetran",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "GitLab",
+    "slug": "gitlab",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Instacart",
+    "slug": "instacart",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Tailscale",
+    "slug": "tailscale",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "OKX",
+    "slug": "okx",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "BeyondTrust",
+    "slug": "beyondtrust",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "TRM Labs",
@@ -84,34 +161,6 @@
     "jobs_count": 2
   },
   {
-    "name": "Fortune Brands",
-    "slug": "fortune-brands",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Coinbase",
-    "slug": "coinbase",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Clover Health",
-    "slug": "clover-health",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Stripe",
-    "slug": "stripe",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Ping Identity",
     "slug": "ping-identity",
     "logo_url": null,
@@ -119,15 +168,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Airbnb",
-    "slug": "airbnb",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Sezzle",
-    "slug": "sezzle",
+    "name": "Pinterest",
+    "slug": "pinterest",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -147,13 +189,6 @@
     "jobs_count": 2
   },
   {
-    "name": "Zscaler",
-    "slug": "zscaler",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "3Y Health",
     "slug": "3y-health",
     "logo_url": null,
@@ -168,8 +203,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Braze",
-    "slug": "braze",
+    "name": "Coder Technologies Inc.",
+    "slug": "coder-technologies-inc",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -189,64 +224,57 @@
     "jobs_count": 2
   },
   {
-    "name": "Hopper",
-    "slug": "hopper",
+    "name": "Xplor",
+    "slug": "xplor",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Docker",
-    "slug": "docker",
+    "name": "Averna",
+    "slug": "averna",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "HR à la carte",
-    "slug": "hr-a-la-carte",
+    "name": "John Snow Labs",
+    "slug": "john-snow-labs",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Travoom",
-    "slug": "travoom",
+    "name": "Nolia Health",
+    "slug": "nolia-health",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Stäubli",
-    "slug": "staubli",
+    "name": "Allara",
+    "slug": "allara",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Sutherland",
-    "slug": "sutherland",
+    "name": "Prointegrate",
+    "slug": "prointegrate",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Cadence Health",
-    "slug": "cadence-health",
+    "name": "Playlab",
+    "slug": "playlab",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Fivetran",
-    "slug": "fivetran",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Databricks",
-    "slug": "databricks",
+    "name": "Celonis",
+    "slug": "celonis",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -259,36 +287,43 @@
     "jobs_count": 1
   },
   {
-    "name": "Glean",
-    "slug": "glean",
+    "name": "Affirm",
+    "slug": "affirm",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Bon Secours Mercy Health",
-    "slug": "bon-secours-mercy-health",
+    "name": "Hopper",
+    "slug": "hopper",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Instacart",
-    "slug": "instacart",
+    "name": "Convertros",
+    "slug": "convertros",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Bitwarden",
-    "slug": "bitwarden",
+    "name": "Gerresheimer",
+    "slug": "gerresheimer",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Smartsheet",
-    "slug": "smartsheet",
+    "name": "Talkspace",
+    "slug": "talkspace",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "SGS",
+    "slug": "sgs",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -322,13 +357,6 @@
     "jobs_count": 1
   },
   {
-    "name": "GitLab",
-    "slug": "gitlab",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Wiser Solutions",
     "slug": "wiser-solutions",
     "logo_url": null,
@@ -338,27 +366,6 @@
   {
     "name": "The Global Talent Co.",
     "slug": "the-global-talent-co",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Keeper Security",
-    "slug": "keeper-security",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "MetaMask",
-    "slug": "metamask",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "AbbVie",
-    "slug": "abbvie",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -406,22 +413,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Saviynt",
-    "slug": "saviynt",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Snowflake",
     "slug": "snowflake",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Coupa",
-    "slug": "coupa",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
