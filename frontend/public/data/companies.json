@@ -7,6 +7,13 @@
     "jobs_count": 22
   },
   {
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 8
+  },
+  {
     "name": "Vultr",
     "slug": "vultr",
     "logo_url": null,
@@ -14,11 +21,18 @@
     "jobs_count": 7
   },
   {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
+    "name": "AbbVie",
+    "slug": "abbvie",
     "logo_url": null,
     "website": null,
     "jobs_count": 6
+  },
+  {
+    "name": "Truelogic Software",
+    "slug": "truelogic-software",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
   },
   {
     "name": "Stripe",
@@ -56,15 +70,8 @@
     "jobs_count": 3
   },
   {
-    "name": "Truelogic Software",
-    "slug": "truelogic-software",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
-    "name": "AbbVie",
-    "slug": "abbvie",
+    "name": "Tomra",
+    "slug": "tomra",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -203,18 +210,11 @@
     "jobs_count": 2
   },
   {
-    "name": "LiveKit",
-    "slug": "livekit",
+    "name": "Veremark",
+    "slug": "veremark",
     "logo_url": null,
     "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Ethena",
-    "slug": "ethena",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
+    "jobs_count": 1
   },
   {
     "name": "J.S. Held LLC",
@@ -371,20 +371,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Protective Life",
-    "slug": "protective-life",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Voltus",
-    "slug": "voltus",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Socket",
     "slug": "socket",
     "logo_url": null,
@@ -399,20 +385,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Warner Music Group",
-    "slug": "warner-music-group",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "TTEC Digital",
-    "slug": "ttec-digital",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Snowflake",
     "slug": "snowflake",
     "logo_url": null,
@@ -422,6 +394,13 @@
   {
     "name": "ClickUp",
     "slug": "clickup",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "LiveKit",
+    "slug": "livekit",
     "logo_url": null,
     "website": null,
     "jobs_count": 1

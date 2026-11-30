@@ -1,5 +1,140 @@
 [
   {
+    "id": "regional-payroll-director-americas-nielseniq-usa-remoteok-1138342",
+    "slug": "regional-payroll-director-americas-nielseniq-usa-remoteok-1138342",
+    "title": "Regional Payroll Director, Americas",
+    "seo_title": "Remote Regional Payroll Director, Americas Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Regional Payroll Director, Americas job at NielsenIQ in USA. Explore RAG, AWS, programming and remote AI jobs.",
+    "company": {
+      "name": "NielsenIQ",
+      "slug": "nielseniq",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": 132000,
+    "salary_max": 182000,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "AWS",
+      "programming"
+    ],
+    "category": "Robotics",
+    "description_summary": "Company Description Reports to: VP, Head of Global PayrollÂ Geographic Scope: North America, Central America, and Latin AmericaÂ Operational Scope: 32 countries and approximately 8,000 employeesÂ Location : This position is remote and open to candidates who...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-payroll-director-americas-nielseniq-1138342",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138342",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 100,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Regional Payroll Director, Americas",
+      "description": "Company Description Reports to: VP, Head of Global PayrollÂ Geographic Scope: North America, Central America, and Latin AmericaÂ Operational Scope: 32 countries and approximately 8,000 employeesÂ Location : This position is remote and open to candidates who...",
+      "datePosted": "2026-11-29",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "NielsenIQ"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138342",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      },
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 132000,
+          "maxValue": 182000,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "account-development-rep-emerging-brands-nielseniq-usa-remoteok-1138341",
+    "slug": "account-development-rep-emerging-brands-nielseniq-usa-remoteok-1138341",
+    "title": "Account Development Rep, Emerging Brands",
+    "seo_title": "Remote Account Development Rep, Emerging Brands Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote Account Development Rep, Emerging Brands job at NielsenIQ in USA. Explore AWS, programming and remote AI jobs.",
+    "company": {
+      "name": "NielsenIQ",
+      "slug": "nielseniq",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": 50000,
+    "salary_max": 77000,
+    "salary_currency": "USD",
+    "skills": [
+      "AWS",
+      "programming"
+    ],
+    "category": "Data Science",
+    "description_summary": "Company Description R26_0027973 Eligibility: This is a U.S.-based role. Candidates must be located in the United States at the time of application to be considered. Job Description About this job Olay. Miller Lite. Coca-Cola. Tide. These are brands millions...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-account-development-rep-emerging-brands-nielseniq-1138341",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138341",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 100,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Account Development Rep, Emerging Brands",
+      "description": "Company Description R26_0027973 Eligibility: This is a U.S.-based role. Candidates must be located in the United States at the time of application to be considered. Job Description About this job Olay. Miller Lite. Coca-Cola. Tide. These are brands millions...",
+      "datePosted": "2026-11-29",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "NielsenIQ"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138341",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      },
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 50000,
+          "maxValue": 77000,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "project-administrative-office-engineer-turner-townsend-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-turner-townsend-project-administrative-offi",
     "slug": "project-administrative-office-engineer-turner-townsend-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-turner-townsend-project-administrative-offi",
     "title": "Project Administrative Office Engineer",
@@ -160,6 +295,124 @@
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/anthropic-data-center-mechanical-engineer",
       "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "data-analyst-platform-migration-veremark-uk-remoteok-1138339",
+    "slug": "data-analyst-platform-migration-veremark-uk-remoteok-1138339",
+    "title": "Data Analyst - Platform Migration",
+    "seo_title": "Remote Data Analyst - Platform Migration Job in UK | Data Analytics Jobs",
+    "seo_description": "Apply for a remote Data Analyst - Platform Migration job at Veremark in UK. Explore Python, SQL, LLM, AWS and remote AI jobs.",
+    "company": {
+      "name": "Veremark",
+      "slug": "veremark",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "Remote - UK",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "LLM",
+      "AWS",
+      "programming"
+    ],
+    "category": "Data Analytics",
+    "description_summary": "Company Description Veremark is a remote-first HR tech scale-up on a mission to help the world trust faster. We started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-data-analyst-platform-migration-veremark-1138339",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138339",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Data Analyst - Platform Migration",
+      "description": "Company Description Veremark is a remote-first HR tech scale-up on a mission to help the world trust faster. We started with background and reference checking, pioneering an entirely new approach through Verepass - a blockchain solution which facilitates...",
+      "datePosted": "2026-11-29",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Veremark"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138339",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "UK"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-full-stack-engineer-python-react-advertising-truelogic-software-usa-remoteok-1138332",
+    "slug": "senior-full-stack-engineer-python-react-advertising-truelogic-software-usa-remoteok-1138332",
+    "title": "Senior Full-stack Engineer (Python/React) - Advertising",
+    "seo_title": "Remote Senior Full-stack Engineer (Python/React) - Advertising Job in USA | MLOps Jobs",
+    "seo_description": "Apply for a remote Senior Full-stack Engineer (Python/React) - Advertising job at Truelogic Software in USA. Explore Python, RAG, exec and remote AI jobs.",
+    "company": {
+      "name": "Truelogic Software",
+      "slug": "truelogic-software",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "Latin America",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "RAG",
+      "exec"
+    ],
+    "category": "MLOps",
+    "description_summary": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138332",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Full-stack Engineer (Python/React) - Advertising",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to...",
+      "datePosted": "2026-11-29",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Truelogic Software"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138332",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
     },
     "ai_relevant": true
   },
@@ -2949,6 +3202,381 @@
     "ai_relevant": true
   },
   {
+    "id": "field-service-engineer-glasgow-tomra-uk-remoteok-1138346",
+    "slug": "field-service-engineer-glasgow-tomra-uk-remoteok-1138346",
+    "title": "Field Service Engineer - Glasgow",
+    "seo_title": "Remote Field Service Engineer - Glasgow Job in UK | Robotics Jobs",
+    "seo_description": "Apply for a remote Field Service Engineer - Glasgow job at Tomra in UK. Explore RAG, programming and remote AI jobs.",
+    "company": {
+      "name": "Tomra",
+      "slug": "tomra",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "UK Only",
+    "remote_type": "unknown",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": 32000,
+    "salary_max": 38000,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "programming"
+    ],
+    "category": "Robotics",
+    "description_summary": "Company Description TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-glasgow-tomra-1138346",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138346",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 80,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Field Service Engineer - Glasgow",
+      "description": "Company Description TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and...",
+      "datePosted": "2026-11-29",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Tomra"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138346",
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 32000,
+          "maxValue": 38000,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "field-service-engineer-derby-tomra-uk-remoteok-1138345",
+    "slug": "field-service-engineer-derby-tomra-uk-remoteok-1138345",
+    "title": "Field Service Engineer - Derby",
+    "seo_title": "Remote Field Service Engineer - Derby Job in UK | Robotics Jobs",
+    "seo_description": "Apply for a remote Field Service Engineer - Derby job at Tomra in UK. Explore RAG, programming and remote AI jobs.",
+    "company": {
+      "name": "Tomra",
+      "slug": "tomra",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "UK Only",
+    "remote_type": "unknown",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": 32000,
+    "salary_max": 38000,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "programming"
+    ],
+    "category": "Robotics",
+    "description_summary": "Company Description TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-derby-tomra-1138345",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138345",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 80,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Field Service Engineer - Derby",
+      "description": "Company Description TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and...",
+      "datePosted": "2026-11-29",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Tomra"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138345",
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 32000,
+          "maxValue": 38000,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "field-service-engineers-midlands-tomra-uk-remoteok-1138344",
+    "slug": "field-service-engineers-midlands-tomra-uk-remoteok-1138344",
+    "title": "Field Service Engineers Midlands",
+    "seo_title": "Remote Field Service Engineers Midlands Job in UK | Robotics Jobs",
+    "seo_description": "Apply for a remote Field Service Engineers Midlands job at Tomra in UK. Explore RAG, programming and remote AI jobs.",
+    "company": {
+      "name": "Tomra",
+      "slug": "tomra",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "UK Only",
+    "remote_type": "unknown",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": 32000,
+    "salary_max": 38000,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "programming"
+    ],
+    "category": "Robotics",
+    "description_summary": "Company Description TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-field-service-engineers-midlands-tomra-1138344",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138344",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 80,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Field Service Engineers Midlands",
+      "description": "Company Description TOMRA is a global leader in recycling and circular economy solutions. Founded in 1972, we design and deliver technology that helps keep valuable materials in circulation and reduces waste worldwide. With over 5,500 employees globally and...",
+      "datePosted": "2026-11-29",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Tomra"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138344",
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 32000,
+          "maxValue": 38000,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "specialty-representative-gastroenterology-mobile-al-abbvie-usa-remoteok-1138337",
+    "slug": "specialty-representative-gastroenterology-mobile-al-abbvie-usa-remoteok-1138337",
+    "title": "Specialty Representative, Gastroenterology - Mobile, AL",
+    "seo_title": "Remote Specialty Representative, Gastroenterology - Mobile, AL Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Specialty Representative, Gastroenterology - Mobile, AL job at AbbVie in USA. Explore RAG, AWS, sales and remote AI jobs.",
+    "company": {
+      "name": "AbbVie",
+      "slug": "abbvie",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "US Only",
+    "remote_type": "unknown",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": 78500,
+    "salary_max": 192500,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "AWS",
+      "sales"
+    ],
+    "category": "Robotics",
+    "description_summary": "Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-gastroenterology-mobile-al-abbvie-1138337",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138337",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 80,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Specialty Representative, Gastroenterology - Mobile, AL",
+      "description": "Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives...",
+      "datePosted": "2026-11-29",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "AbbVie"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138337",
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 78500,
+          "maxValue": 192500,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "specialty-representative-migraine-brooklyn-north-ny-abbvie-usa-remoteok-1138336",
+    "slug": "specialty-representative-migraine-brooklyn-north-ny-abbvie-usa-remoteok-1138336",
+    "title": "Specialty Representative, Migraine - Brooklyn North, NY",
+    "seo_title": "Remote Specialty Representative, Migraine - Brooklyn North, NY Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Specialty Representative, Migraine - Brooklyn North, NY job at AbbVie in USA. Explore RAG, AWS, sales and remote AI jobs.",
+    "company": {
+      "name": "AbbVie",
+      "slug": "abbvie",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "US Only",
+    "remote_type": "unknown",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": 78500,
+    "salary_max": 192500,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "AWS",
+      "sales"
+    ],
+    "category": "Robotics",
+    "description_summary": "Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-migraine-brooklyn-north-ny-abbvie-1138336",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138336",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 80,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Specialty Representative, Migraine - Brooklyn North, NY",
+      "description": "Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives...",
+      "datePosted": "2026-11-29",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "AbbVie"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138336",
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 78500,
+          "maxValue": 192500,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "specialty-representative-urology-oncology-gynecology-los-angeles-s-abbvie-usa-remoteok-1138335",
+    "slug": "specialty-representative-urology-oncology-gynecology-los-angeles-s-abbvie-usa-remoteok-1138335",
+    "title": "Specialty Representative, Urology, Oncology & Gynecology - Los Angeles, S.",
+    "seo_title": "Remote Specialty Representative, Urology, Oncology & Gynecology - Los Angeles, S. Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Specialty Representative, Urology, Oncology & Gynecology - Los Angeles, S. job at AbbVie in USA. Explore RAG, AWS, sales and remote AI...",
+    "company": {
+      "name": "AbbVie",
+      "slug": "abbvie",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "US Only",
+    "remote_type": "unknown",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": 78500,
+    "salary_max": 192500,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "AWS",
+      "sales"
+    ],
+    "category": "Robotics",
+    "description_summary": "Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-specialty-representative-urology-oncology-gynecology-los-angeles-s-abbvie-1138335",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138335",
+    "published_at": "2026-11-29",
+    "expires_at": null,
+    "quality_score": 80,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Specialty Representative, Urology, Oncology & Gynecology - Los Angeles, S.",
+      "description": "Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives...",
+      "datePosted": "2026-11-29",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "AbbVie"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138335",
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 78500,
+          "maxValue": 192500,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "area-lead-data-center-security-operations-noram-north-east-anthropic-worldwide-greenhouse-anthropic-5491501008",
     "slug": "area-lead-data-center-security-operations-noram-north-east-anthropic-worldwide-greenhouse-anthropic-5491501008",
     "title": "Area Lead, Data Center Security Operations (NORAM - North East)",
@@ -5664,346 +6292,6 @@
     "ai_relevant": true
   },
   {
-    "id": "staff-compliance-engineer-livekit-usa-remoteok-1138183",
-    "slug": "staff-compliance-engineer-livekit-usa-remoteok-1138183",
-    "title": "Staff Compliance Engineer",
-    "seo_title": "Remote Staff Compliance Engineer Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Staff Compliance Engineer job at LiveKit in USA. Explore Python, OpenAI, Kubernetes, customer support and remote AI jobs.",
-    "company": {
-      "name": "LiveKit",
-      "slug": "livekit",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": 230000,
-    "salary_max": 275000,
-    "salary_currency": "USD",
-    "skills": [
-      "Python",
-      "OpenAI",
-      "Kubernetes",
-      "customer support"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Founded in 2021, LiveKit powers voice AI...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-compliance-engineer-livekit-1138183",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138183",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Staff Compliance Engineer",
-      "description": "About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Founded in 2021, LiveKit powers voice AI...",
-      "datePosted": "2026-11-26",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "LiveKit"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138183",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 230000,
-          "maxValue": 275000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "sr-dynamics-365-app-developer-remote-protective-life-usa-remoteok-1138182",
-    "slug": "sr-dynamics-365-app-developer-remote-protective-life-usa-remoteok-1138182",
-    "title": "Sr Dynamics 365 App Developer (remote)",
-    "seo_title": "Remote Sr Dynamics 365 App Developer (remote) Job in USA | Robotics Jobs",
-    "seo_description": "Apply for a remote Sr Dynamics 365 App Developer (remote) job at Protective Life in USA. Explore SQL, RAG, Azure, programming and remote AI jobs.",
-    "company": {
-      "name": "Protective Life",
-      "slug": "protective-life",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "junior",
-    "visa_sponsorship": false,
-    "salary_min": 84000,
-    "salary_max": 125000,
-    "salary_currency": "USD",
-    "skills": [
-      "SQL",
-      "RAG",
-      "Azure",
-      "programming"
-    ],
-    "category": "Robotics",
-    "description_summary": "The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-dynamics-365-app-developer-remote-protective-life-1138182",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138182",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Sr Dynamics 365 App Developer (remote)",
-      "description": "The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when...",
-      "datePosted": "2026-11-26",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Protective Life"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138182",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 84000,
-          "maxValue": 125000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-energy-markets-analyst-pjm-voltus-usa-remoteok-1138181",
-    "slug": "senior-energy-markets-analyst-pjm-voltus-usa-remoteok-1138181",
-    "title": "Senior Energy Markets Analyst, PJM",
-    "seo_title": "Remote Senior Energy Markets Analyst, PJM Job in USA | Data Science Jobs",
-    "seo_description": "Apply for a remote Senior Energy Markets Analyst, PJM job at Voltus in USA. Explore Python, SQL, Pandas, RAG and remote AI jobs.",
-    "company": {
-      "name": "Voltus",
-      "slug": "voltus",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "entry",
-    "visa_sponsorship": false,
-    "salary_min": 98000,
-    "salary_max": 120000,
-    "salary_currency": "USD",
-    "skills": [
-      "Python",
-      "SQL",
-      "Pandas",
-      "RAG",
-      "programming"
-    ],
-    "category": "Data Science",
-    "description_summary": "Voltus runs demand response programs across North American wholesale markets and utilities. As the Senior Energy Markets Analyst for PJM, you will own our PJM utility programs end to end. You will run one established utility program and help launch a second,...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-energy-markets-analyst-pjm-voltus-1138181",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138181",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Energy Markets Analyst, PJM",
-      "description": "Voltus runs demand response programs across North American wholesale markets and utilities. As the Senior Energy Markets Analyst for PJM, you will own our PJM utility programs end to end. You will run one established utility program and help launch a second,...",
-      "datePosted": "2026-11-26",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Voltus"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138181",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 98000,
-          "maxValue": 120000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "sales-engineer-ethena-usa-remoteok-1138178",
-    "slug": "sales-engineer-ethena-usa-remoteok-1138178",
-    "title": "Sales Engineer",
-    "seo_title": "Remote Sales Engineer Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Sales Engineer job at Ethena in USA. Explore programming and remote AI jobs.",
-    "company": {
-      "name": "Ethena",
-      "slug": "ethena",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": true,
-    "salary_min": 125000,
-    "salary_max": 150000,
-    "salary_currency": "USD",
-    "skills": [
-      "programming"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training,...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-sales-engineer-ethena-1138178",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138178",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Sales Engineer",
-      "description": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training,...",
-      "datePosted": "2026-11-26",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Ethena"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138178",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 125000,
-          "maxValue": 150000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-accountant-ethena-usa-remoteok-1138175",
-    "slug": "senior-accountant-ethena-usa-remoteok-1138175",
-    "title": "Senior Accountant",
-    "seo_title": "Remote Senior Accountant Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Senior Accountant job at Ethena in USA. Explore programming and remote AI jobs.",
-    "company": {
-      "name": "Ethena",
-      "slug": "ethena",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "senior",
-    "visa_sponsorship": true,
-    "salary_min": 115000,
-    "salary_max": 135000,
-    "salary_currency": "USD",
-    "skills": [
-      "programming"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training,...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-accountant-ethena-1138175",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138175",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Accountant",
-      "description": "Who we are Weâre Ethena, an AI platform thatâs revolutionizing the Compliance space. Our team of agents helps Compliance and People leaders run proactive Compliance programs that drive real behavior change. From Policies and Disclosures to Training,...",
-      "datePosted": "2026-11-26",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Ethena"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138175",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 115000,
-          "maxValue": 135000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "account-executive-japan-socket-worldwide-remoteok-1138193",
     "slug": "account-executive-japan-socket-worldwide-remoteok-1138193",
     "title": "Account Executive, Japan",
@@ -6159,122 +6447,6 @@
       },
       "directApply": false,
       "url": "https://remoteok.com/remote-jobs/1138186",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "director-of-software-engineering-warner-music-group-canada-remoteok-1138173",
-    "slug": "director-of-software-engineering-warner-music-group-canada-remoteok-1138173",
-    "title": "Director of Software Engineering",
-    "seo_title": "Remote Director of Software Engineering Job in Canada | MLOps Jobs",
-    "seo_description": "Apply for a remote Director of Software Engineering job at Warner Music Group in Canada. Explore RAG, AWS, GCP, programming and remote AI jobs.",
-    "company": {
-      "name": "Warner Music Group",
-      "slug": "warner-music-group",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Canada",
-    "city": null,
-    "location": "Canada Only",
-    "location_label": "Remote - Canada",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "GCP",
-      "programming"
-    ],
-    "category": "MLOps",
-    "description_summary": "At Warner Music Group, weâre a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-director-of-software-engineering-warner-music-group-1138173",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138173",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Director of Software Engineering",
-      "description": "At Warner Music Group, weâre a global collective of music makers and music lovers, tech innovators and inspired entrepreneurs, game-changing creatives and passionate team members. Here, we turn dreams into stardom and audiences into fans. We are guided by...",
-      "datePosted": "2026-11-26",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Warner Music Group"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138173",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "Canada"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "head-of-professional-services-nice-ttec-digital-usa-remoteok-1138171",
-    "slug": "head-of-professional-services-nice-ttec-digital-usa-remoteok-1138171",
-    "title": "Head of Professional Services, NICE",
-    "seo_title": "Remote Head of Professional Services, NICE Job in USA | Robotics Jobs",
-    "seo_description": "Apply for a remote Head of Professional Services, NICE job at TTEC Digital in USA. Explore RAG, programming and remote AI jobs.",
-    "company": {
-      "name": "TTEC Digital",
-      "slug": "ttec-digital",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "programming"
-    ],
-    "category": "Robotics",
-    "description_summary": "At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. As the TTEC Digital...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-professional-services-nice-ttec-digital-1138171",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138171",
-    "published_at": "2026-11-26",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Head of Professional Services, NICE",
-      "description": "At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. As the TTEC Digital...",
-      "datePosted": "2026-11-26",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "TTEC Digital"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138171",
       "jobLocationType": "TELECOMMUTE",
       "applicantLocationRequirements": {
         "@type": "Country",
