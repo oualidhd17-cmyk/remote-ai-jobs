@@ -2,26 +2,41 @@
   {
     "name": "Worldwide",
     "slug": "worldwide",
-    "jobs_count": 91
+    "jobs_count": 125
   },
   {
     "name": "USA",
     "slug": "usa",
-    "jobs_count": 45
-  },
-  {
-    "name": "Canada",
-    "slug": "canada",
-    "jobs_count": 4
+    "jobs_count": 46
   },
   {
     "name": "UK",
     "slug": "uk",
-    "jobs_count": 2
+    "jobs_count": 8
   },
   {
     "name": "Australia",
     "slug": "australia",
+    "jobs_count": 4
+  },
+  {
+    "name": "Germany",
+    "slug": "germany",
+    "jobs_count": 4
+  },
+  {
+    "name": "Singapore",
+    "slug": "singapore",
+    "jobs_count": 3
+  },
+  {
+    "name": "Canada",
+    "slug": "canada",
+    "jobs_count": 3
+  },
+  {
+    "name": "Ireland",
+    "slug": "ireland",
     "jobs_count": 1
   }
 ]
