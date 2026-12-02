@@ -7,17 +7,22 @@
   {
     "name": "Robotics",
     "slug": "robotics",
-    "jobs_count": 33
+    "jobs_count": 26
   },
   {
     "name": "Data Science",
     "slug": "data-science",
-    "jobs_count": 23
+    "jobs_count": 24
   },
   {
     "name": "MLOps",
     "slug": "mlops",
-    "jobs_count": 13
+    "jobs_count": 18
+  },
+  {
+    "name": "Data Analytics",
+    "slug": "data-analytics",
+    "jobs_count": 9
   },
   {
     "name": "NLP",
@@ -27,17 +32,7 @@
   {
     "name": "Machine Learning",
     "slug": "machine-learning",
-    "jobs_count": 6
-  },
-  {
-    "name": "Data Analytics",
-    "slug": "data-analytics",
-    "jobs_count": 3
-  },
-  {
-    "name": "AI Product",
-    "slug": "ai-product",
-    "jobs_count": 1
+    "jobs_count": 5
   },
   {
     "name": "Prompt Engineering",
