@@ -1,6 +1,6 @@
 [
   {
-    "name": "Anthropic",
+    "name": "anthropic",
     "slug": "anthropic",
     "logo_url": null,
     "website": null,
@@ -35,8 +35,8 @@
     "jobs_count": 4
   },
   {
-    "name": "Grafana Labs",
-    "slug": "grafana-labs",
+    "name": "GitLab",
+    "slug": "gitlab",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -58,13 +58,6 @@
   {
     "name": "Databricks",
     "slug": "databricks",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
-    "name": "Coinbase",
-    "slug": "coinbase",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -98,13 +91,6 @@
     "jobs_count": 2
   },
   {
-    "name": "GitLab",
-    "slug": "gitlab",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Ping Identity",
     "slug": "ping-identity",
     "logo_url": null,
@@ -126,6 +112,13 @@
     "jobs_count": 2
   },
   {
+    "name": "Grafana Labs",
+    "slug": "grafana-labs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "Glean",
     "slug": "glean",
     "logo_url": null,
@@ -140,8 +133,15 @@
     "jobs_count": 2
   },
   {
-    "name": "Keeper Security",
-    "slug": "keeper-security",
+    "name": "Ramp",
+    "slug": "ramp",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Coinbase",
+    "slug": "coinbase",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -154,8 +154,43 @@
     "jobs_count": 2
   },
   {
+    "name": "Foodsmart",
+    "slug": "foodsmart",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Veeva Systems",
+    "slug": "veeva-systems",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Celonis",
     "slug": "celonis",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Oscar Health",
+    "slug": "oscar-health",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Salsify",
+    "slug": "salsify",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Sonatype",
+    "slug": "sonatype",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -308,13 +343,6 @@
     "jobs_count": 1
   },
   {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "J.S. Held LLC",
     "slug": "j-s-held-llc",
     "logo_url": null,
@@ -378,8 +406,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Netrix Global",
-    "slug": "netrix-global",
+    "name": "Keeper Security",
+    "slug": "keeper-security",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -408,20 +436,6 @@
   {
     "name": "Ontrac Solutions",
     "slug": "ontrac-solutions",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Urrly",
-    "slug": "urrly",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Nooks",
-    "slug": "nooks",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -476,27 +490,6 @@
     "jobs_count": 1
   },
   {
-    "name": "TRM Labs",
-    "slug": "trm-labs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Coefficient Giving",
-    "slug": "coefficient-giving",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Avalere Health",
-    "slug": "avalere-health",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "LiveKit",
     "slug": "livekit",
     "logo_url": null,
@@ -506,20 +499,6 @@
   {
     "name": "Pantheon Systems, Inc",
     "slug": "pantheon-systems-inc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Anovia",
-    "slug": "anovia",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "6sense",
-    "slug": "6sense",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
