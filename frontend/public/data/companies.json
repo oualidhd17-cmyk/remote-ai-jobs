@@ -7,13 +7,6 @@
     "jobs_count": 82
   },
   {
-    "name": "Reddit",
-    "slug": "reddit",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 5
-  },
-  {
     "name": "ClickHouse",
     "slug": "clickhouse",
     "logo_url": null,
@@ -21,22 +14,29 @@
     "jobs_count": 5
   },
   {
-    "name": "Miratech",
-    "slug": "miratech",
+    "name": "Pinterest",
+    "slug": "pinterest",
     "logo_url": null,
     "website": null,
     "jobs_count": 4
   },
   {
-    "name": "Coinbase",
-    "slug": "coinbase",
+    "name": "GitLab",
+    "slug": "gitlab",
     "logo_url": null,
     "website": null,
-    "jobs_count": 3
+    "jobs_count": 4
   },
   {
-    "name": "Databricks",
-    "slug": "databricks",
+    "name": "Reddit",
+    "slug": "reddit",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
+  },
+  {
+    "name": "Zscaler",
+    "slug": "zscaler",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -49,8 +49,29 @@
     "jobs_count": 3
   },
   {
-    "name": "GitLab",
-    "slug": "gitlab",
+    "name": "Tailscale",
+    "slug": "tailscale",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "Stripe",
+    "slug": "stripe",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "Databricks",
+    "slug": "databricks",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "Twilio",
+    "slug": "twilio",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -63,22 +84,15 @@
     "jobs_count": 3
   },
   {
-    "name": "TRM Labs",
-    "slug": "trm-labs",
+    "name": "Affirm",
+    "slug": "affirm",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "Snowflake",
-    "slug": "snowflake",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Twilio",
-    "slug": "twilio",
+    "name": "Dropbox",
+    "slug": "dropbox",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -91,13 +105,6 @@
     "jobs_count": 2
   },
   {
-    "name": "Cribl",
-    "slug": "cribl",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Glean",
     "slug": "glean",
     "logo_url": null,
@@ -105,8 +112,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Maven Clinic",
-    "slug": "maven-clinic",
+    "name": "Keeper Security",
+    "slug": "keeper-security",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -114,6 +121,20 @@
   {
     "name": "Sezzle",
     "slug": "sezzle",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Upstart",
+    "slug": "upstart",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Miratech",
+    "slug": "miratech",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -128,13 +149,6 @@
   {
     "name": "Socket",
     "slug": "socket",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Pinterest",
-    "slug": "pinterest",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -168,22 +182,36 @@
     "jobs_count": 2
   },
   {
-    "name": "ZBeta Consulting",
-    "slug": "zbeta-consulting",
+    "name": "Asana",
+    "slug": "asana",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Affirm",
-    "slug": "affirm",
+    "name": "Samsara",
+    "slug": "samsara",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Silverback Strategies",
-    "slug": "silverback-strategies",
+    "name": "VetsEZ",
+    "slug": "vetsez",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Solvative",
+    "slug": "solvative",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "TRM Labs",
+    "slug": "trm-labs",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -210,22 +238,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Deepwatch",
-    "slug": "deepwatch",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "BetterNight",
     "slug": "betternight",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Airbnb",
-    "slug": "airbnb",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -252,13 +266,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Rubrik Job Board",
-    "slug": "rubrik-job-board",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "ZoomInfo Technologies LLC",
     "slug": "zoominfo-technologies-llc",
     "logo_url": null,
@@ -266,36 +273,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Upstart",
-    "slug": "upstart",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Zscaler",
-    "slug": "zscaler",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Datadog",
-    "slug": "datadog",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Grafana Labs",
-    "slug": "grafana-labs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Everpure",
-    "slug": "everpure",
+    "name": "Maven Clinic",
+    "slug": "maven-clinic",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -364,6 +343,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Coinbase",
+    "slug": "coinbase",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Oscar Health",
     "slug": "oscar-health",
     "logo_url": null,
@@ -392,13 +378,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Stripe",
-    "slug": "stripe",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Okta",
     "slug": "okta",
     "logo_url": null,
@@ -413,13 +392,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Clover Health",
-    "slug": "clover-health",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Oscilar",
     "slug": "oscilar",
     "logo_url": null,
@@ -429,13 +401,6 @@
   {
     "name": "J.S. Held LLC",
     "slug": "j-s-held-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Tailscale",
-    "slug": "tailscale",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
