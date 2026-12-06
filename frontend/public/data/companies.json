@@ -7,13 +7,6 @@
     "jobs_count": 82
   },
   {
-    "name": "ClickHouse",
-    "slug": "clickhouse",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 5
-  },
-  {
     "name": "Pinterest",
     "slug": "pinterest",
     "logo_url": null,
@@ -33,6 +26,13 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 4
+  },
+  {
+    "name": "Talkspace",
+    "slug": "talkspace",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
   },
   {
     "name": "Zscaler",
@@ -91,6 +91,27 @@
     "jobs_count": 2
   },
   {
+    "name": "Lattice",
+    "slug": "lattice",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "BPM",
+    "slug": "bpm",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Included Health",
+    "slug": "included-health",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "Dropbox",
     "slug": "dropbox",
     "logo_url": null,
@@ -126,15 +147,15 @@
     "jobs_count": 2
   },
   {
-    "name": "Upstart",
-    "slug": "upstart",
+    "name": "Miratech",
+    "slug": "miratech",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "Miratech",
-    "slug": "miratech",
+    "name": "Maven Clinic",
+    "slug": "maven-clinic",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -154,6 +175,13 @@
     "jobs_count": 2
   },
   {
+    "name": "ClickHouse",
+    "slug": "clickhouse",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "Wrike",
     "slug": "wrike",
     "logo_url": null,
@@ -168,18 +196,32 @@
     "jobs_count": 2
   },
   {
-    "name": "Saviynt",
-    "slug": "saviynt",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Lemon.io",
     "slug": "lemon-io",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "Lago",
+    "slug": "lago",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "ÅURA",
+    "slug": "aura",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Advantmed",
+    "slug": "advantmed",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "Asana",
@@ -191,6 +233,13 @@
   {
     "name": "Samsara",
     "slug": "samsara",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Upstart",
+    "slug": "upstart",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -259,22 +308,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Talkspace",
-    "slug": "talkspace",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "ZoomInfo Technologies LLC",
     "slug": "zoominfo-technologies-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Maven Clinic",
-    "slug": "maven-clinic",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -371,22 +406,8 @@
     "jobs_count": 1
   },
   {
-    "name": "BPM",
-    "slug": "bpm",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Okta",
     "slug": "okta",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Lattice",
-    "slug": "lattice",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -441,43 +462,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Included Health",
-    "slug": "included-health",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Wordbank",
-    "slug": "wordbank",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Sermo",
     "slug": "sermo",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Lightcast",
-    "slug": "lightcast",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "ElevenLabs",
-    "slug": "elevenlabs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "LiveKit",
-    "slug": "livekit",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
