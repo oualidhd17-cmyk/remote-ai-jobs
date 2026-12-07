@@ -1,5 +1,116 @@
 [
   {
+    "id": "account-executive-city-detect-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-city-detect-account-executive",
+    "slug": "account-executive-city-detect-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-city-detect-account-executive",
+    "title": "Account Executive",
+    "seo_title": "Remote Account Executive Job | MLOps Jobs",
+    "seo_description": "Apply for a remote Account Executive job at City Detect in Worldwide. Explore Computer Vision, Sales and Marketing, Remote and remote AI jobs.",
+    "company": {
+      "name": "City Detect",
+      "slug": "city-detect",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Computer Vision",
+      "Sales and Marketing",
+      "Remote"
+    ],
+    "category": "MLOps",
+    "description_summary": "Headquarters: California, United States URL: http://www.citydetect.com Why This Role Many local governments still uncover issues in their communities in manual or reactive ways: an employee checks properties and roads one at a time or receives a resident...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/city-detect-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/city-detect-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+    "published_at": "2026-12-07",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Account Executive",
+      "description": "Headquarters: California, United States URL: http://www.citydetect.com Why This Role Many local governments still uncover issues in their communities in manual or reactive ways: an employee checks properties and roads one at a time or receives a resident...",
+      "datePosted": "2026-12-07",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "City Detect"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/city-detect-account-executive?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "developer-relations-clera-worldwide-remoteok-1138631",
+    "slug": "developer-relations-clera-worldwide-remoteok-1138631",
+    "title": "Developer Relations",
+    "seo_title": "Remote Developer Relations Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Developer Relations job at Clera in Worldwide. Explore dev, technical, education, cloud and remote AI jobs.",
+    "company": {
+      "name": "Clera",
+      "slug": "clera",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Palo Alto",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "dev",
+      "technical",
+      "education",
+      "cloud",
+      "content writing",
+      "digital nomad"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About the Role Build and nurture a developer community around an AI infrastructure platform. This role combines technical content, developer education, community programs, and events to help developers discover and use the technology. What You'll Do Create...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138631",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 95,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Developer Relations",
+      "description": "About the Role Build and nurture a developer community around an AI infrastructure platform. This role combines technical content, developer education, community programs, and events to help developers discover and use the technology. What You'll Do Create...",
+      "datePosted": "2026-12-06",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Clera"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138631",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "security-data-engineer-anthropic-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-anthropic-security-data-engineer",
     "slug": "security-data-engineer-anthropic-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-anthropic-security-data-engineer",
     "title": "Security Data Engineer",
@@ -112,62 +223,6 @@
     "ai_relevant": true
   },
   {
-    "id": "chief-technology-officer-cto-healthcare-ai-platform-urrly-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-urrly-chief-technology-officer-cto-healt",
-    "slug": "chief-technology-officer-cto-healthcare-ai-platform-urrly-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-urrly-chief-technology-officer-cto-healt",
-    "title": "Chief Technology Officer (CTO), Healthcare AI Platform",
-    "seo_title": "Remote Chief Technology Officer (CTO), Healthcare AI Platform Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Chief Technology Officer (CTO), Healthcare AI Platform job at Urrly in Worldwide. Explore Python, LLM, Azure, DevOps and Sysadmin and...",
-    "company": {
-      "name": "Urrly",
-      "slug": "urrly",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "LLM",
-      "Azure",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Headquarters: Raleigh, NC Chief Technology Officer (CTO), Healthcare AI Platform Own the technology direction of a growing healthcare AI company and build an engineering organization that delivers predictably. This full-time role reports to the CEO and...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/urrly-chief-technology-officer-cto-healthcare-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/urrly-chief-technology-officer-cto-healthcare-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-06",
-    "expires_at": null,
-    "quality_score": 95,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Chief Technology Officer (CTO), Healthcare AI Platform",
-      "description": "Headquarters: Raleigh, NC Chief Technology Officer (CTO), Healthcare AI Platform Own the technology direction of a growing healthcare AI company and build an engineering organization that delivers predictably. This full-time role reports to the CEO and...",
-      "datePosted": "2026-12-06",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Urrly"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/urrly-chief-technology-officer-cto-healthcare-ai-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "bsa-compliance-lead-affirm-bank-affirm-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-affirm-bsa-compliance-lead-affirm-bank",
     "slug": "bsa-compliance-lead-affirm-bank-affirm-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-affirm-bsa-compliance-lead-affirm-bank",
     "title": "BSA Compliance Lead - Affirm Bank",
@@ -218,6 +273,663 @@
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/affirm-bsa-compliance-lead-affirm-bank?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
       "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "country-manager-brazil-clickhouse-usa-remoteok-1138645",
+    "slug": "country-manager-brazil-clickhouse-usa-remoteok-1138645",
+    "title": "Country Manager, Brazil",
+    "seo_title": "Remote Country Manager, Brazil Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote Country Manager, Brazil job at ClickHouse in USA. Explore LLM, AWS, GCP, Azure and remote AI jobs.",
+    "company": {
+      "name": "ClickHouse",
+      "slug": "clickhouse",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "Latin America",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "AWS",
+      "GCP",
+      "Azure",
+      "exec"
+    ],
+    "category": "Data Science",
+    "description_summary": "The Role We're hiring a Country Manager to lead and grow our Brazil business. You'll own the country sales strategy and execution, building and developing a high-performing enterprise sales team and turning a growing base of developer adoption and ClickHouse...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138645",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Country Manager, Brazil",
+      "description": "The Role We're hiring a Country Manager to lead and grow our Brazil business. You'll own the country sales strategy and execution, building and developing a high-performing enterprise sales team and turning a growing base of developer adoption and ClickHouse...",
+      "datePosted": "2026-12-06",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "ClickHouse"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138645",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "regional-vice-president-spanish-speaking-latin-america-clickhouse-usa-remoteok-1138644",
+    "slug": "regional-vice-president-spanish-speaking-latin-america-clickhouse-usa-remoteok-1138644",
+    "title": "Regional Vice President, Spanish-Speaking Latin America",
+    "seo_title": "Remote Regional Vice President, Spanish-Speaking Latin America Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote Regional Vice President, Spanish-Speaking Latin America job at ClickHouse in USA. Explore LLM, RAG, AWS, GCP and remote AI jobs.",
+    "company": {
+      "name": "ClickHouse",
+      "slug": "clickhouse",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "North America",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "RAG",
+      "AWS",
+      "GCP",
+      "Azure",
+      "other"
+    ],
+    "category": "Data Science",
+    "description_summary": "The Role Weâre hiring a Regional Vice President to lead and scale our Spanish-speaking Latin America business. Youâll own the regional sales strategy and execution, building and leading a high-performing team of Enterprise AEs and turning a growing base...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138644",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Regional Vice President, Spanish-Speaking Latin America",
+      "description": "The Role Weâre hiring a Regional Vice President to lead and scale our Spanish-speaking Latin America business. Youâll own the regional sales strategy and execution, building and leading a high-performing team of Enterprise AEs and turning a growing base...",
+      "datePosted": "2026-12-06",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "ClickHouse"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138644",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "staff-product-designer-equities-options-coinbase-usa-remoteok-1138640",
+    "slug": "staff-product-designer-equities-options-coinbase-usa-remoteok-1138640",
+    "title": "Staff Product Designer, Equities & Options",
+    "seo_title": "Remote Staff Product Designer, Equities & Options Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Staff Product Designer, Equities & Options job at Coinbase in USA. Explore AWS, Generative AI, design and remote AI jobs.",
+    "company": {
+      "name": "Coinbase",
+      "slug": "coinbase",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "AWS",
+      "Generative AI",
+      "design"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-equities-options-coinbase-1138640",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138640",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff Product Designer, Equities & Options",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with...",
+      "datePosted": "2026-12-06",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Coinbase"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138640",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-worldwide-remoteok-1138639",
+    "slug": "staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-worldwide-remoteok-1138639",
+    "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+    "seo_title": "Remote Staff AI Engineer - Grafana AI/ML | Germany | Remote Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Staff AI Engineer - Grafana AI/ML | Germany | Remote job at Grafana Labs in Worldwide. Explore LLM, OpenAI, RAG, Docker and remote AI...",
+    "company": {
+      "name": "Grafana Labs",
+      "slug": "grafana-labs",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Europe",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "OpenAI",
+      "RAG",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Prompt Engineering",
+      "Generative AI",
+      "programming"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138639",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and...",
+      "datePosted": "2026-12-06",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Grafana Labs"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138639",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-worldwide-remoteok-1138638",
+    "slug": "staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-worldwide-remoteok-1138638",
+    "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+    "seo_title": "Remote Staff AI Engineer - Grafana AI/ML | Spain | Remote Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Staff AI Engineer - Grafana AI/ML | Spain | Remote job at Grafana Labs in Worldwide. Explore LLM, OpenAI, RAG, Docker and remote AI...",
+    "company": {
+      "name": "Grafana Labs",
+      "slug": "grafana-labs",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Europe",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "OpenAI",
+      "RAG",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Prompt Engineering",
+      "Generative AI",
+      "programming"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138638",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and...",
+      "datePosted": "2026-12-06",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Grafana Labs"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138638",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-uk-remoteok-1138637",
+    "slug": "staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-uk-remoteok-1138637",
+    "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+    "seo_title": "Remote Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote Job in UK | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote job at Grafana Labs in UK. Explore LLM, OpenAI, RAG, Docker and remote AI...",
+    "company": {
+      "name": "Grafana Labs",
+      "slug": "grafana-labs",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "Remote - UK",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "OpenAI",
+      "RAG",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Prompt Engineering",
+      "Generative AI",
+      "programming"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138637",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+      "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and...",
+      "datePosted": "2026-12-06",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Grafana Labs"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138637",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "UK"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "software-engineer-coinbase-usa-remoteok-1138635",
+    "slug": "software-engineer-coinbase-usa-remoteok-1138635",
+    "title": "Software Engineer",
+    "seo_title": "Remote Software Engineer Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Software Engineer job at Coinbase in USA. Explore Python, AWS, Generative AI, programming and remote AI jobs.",
+    "company": {
+      "name": "Coinbase",
+      "slug": "coinbase",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "AWS",
+      "Generative AI",
+      "programming"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-software-engineer-coinbase-1138635",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138635",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Software Engineer",
+      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with...",
+      "datePosted": "2026-12-06",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Coinbase"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138635",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-z-os-systems-programmer-ensono-usa-remoteok-1138634",
+    "slug": "senior-z-os-systems-programmer-ensono-usa-remoteok-1138634",
+    "title": "Senior z/OS Systems Programmer",
+    "seo_title": "Remote Senior z/OS Systems Programmer Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Senior z/OS Systems Programmer job at Ensono in USA. Explore RAG, programming and remote AI jobs.",
+    "company": {
+      "name": "Ensono",
+      "slug": "ensono",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "programming"
+    ],
+    "category": "Robotics",
+    "description_summary": "At Ensono, our Purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things ! Â We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-z-os-systems-programmer-ensono-1138634",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138634",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior z/OS Systems Programmer",
+      "description": "At Ensono, our Purpose is to be a relentless ally, disrupting the status quo and unleashing our clients to Do Great Things ! Â We enable our clients to achieve key business outcomes that reshape how our world runs. As an expert technology adviser and managed...",
+      "datePosted": "2026-12-06",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Ensono"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138634",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-staff-technical-program-manager-observability-cribl-usa-remoteok-1138633",
+    "slug": "senior-staff-technical-program-manager-observability-cribl-usa-remoteok-1138633",
+    "title": "Senior Staff Technical Program Manager, Observability",
+    "seo_title": "Remote Senior Staff Technical Program Manager, Observability Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Senior Staff Technical Program Manager, Observability job at Cribl in USA. Explore AWS, Azure, programming and remote AI jobs.",
+    "company": {
+      "name": "Cribl",
+      "slug": "cribl",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "AWS",
+      "Azure",
+      "programming"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Join the company thatâs building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the worldâs biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138633",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Staff Technical Program Manager, Observability",
+      "description": "Join the company thatâs building the telemetry infrastructure for the AI era. At Cribl, we partner with IT and Security teams at many of the worldâs biggest enterprises, including half of the Fortune 100, to bridge the gap between AI ambition and...",
+      "datePosted": "2026-12-06",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Cribl"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138633",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "staff-software-engineer-developer-success-twilio-usa-remoteok-1138632",
+    "slug": "staff-software-engineer-developer-success-twilio-usa-remoteok-1138632",
+    "title": "Staff Software Engineer, Developer Success",
+    "seo_title": "Remote Staff Software Engineer, Developer Success Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Staff Software Engineer, Developer Success job at Twilio in USA. Explore RAG, programming and remote AI jobs.",
+    "company": {
+      "name": "Twilio",
+      "slug": "twilio",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "programming"
+    ],
+    "category": "Robotics",
+    "description_summary": "Who we areÂ At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ and empower millions of developers worldwide to craft personalized customer...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-developer-success-twilio-1138632",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138632",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff Software Engineer, Developer Success",
+      "description": "Who we areÂ At Twilio, weâre shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to Â hundreds of thousands of businessesÂ and empower millions of developers worldwide to craft personalized customer...",
+      "datePosted": "2026-12-06",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Twilio"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138632",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-manager-growth-marketing-strategy-analytics-reddit-usa-remoteok-1138630",
+    "slug": "senior-manager-growth-marketing-strategy-analytics-reddit-usa-remoteok-1138630",
+    "title": "Senior Manager, Growth Marketing Strategy & Analytics",
+    "seo_title": "Remote Senior Manager, Growth Marketing Strategy & Analytics Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote Senior Manager, Growth Marketing Strategy & Analytics job at Reddit in USA. Explore SQL, marketing and remote AI jobs.",
+    "company": {
+      "name": "Reddit",
+      "slug": "reddit",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "SQL",
+      "marketing"
+    ],
+    "category": "Data Science",
+    "description_summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-growth-marketing-strategy-analytics-reddit-1138630",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138630",
+    "published_at": "2026-12-06",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Manager, Growth Marketing Strategy & Analytics",
+      "description": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With...",
+      "datePosted": "2026-12-06",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Reddit"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138630",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
     },
     "ai_relevant": true
   },
@@ -1264,61 +1976,6 @@
     "ai_relevant": true
   },
   {
-    "id": "lifecycle-value-manager-france-everpure-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-everpure-lifecycle-value-manager-france",
-    "slug": "lifecycle-value-manager-france-everpure-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-everpure-lifecycle-value-manager-france",
-    "title": "Lifecycle Value Manager, France",
-    "seo_title": "Remote Lifecycle Value Manager, France Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Lifecycle Value Manager, France job at Everpure in Worldwide. Explore RAG, AWS, Sales and Marketing, Remote and remote AI jobs.",
-    "company": {
-      "name": "Everpure",
-      "slug": "everpure",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "Sales and Marketing",
-      "Remote"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Headquarters: Remote, France Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/everpure-lifecycle-value-manager-france?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/everpure-lifecycle-value-manager-france?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-    "published_at": "2026-12-06",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Lifecycle Value Manager, France",
-      "description": "Headquarters: Remote, France Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies...",
-      "datePosted": "2026-12-06",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Everpure"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/everpure-lifecycle-value-manager-france?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "manager-fraud-operations-affirm-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-affirm-manager-fraud-operations",
     "slug": "manager-fraud-operations-affirm-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-affirm-manager-fraud-operations",
     "title": "Manager, Fraud Operations",
@@ -2044,60 +2701,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/j-s-held-llc-sr-director-intellectual-property-ocean-tomo-a-part-of-j-s-held?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "technical-project-manager-network-and-infra-turner-townsend-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-turner-townsend-technical-project-mana",
-    "slug": "technical-project-manager-network-and-infra-turner-townsend-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-turner-townsend-technical-project-mana",
-    "title": "Technical Project Manager - Network and Infra",
-    "seo_title": "Remote Technical Project Manager - Network and Infra Job | Data Analytics Jobs",
-    "seo_description": "Apply for a remote Technical Project Manager - Network and Infra job at Turner & Townsend in Worldwide. Explore RAG, Management and Finance, Remote and...",
-    "company": {
-      "name": "Turner & Townsend",
-      "slug": "turner-townsend",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Management and Finance",
-      "Remote"
-    ],
-    "category": "Data Analytics",
-    "description_summary": "Headquarters: UK wide, UK, United Kingdom Company Description At Turner & Townsend we’re passionate about making the difference – we are committed to delivering Sustainable Net Zero outcomes for our clients, helping our people to realize their potential, and...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/turner-townsend-technical-project-manager-network-and-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/turner-townsend-technical-project-manager-network-and-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "published_at": "2026-12-06",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Technical Project Manager - Network and Infra",
-      "description": "Headquarters: UK wide, UK, United Kingdom Company Description At Turner & Townsend we’re passionate about making the difference – we are committed to delivering Sustainable Net Zero outcomes for our clients, helping our people to realize their potential, and...",
-      "datePosted": "2026-12-06",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Turner & Townsend"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/turner-townsend-technical-project-manager-network-and-infra?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -4309,74 +4912,6 @@
     "ai_relevant": true
   },
   {
-    "id": "director-outbound-operations-growth-development-foodsmart-usa-remoteok-1138528",
-    "slug": "director-outbound-operations-growth-development-foodsmart-usa-remoteok-1138528",
-    "title": "Director, Outbound Operations & Growth Development",
-    "seo_title": "Remote Director, Outbound Operations & Growth Development Job in USA | NLP Jobs",
-    "seo_description": "Apply for a remote Director, Outbound Operations & Growth Development job at Foodsmart in USA. Explore LLM, RAG, marketing and remote AI jobs.",
-    "company": {
-      "name": "Foodsmart",
-      "slug": "foodsmart",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": 120000,
-    "salary_max": 145000,
-    "salary_currency": "USD",
-    "skills": [
-      "LLM",
-      "RAG",
-      "marketing"
-    ],
-    "category": "NLP",
-    "description_summary": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-director-outbound-operations-growth-development-foodsmart-1138528",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138528",
-    "published_at": "2026-12-04",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Director, Outbound Operations & Growth Development",
-      "description": "About Foodsmart: Foodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personalized clinical nutrition care, behavior change...",
-      "datePosted": "2026-12-04",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Foodsmart"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138528",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 120000,
-          "maxValue": 145000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "senior-hr-business-partner-lyra-health-uk-remoteok-1138572",
     "slug": "senior-hr-business-partner-lyra-health-uk-remoteok-1138572",
     "title": "Senior HR Business Partner",
@@ -4484,64 +5019,6 @@
       },
       "directApply": false,
       "url": "https://remoteok.com/remote-jobs/1138559",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "master-class-business-consultant-life-sciences-consulting-veeva-systems-usa-remoteok-1138534",
-    "slug": "master-class-business-consultant-life-sciences-consulting-veeva-systems-usa-remoteok-1138534",
-    "title": "Master Class - Business Consultant - Life Sciences Consulting",
-    "seo_title": "Remote Master Class - Business Consultant - Life Sciences Consulting Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Master Class - Business Consultant - Life Sciences Consulting job at Veeva Systems in USA. Explore RAG, AWS, other and remote AI jobs.",
-    "company": {
-      "name": "Veeva Systems",
-      "slug": "veeva-systems",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "other"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Veeva is the industry cloud for Life Sciences. We are enabling agentic biopharma through applications, agents, data, and consulting working together. Learn more about our products, vision, values, and status as a Public Benefit Corporation (PBC) on our...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138534",
-    "published_at": "2026-12-04",
-    "expires_at": null,
-    "quality_score": 95,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Master Class - Business Consultant - Life Sciences Consulting",
-      "description": "Veeva is the industry cloud for Life Sciences. We are enabling agentic biopharma through applications, agents, data, and consulting working together. Learn more about our products, vision, values, and status as a Public Benefit Corporation (PBC) on our...",
-      "datePosted": "2026-12-04",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Veeva Systems"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138534",
       "jobLocationType": "TELECOMMUTE",
       "applicantLocationRequirements": {
         "@type": "Country",
@@ -5062,120 +5539,6 @@
     "ai_relevant": true
   },
   {
-    "id": "senior-enterprise-account-executive-ii-salsify-uk-remoteok-1138542",
-    "slug": "senior-enterprise-account-executive-ii-salsify-uk-remoteok-1138542",
-    "title": "Senior Enterprise Account Executive II",
-    "seo_title": "Remote Senior Enterprise Account Executive II Job in UK | Robotics Jobs",
-    "seo_description": "Apply for a remote Senior Enterprise Account Executive II job at Salsify in UK. Explore RAG, sales and remote AI jobs.",
-    "company": {
-      "name": "Salsify",
-      "slug": "salsify",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "UK",
-    "city": null,
-    "location": "UK Only",
-    "location_label": "Remote - UK",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "sales"
-    ],
-    "category": "Robotics",
-    "description_summary": "Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and retailers in over 80 countries collaborate to win...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-enterprise-account-executive-ii-salsify-1138542",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138542",
-    "published_at": "2026-12-04",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Enterprise Account Executive II",
-      "description": "Come join a company who is a key leader in the industry scaling the next core commerce infrastructure and on the path from $100M to $500M! Founded in 2012, Salsify helps brand manufacturers, distributors, and retailers in over 80 countries collaborate to win...",
-      "datePosted": "2026-12-04",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Salsify"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138542",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "UK"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "commercial-account-executive-named-east-gitlab-usa-remoteok-1138538",
-    "slug": "commercial-account-executive-named-east-gitlab-usa-remoteok-1138538",
-    "title": "Commercial Account Executive, Named - East",
-    "seo_title": "Remote Commercial Account Executive, Named - East Job in USA | MLOps Jobs",
-    "seo_description": "Apply for a remote Commercial Account Executive, Named - East job at GitLab in USA. Explore RAG, sales and remote AI jobs.",
-    "company": {
-      "name": "GitLab",
-      "slug": "gitlab",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "sales"
-    ],
-    "category": "MLOps",
-    "description_summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-commercial-account-executive-named-east-gitlab-1138538",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138538",
-    "published_at": "2026-12-04",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Commercial Account Executive, Named - East",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million...",
-      "datePosted": "2026-12-04",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "GitLab"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138538",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "customer-success-manager-german-speaking-sonatype-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-sonatype-customer-success-manager-german-speakin",
     "slug": "customer-success-manager-german-speaking-sonatype-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-sonatype-customer-success-manager-german-speakin",
     "title": "Customer Success Manager - German Speaking",
@@ -5227,60 +5590,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/sonatype-customer-success-manager-german-speaking?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "sr-staff-qualitative-product-researcher-ads-pinterest-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-pinterest-sr-staff-qualitative-product-resea",
-    "slug": "sr-staff-qualitative-product-researcher-ads-pinterest-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-pinterest-sr-staff-qualitative-product-resea",
-    "title": "Sr. Staff Qualitative Product Researcher, Ads",
-    "seo_title": "Remote Sr. Staff Qualitative Product Researcher, Ads Job | Data Science Jobs",
-    "seo_description": "Apply for a remote Sr. Staff Qualitative Product Researcher, Ads job at Pinterest in Worldwide. Explore AWS, Design, Remote and remote AI jobs.",
-    "company": {
-      "name": "Pinterest",
-      "slug": "pinterest",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "AWS",
-      "Design",
-      "Remote"
-    ],
-    "category": "Data Science",
-    "description_summary": "Headquarters: Seattle, WA, USA; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-qualitative-product-researcher-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-qualitative-product-researcher-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "published_at": "2026-12-04",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Sr. Staff Qualitative Product Researcher, Ads",
-      "description": "Headquarters: Seattle, WA, USA; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we’re on a mission to...",
-      "datePosted": "2026-12-04",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Pinterest"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-staff-qualitative-product-researcher-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -5348,150 +5657,6 @@
     "ai_relevant": true
   },
   {
-    "id": "technical-consultant-business-central-mid-market-ramp-worldwide-remoteok-1138530",
-    "slug": "technical-consultant-business-central-mid-market-ramp-worldwide-remoteok-1138530",
-    "title": "Technical Consultant Business Central Mid Market",
-    "seo_title": "Remote Technical Consultant Business Central Mid Market Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Technical Consultant Business Central Mid Market job at Ramp in Worldwide. Explore RAG, consulting, design, saas and remote AI jobs.",
-    "company": {
-      "name": "Ramp",
-      "slug": "ramp",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "",
-    "location_label": "Worldwide",
-    "remote_type": "unknown",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": 151000,
-    "salary_max": 231000,
-    "salary_currency": "USD",
-    "skills": [
-      "RAG",
-      "consulting",
-      "design",
-      "saas",
-      "embedded",
-      "sys admin",
-      "technical",
-      "customer support",
-      "testing",
-      "travel",
-      "accounting",
-      "finance"
-    ],
-    "category": "Robotics",
-    "description_summary": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138530",
-    "published_at": "2026-12-04",
-    "expires_at": null,
-    "quality_score": 80,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Technical Consultant Business Central Mid Market",
-      "description": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging...",
-      "datePosted": "2026-12-04",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Ramp"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138530",
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 151000,
-          "maxValue": 231000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "technical-consultant-s-4hana-enterprise-ramp-worldwide-remoteok-1138529",
-    "slug": "technical-consultant-s-4hana-enterprise-ramp-worldwide-remoteok-1138529",
-    "title": "Technical Consultant S 4HANA Enterprise",
-    "seo_title": "Remote Technical Consultant S 4HANA Enterprise Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Technical Consultant S 4HANA Enterprise job at Ramp in Worldwide. Explore RAG, consulting, design, saas and remote AI jobs.",
-    "company": {
-      "name": "Ramp",
-      "slug": "ramp",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "",
-    "location_label": "Worldwide",
-    "remote_type": "unknown",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": 217000,
-    "salary_max": 220000,
-    "salary_currency": "USD",
-    "skills": [
-      "RAG",
-      "consulting",
-      "design",
-      "saas",
-      "embedded",
-      "sys admin",
-      "technical",
-      "customer support",
-      "testing",
-      "dev",
-      "travel",
-      "accounting"
-    ],
-    "category": "Robotics",
-    "description_summary": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138529",
-    "published_at": "2026-12-04",
-    "expires_at": null,
-    "quality_score": 80,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Technical Consultant S 4HANA Enterprise",
-      "description": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging...",
-      "datePosted": "2026-12-04",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Ramp"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138529",
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 217000,
-          "maxValue": 220000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
     "slug": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
     "title": "Applied AI Architect, Industries",
@@ -5545,204 +5710,6 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "applied-scientist-one-usa-remoteok-1138515",
-    "slug": "applied-scientist-one-usa-remoteok-1138515",
-    "title": "Applied Scientist",
-    "seo_title": "Remote Applied Scientist Job in USA | Machine Learning Jobs",
-    "seo_description": "Apply for a remote Applied Scientist job at ONE in USA. Explore Python, Machine Learning, Deep Learning, PyTorch and remote AI jobs.",
-    "company": {
-      "name": "ONE",
-      "slug": "one",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": 210000,
-    "salary_max": 260000,
-    "salary_currency": "USD",
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "Deep Learning",
-      "PyTorch",
-      "Scikit-learn",
-      "LLM",
-      "RAG",
-      "AWS",
-      "programming"
-    ],
-    "category": "Machine Learning",
-    "description_summary": "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. Weâre fixing it. And weâre moving fast. Weâre an...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-applied-scientist-one-1138515",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138515",
-    "published_at": "2026-12-03",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied Scientist",
-      "description": "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. Weâre fixing it. And weâre moving fast. Weâre an...",
-      "datePosted": "2026-12-03",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "ONE"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138515",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 210000,
-          "maxValue": 260000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "product-partnerships-manager-one-usa-remoteok-1138514",
-    "slug": "product-partnerships-manager-one-usa-remoteok-1138514",
-    "title": "Product Partnerships Manager",
-    "seo_title": "Remote Product Partnerships Manager Job in USA | Robotics Jobs",
-    "seo_description": "Apply for a remote Product Partnerships Manager job at ONE in USA. Explore RAG, programming and remote AI jobs.",
-    "company": {
-      "name": "ONE",
-      "slug": "one",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": 160000,
-    "salary_max": 180000,
-    "salary_currency": "USD",
-    "skills": [
-      "RAG",
-      "programming"
-    ],
-    "category": "Robotics",
-    "description_summary": "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. Weâre fixing it. And weâre moving fast. Weâre an...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-product-partnerships-manager-one-1138514",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138514",
-    "published_at": "2026-12-03",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Product Partnerships Manager",
-      "description": "About OnePay OnePay is the consumer fintech trusted by millions of Americans to make money better. Our financial system is broken. High fees, low rates, and too few ways to actually grow your money. Weâre fixing it. And weâre moving fast. Weâre an...",
-      "datePosted": "2026-12-03",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "ONE"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138514",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 160000,
-          "maxValue": 180000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-civil-structural-forensic-engineer-j-s-held-llc-usa-remoteok-1138527",
-    "slug": "senior-civil-structural-forensic-engineer-j-s-held-llc-usa-remoteok-1138527",
-    "title": "Senior Civil/Structural Forensic Engineer",
-    "seo_title": "Remote Senior Civil/Structural Forensic Engineer Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Senior Civil/Structural Forensic Engineer job at J.S. Held LLC in USA. Explore RAG, sales and remote AI jobs.",
-    "company": {
-      "name": "J.S. Held LLC",
-      "slug": "j-s-held-llc",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "sales"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Company Description Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work? J.S. Held is a global consulting firm that combines technical, scientific, financial, and...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-civil-structural-forensic-engineer-j-s-held-llc-1138527",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138527",
-    "published_at": "2026-12-03",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Civil/Structural Forensic Engineer",
-      "description": "Company Description Are you looking to join an organization that is growing and dynamic? What about a high-energy, collaborative environment that rewards hard work? J.S. Held is a global consulting firm that combines technical, scientific, financial, and...",
-      "datePosted": "2026-12-03",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "J.S. Held LLC"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138527",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
     },
     "ai_relevant": true
   },
