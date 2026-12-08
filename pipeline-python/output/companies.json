@@ -1,38 +1,73 @@
 [
   {
-    "name": "anthropic",
+    "name": "Anthropic",
     "slug": "anthropic",
     "logo_url": null,
     "website": null,
-    "jobs_count": 81
+    "jobs_count": 82
   },
   {
     "name": "Grafana Labs",
     "slug": "grafana-labs",
     "logo_url": null,
     "website": null,
-    "jobs_count": 6
+    "jobs_count": 7
+  },
+  {
+    "name": "Sezzle",
+    "slug": "sezzle",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
   },
   {
     "name": "Reddit",
     "slug": "reddit",
     "logo_url": null,
     "website": null,
-    "jobs_count": 5
+    "jobs_count": 4
   },
   {
-    "name": "GitLab",
-    "slug": "gitlab",
+    "name": "Affirm",
+    "slug": "affirm",
     "logo_url": null,
     "website": null,
-    "jobs_count": 5
+    "jobs_count": 3
+  },
+  {
+    "name": "Miratech",
+    "slug": "miratech",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "Intermedia",
+    "slug": "intermedia",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "Tailscale",
+    "slug": "tailscale",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
   },
   {
     "name": "Twilio",
     "slug": "twilio",
     "logo_url": null,
     "website": null,
-    "jobs_count": 4
+    "jobs_count": 3
+  },
+  {
+    "name": "Instacart",
+    "slug": "instacart",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
   },
   {
     "name": "ÅURA",
@@ -49,32 +84,11 @@
     "jobs_count": 3
   },
   {
-    "name": "Upstart",
-    "slug": "upstart",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
     "name": "TRM Labs",
     "slug": "trm-labs",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
-  },
-  {
-    "name": "Miratech",
-    "slug": "miratech",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
-    "name": "Socket",
-    "slug": "socket",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
   },
   {
     "name": "AECOM",
@@ -84,36 +98,22 @@
     "jobs_count": 2
   },
   {
-    "name": "Coder Technologies Inc.",
-    "slug": "coder-technologies-inc",
+    "name": "Samsara",
+    "slug": "samsara",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "Juniper Square",
-    "slug": "juniper-square",
+    "name": "Pinterest",
+    "slug": "pinterest",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "Valsoft Corporation",
-    "slug": "valsoft-corporation",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Sezzle",
-    "slug": "sezzle",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Ping Identity",
-    "slug": "ping-identity",
+    "name": "Upstart",
+    "slug": "upstart",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -126,15 +126,22 @@
     "jobs_count": 2
   },
   {
-    "name": "Mercury",
-    "slug": "mercury",
+    "name": "Ping Identity",
+    "slug": "ping-identity",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "Intermedia",
-    "slug": "intermedia",
+    "name": "Coder Technologies Inc.",
+    "slug": "coder-technologies-inc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "GitLab",
+    "slug": "gitlab",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -168,29 +175,155 @@
     "jobs_count": 2
   },
   {
-    "name": "MedZed",
-    "slug": "medzed",
+    "name": "Hitachi Solutions",
+    "slug": "hitachi-solutions",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Shadow Objects",
-    "slug": "shadow-objects",
+    "name": "Alina Telehealth",
+    "slug": "alina-telehealth",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "SaniSure",
-    "slug": "sanisure",
+    "name": "M3USA",
+    "slug": "m3usa",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Celonis",
-    "slug": "celonis",
+    "name": "Veeva Systems",
+    "slug": "veeva-systems",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "CVEDIA",
+    "slug": "cvedia",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Acera",
+    "slug": "acera",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Offchain Labs",
+    "slug": "offchain-labs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "&Open",
+    "slug": "open",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Valsoft Corporation",
+    "slug": "valsoft-corporation",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Seeq",
+    "slug": "seeq",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "ECP",
+    "slug": "ecp",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Okta",
+    "slug": "okta",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Zscaler",
+    "slug": "zscaler",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Glean",
+    "slug": "glean",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Lattice",
+    "slug": "lattice",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Coinbase",
+    "slug": "coinbase",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Stripe",
+    "slug": "stripe",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Dropbox",
+    "slug": "dropbox",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Socket",
+    "slug": "socket",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Impruvon",
+    "slug": "impruvon",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "NECSWS",
+    "slug": "necsws",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Clarium",
+    "slug": "clarium",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -210,36 +343,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Raya",
-    "slug": "raya",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "agiloft",
     "slug": "agiloft",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Dispel",
-    "slug": "dispel",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "M-Files",
-    "slug": "m-files",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Lattice",
-    "slug": "lattice",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -252,13 +357,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Dropbox",
-    "slug": "dropbox",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "LaunchDarkly",
     "slug": "launchdarkly",
     "logo_url": null,
@@ -266,71 +364,15 @@
     "jobs_count": 1
   },
   {
-    "name": "Tines",
-    "slug": "tines",
+    "name": "Snowflake",
+    "slug": "snowflake",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Tailscale",
-    "slug": "tailscale",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Instacart",
-    "slug": "instacart",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Affirm",
-    "slug": "affirm",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Samsara",
-    "slug": "samsara",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Zscaler",
-    "slug": "zscaler",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Pendo",
-    "slug": "pendo",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Stripe",
-    "slug": "stripe",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Coinbase",
-    "slug": "coinbase",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Pinterest",
-    "slug": "pinterest",
+    "name": "CFRA Research",
+    "slug": "cfra-research",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -364,15 +406,15 @@
     "jobs_count": 1
   },
   {
-    "name": "Cribl",
-    "slug": "cribl",
+    "name": "Juniper Square",
+    "slug": "juniper-square",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "FinStrat Management",
-    "slug": "finstrat-management",
+    "name": "Cribl",
+    "slug": "cribl",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -429,20 +471,6 @@
   {
     "name": "ElevenLabs",
     "slug": "elevenlabs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Included Health",
-    "slug": "included-health",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Advantmed",
-    "slug": "advantmed",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
