@@ -11,39 +11,60 @@
     "slug": "lemon-io",
     "logo_url": null,
     "website": null,
-    "jobs_count": 5
+    "jobs_count": 4
   },
   {
-    "name": "Twilio",
-    "slug": "twilio",
+    "name": "Reddit",
+    "slug": "reddit",
     "logo_url": null,
     "website": null,
-    "jobs_count": 4
+    "jobs_count": 3
   },
   {
     "name": "Everpure",
     "slug": "everpure",
     "logo_url": null,
     "website": null,
-    "jobs_count": 4
+    "jobs_count": 3
   },
   {
     "name": "Grafana Labs",
     "slug": "grafana-labs",
     "logo_url": null,
     "website": null,
-    "jobs_count": 3
+    "jobs_count": 2
   },
   {
-    "name": "Level AI",
-    "slug": "level-ai",
+    "name": "Coinbase",
+    "slug": "coinbase",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "Dropbox",
-    "slug": "dropbox",
+    "name": "Okta",
+    "slug": "okta",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Upstart",
+    "slug": "upstart",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "LaunchDarkly",
+    "slug": "launchdarkly",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Level AI",
+    "slug": "level-ai",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -56,13 +77,6 @@
     "jobs_count": 2
   },
   {
-    "name": "GitLab",
-    "slug": "gitlab",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Intermedia",
     "slug": "intermedia",
     "logo_url": null,
@@ -70,29 +84,71 @@
     "jobs_count": 2
   },
   {
-    "name": "Henry Schein One",
-    "slug": "henry-schein-one",
+    "name": "Fluent, LLC",
+    "slug": "fluent-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Macmillan",
-    "slug": "macmillan",
+    "name": "Model N",
+    "slug": "model-n",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "REVCO SOLUTIONS",
-    "slug": "revco-solutions",
+    "name": "Keeper Security",
+    "slug": "keeper-security",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Conduent",
-    "slug": "conduent",
+    "name": "Stripe",
+    "slug": "stripe",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Pinterest",
+    "slug": "pinterest",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Zscaler",
+    "slug": "zscaler",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Transfr",
+    "slug": "transfr",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Chaos",
+    "slug": "chaos",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "D2B",
+    "slug": "d2b",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Turing Enterprise Inc.",
+    "slug": "turing-enterprise-inc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -126,20 +182,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Reddit",
-    "slug": "reddit",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Ping Identity",
-    "slug": "ping-identity",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Cloudflare",
     "slug": "cloudflare",
     "logo_url": null,
@@ -147,15 +189,15 @@
     "jobs_count": 1
   },
   {
-    "name": "Keeper Security",
-    "slug": "keeper-security",
+    "name": "Dropbox",
+    "slug": "dropbox",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Pinterest",
-    "slug": "pinterest",
+    "name": "The Nielsen Company",
+    "slug": "the-nielsen-company",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -184,13 +226,6 @@
   {
     "name": "Collibra",
     "slug": "collibra",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "JetBrains",
-    "slug": "jetbrains",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -329,6 +364,13 @@
     "jobs_count": 1
   },
   {
+    "name": "GitLab",
+    "slug": "gitlab",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Ensono",
     "slug": "ensono",
     "logo_url": null,
@@ -336,8 +378,8 @@
     "jobs_count": 1
   },
   {
-    "name": "LastPass",
-    "slug": "lastpass",
+    "name": "Twilio",
+    "slug": "twilio",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -385,13 +427,6 @@
     "jobs_count": 1
   },
   {
-    "name": "ECP",
-    "slug": "ecp",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "VXI Global Solutions",
     "slug": "vxi-global-solutions",
     "logo_url": null,
@@ -408,13 +443,6 @@
   {
     "name": "Barn2",
     "slug": "barn2",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Grouse Software Labs Inc",
-    "slug": "grouse-software-labs-inc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -457,13 +485,6 @@
   {
     "name": "Elvoro",
     "slug": "elvoro",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Upstart",
-    "slug": "upstart",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
