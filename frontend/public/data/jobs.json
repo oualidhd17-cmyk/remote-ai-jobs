@@ -1,13 +1,13 @@
 [
   {
-    "id": "software-architect-system-designer-100-remote-powerprozesse-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-powerprozesse-software-architect-syste",
-    "slug": "software-architect-system-designer-100-remote-powerprozesse-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-powerprozesse-software-architect-syste",
-    "title": "Software-Architect / System-Designer (100% Remote)",
-    "seo_title": "Remote Software-Architect / System-Designer (100% Remote) Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Software-Architect / System-Designer (100% Remote) job at Powerprozesse in Worldwide. Explore RAG, Design, Remote and remote AI jobs.",
+    "id": "project-manager-rootstock-software-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-rootstock-software-project-manager",
+    "slug": "project-manager-rootstock-software-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-rootstock-software-project-manager",
+    "title": "Project Manager",
+    "seo_title": "Remote Project Manager Job | Data Science Jobs",
+    "seo_description": "Apply for a remote Project Manager job at Rootstock Software in Worldwide. Explore RAG, Customer Support, Remote and remote AI jobs.",
     "company": {
-      "name": "Powerprozesse",
-      "slug": "powerprozesse",
+      "name": "Rootstock Software",
+      "slug": "rootstock-software",
       "logo_url": null,
       "website": null
     },
@@ -17,21 +17,78 @@
     "location_label": "Remote - Worldwide",
     "remote_type": "remote",
     "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
+    "experience_level": "intern",
+    "visa_sponsorship": true,
     "salary_min": null,
     "salary_max": null,
     "salary_currency": null,
     "skills": [
       "RAG",
-      "Design",
+      "Customer Support",
       "Remote"
     ],
-    "category": "AI Engineering",
-    "description_summary": "Headquarters: Tirana, Central Albania, Albania URL: https://www.powerprozesse.de We're looking for an experienced Software Architect / Fullstack Developer who thinks like a Systems Designer: someone who reaches for schema diagrams and load assumptions before...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/powerprozesse-software-architect-system-designer-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "category": "Data Science",
+    "description_summary": "Headquarters: Remote About Rootstock Rootstock Software builds Cloud ERP for manufacturers, distributors, and supply chain teams, native to the Salesforce Platform. Our customers run inventory, production, and supply chain operations on Rootstock, and we are...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/rootstock-software-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/powerprozesse-software-architect-system-designer-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "source_url": "https://weworkremotely.com/remote-jobs/rootstock-software-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "published_at": "2026-12-14",
+    "expires_at": null,
+    "quality_score": 95,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Project Manager",
+      "description": "Headquarters: Remote About Rootstock Rootstock Software builds Cloud ERP for manufacturers, distributors, and supply chain teams, native to the Salesforce Platform. Our customers run inventory, production, and supply chain operations on Rootstock, and we are...",
+      "datePosted": "2026-12-14",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Rootstock Software"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/rootstock-software-project-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "enterprise-security-engineer-trm-labs-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-trm-labs-enterprise-security-engineer",
+    "slug": "enterprise-security-engineer-trm-labs-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-trm-labs-enterprise-security-engineer",
+    "title": "Enterprise Security Engineer",
+    "seo_title": "Remote Enterprise Security Engineer Job | Data Science Jobs",
+    "seo_description": "Apply for a remote Enterprise Security Engineer job at TRM Labs in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "TRM Labs",
+      "slug": "trm-labs",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AWS",
+      "DevOps and Sysadmin",
+      "Remote"
+    ],
+    "category": "Data Science",
+    "description_summary": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "published_at": "2026-12-14",
     "expires_at": null,
     "quality_score": 85,
@@ -39,16 +96,232 @@
     "schema": {
       "@context": "https://schema.org",
       "@type": "JobPosting",
-      "title": "Software-Architect / System-Designer (100% Remote)",
-      "description": "Headquarters: Tirana, Central Albania, Albania URL: https://www.powerprozesse.de We're looking for an experienced Software Architect / Fullstack Developer who thinks like a Systems Designer: someone who reaches for schema diagrams and load assumptions before...",
+      "title": "Enterprise Security Engineer",
+      "description": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and...",
+      "datePosted": "2026-12-14",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "TRM Labs"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-network-engineer-peering-interconnection-vultr-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-vultr-senior-network-engineer-peering-interc",
+    "slug": "senior-network-engineer-peering-interconnection-vultr-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-vultr-senior-network-engineer-peering-interc",
+    "title": "Senior Network Engineer - Peering & Interconnection",
+    "seo_title": "Remote Senior Network Engineer - Peering & Interconnection Job | Robotics Jobs",
+    "seo_description": "Apply for a remote Senior Network Engineer - Peering & Interconnection job at Vultr in Worldwide. Explore RAG, AWS, Full-Stack Programming, Remote and...",
+    "company": {
+      "name": "Vultr",
+      "slug": "vultr",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "Full-Stack Programming",
+      "Remote"
+    ],
+    "category": "Robotics",
+    "description_summary": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations,...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "published_at": "2026-12-14",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Network Engineer - Peering & Interconnection",
+      "description": "Headquarters: Remote - United States Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations,...",
+      "datePosted": "2026-12-14",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Vultr"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-peering-interconnection?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "customer-success-manager-digital-brasilia-salesforce-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-salesforce-customer-success-manager-digital-b",
+    "slug": "customer-success-manager-digital-brasilia-salesforce-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-salesforce-customer-success-manager-digital-b",
+    "title": "Customer Success Manager - Digital- BRASILIA",
+    "seo_title": "Remote Customer Success Manager - Digital- BRASILIA Job | Robotics Jobs",
+    "seo_description": "Apply for a remote Customer Success Manager - Digital- BRASILIA job at Salesforce in Worldwide. Explore RAG, Customer Support, Remote and remote AI jobs.",
+    "company": {
+      "name": "Salesforce",
+      "slug": "salesforce",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Customer Support",
+      "Remote"
+    ],
+    "category": "Robotics",
+    "description_summary": "Headquarters: Brazil - Remote To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Customer Success Job Details About Salesforce Salesforce is the #1...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/salesforce-customer-success-manager-digital-brasilia?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/salesforce-customer-success-manager-digital-brasilia?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "published_at": "2026-12-14",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Customer Success Manager - Digital- BRASILIA",
+      "description": "Headquarters: Brazil - Remote To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Customer Success Job Details About Salesforce Salesforce is the #1...",
+      "datePosted": "2026-12-14",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Salesforce"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/salesforce-customer-success-manager-digital-brasilia?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-accountant-sailpoint-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-sailpoint-senior-accountant",
+    "slug": "senior-accountant-sailpoint-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-sailpoint-senior-accountant",
+    "title": "Senior Accountant",
+    "seo_title": "Remote Senior Accountant Job | Robotics Jobs",
+    "seo_description": "Apply for a remote Senior Accountant job at SailPoint in Worldwide. Explore RAG, Customer Support, Remote and remote AI jobs.",
+    "company": {
+      "name": "SailPoint",
+      "slug": "sailpoint",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Customer Support",
+      "Remote"
+    ],
+    "category": "Robotics",
+    "description_summary": "Headquarters: Remote (Mexico) SailPoint is seeking a Senior Accountant to join our growing Global Accounting Team. In this role, you will play a critical part in maintaining our world-wide general ledger while serving as a champion for process modernization....",
+    "apply_url": "https://weworkremotely.com/remote-jobs/sailpoint-senior-accountant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/sailpoint-senior-accountant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "published_at": "2026-12-14",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Accountant",
+      "description": "Headquarters: Remote (Mexico) SailPoint is seeking a Senior Accountant to join our growing Global Accounting Team. In this role, you will play a critical part in maintaining our world-wide general ledger while serving as a champion for process modernization....",
+      "datePosted": "2026-12-14",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "SailPoint"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/sailpoint-senior-accountant?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "network-engineer-ii-in-ind-3rd-shift-rackspace-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-rackspace-network-engineer-ii-in-ind-3rd-shift",
+    "slug": "network-engineer-ii-in-ind-3rd-shift-rackspace-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-rackspace-network-engineer-ii-in-ind-3rd-shift",
+    "title": "Network Engineer II - IN (IND - 3rd Shift)",
+    "seo_title": "Remote Network Engineer II - IN (IND - 3rd Shift) Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Network Engineer II - IN (IND - 3rd Shift) job at Rackspace in Worldwide. Explore Customer Support, Remote and remote AI jobs.",
+    "company": {
+      "name": "Rackspace",
+      "slug": "rackspace",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Customer Support",
+      "Remote"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Headquarters: IND-Work from Home-Remote • Requires working knowledge and experience in own job discipline and broadens capabilities • Continues to build knowledge of the company, processes and customers • Performs a range of assignments related to job...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "published_at": "2026-12-14",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Network Engineer II - IN (IND - 3rd Shift)",
+      "description": "Headquarters: IND-Work from Home-Remote • Requires working knowledge and experience in own job discipline and broadens capabilities • Continues to build knowledge of the company, processes and customers • Performs a range of assignments related to job...",
       "datePosted": "2026-12-14",
       "employmentType": "FULL_TIME",
       "hiringOrganization": {
         "@type": "Organization",
-        "name": "Powerprozesse"
+        "name": "Rackspace"
       },
       "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/powerprozesse-software-architect-system-designer-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/rackspace-network-engineer-ii-in-ind-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -110,22 +383,22 @@
     "ai_relevant": true
   },
   {
-    "id": "staff-software-engineer-deployment-anthropic-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-anthropic-staff-software-engineer-deployment",
-    "slug": "staff-software-engineer-deployment-anthropic-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-anthropic-staff-software-engineer-deployment",
-    "title": "Staff+ Software Engineer, Deployment",
-    "seo_title": "Remote Staff+ Software Engineer, Deployment Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Staff+ Software Engineer, Deployment job at Anthropic in Worldwide. Explore RAG, Kubernetes, AWS, GCP and remote AI jobs.",
+    "id": "applied-ai-architect-beneficial-deployments-global-education-anthropic-uk-greenhouse-anthropic-5502942008",
+    "slug": "applied-ai-architect-beneficial-deployments-global-education-anthropic-uk-greenhouse-anthropic-5502942008",
+    "title": "Applied AI Architect, Beneficial Deployments (Global Education)",
+    "seo_title": "Remote Applied AI Architect, Beneficial Deployments (Global Education) Job in UK | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Beneficial Deployments (Global Education) job at anthropic in UK. Explore LLM, RAG, AWS, Applied AI and remote AI...",
     "company": {
-      "name": "Anthropic",
+      "name": "anthropic",
       "slug": "anthropic",
       "logo_url": null,
       "website": null
     },
-    "country": "Worldwide",
+    "country": "UK",
     "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
+    "location": "London, UK",
+    "location_label": "London, UK",
+    "remote_type": "hybrid",
     "employment_type": "internship",
     "experience_level": "intern",
     "visa_sponsorship": true,
@@ -133,36 +406,159 @@
     "salary_max": null,
     "salary_currency": null,
     "skills": [
+      "LLM",
       "RAG",
-      "Kubernetes",
       "AWS",
-      "GCP",
-      "DevOps and Sysadmin",
-      "Remote"
+      "Applied AI",
+      "London, UK"
     ],
     "category": "AI Engineering",
-    "description_summary": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-13",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502942008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502942008",
+    "published_at": "2026-12-14",
     "expires_at": null,
-    "quality_score": 95,
+    "quality_score": 75,
     "status": "published",
     "schema": {
       "@context": "https://schema.org",
       "@type": "JobPosting",
-      "title": "Staff+ Software Engineer, Deployment",
-      "description": "Headquarters: Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and...",
-      "datePosted": "2026-12-13",
+      "title": "Applied AI Architect, Beneficial Deployments (Global Education)",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-14",
       "employmentType": "INTERN",
       "hiringOrganization": {
         "@type": "Organization",
-        "name": "Anthropic"
+        "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-staff-software-engineer-deployment?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502942008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-tokyo-anthropic-worldwide-greenhouse-anthropic-5509643008",
+    "slug": "applied-ai-architect-tokyo-anthropic-worldwide-greenhouse-anthropic-5509643008",
+    "title": "Applied AI Architect (Tokyo)",
+    "seo_title": "Remote Applied AI Architect (Tokyo) Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect (Tokyo) job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Tokyo, Japan",
+    "location_label": "Tokyo, Japan",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Tokyo, Japan"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
+    "published_at": "2026-12-14",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect (Tokyo)",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-14",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "regional-sales-director-commercial-new-york-clickhouse-usa-remoteok-1138908",
+    "slug": "regional-sales-director-commercial-new-york-clickhouse-usa-remoteok-1138908",
+    "title": "Regional Sales Director - Commercial, New York",
+    "seo_title": "Remote Regional Sales Director - Commercial, New York Job in USA | Data Analytics Jobs",
+    "seo_description": "Apply for a remote Regional Sales Director - Commercial, New York job at ClickHouse in USA. Explore RAG, AWS, sales and remote AI jobs.",
+    "company": {
+      "name": "ClickHouse",
+      "slug": "clickhouse",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": 290000,
+    "salary_max": 330000,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "AWS",
+      "sales"
+    ],
+    "category": "Data Analytics",
+    "description_summary": "Regional Sales Director - Commercial, New York Location: New York, NY Â The Role Our commercial segment is one of the more technically demanding sales environments in the industry. Our buyers are data engineers, platform architects, and technical founders â...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-sales-director-commercial-new-york-clickhouse-1138908",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138908",
+    "published_at": "2026-12-13",
+    "expires_at": null,
+    "quality_score": 100,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Regional Sales Director - Commercial, New York",
+      "description": "Regional Sales Director - Commercial, New York Location: New York, NY Â The Role Our commercial segment is one of the more technically demanding sales environments in the industry. Our buyers are data engineers, platform architects, and technical founders â...",
+      "datePosted": "2026-12-13",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "ClickHouse"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138908",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      },
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 290000,
+          "maxValue": 330000,
+          "unitText": "YEAR"
+        }
+      }
     },
     "ai_relevant": true
   },
@@ -224,63 +620,6 @@
     "ai_relevant": true
   },
   {
-    "id": "associate-mainframe-systems-programmer-network-ensono-usa-remoteok-1138906",
-    "slug": "associate-mainframe-systems-programmer-network-ensono-usa-remoteok-1138906",
-    "title": "Associate Mainframe Systems Programmer - Network",
-    "seo_title": "Remote Associate Mainframe Systems Programmer - Network Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Associate Mainframe Systems Programmer - Network job at Ensono in USA. Explore RAG, programming and remote AI jobs.",
-    "company": {
-      "name": "Ensono",
-      "slug": "ensono",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "programming"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "The Associate Mainframe Systems Programmer helps to plan, install, test, administer, maintain, updates and implement VTAM, TCPIP, FTP, SFTP, TLS, CA/Spool, LRS VPS/DRS, InfoPrint, JQP, XPTR, Connect : Direct, XCOM, Enterprise Extender, Session Manager and...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-mainframe-systems-programmer-network-ensono-1138906",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138906",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Associate Mainframe Systems Programmer - Network",
-      "description": "The Associate Mainframe Systems Programmer helps to plan, install, test, administer, maintain, updates and implement VTAM, TCPIP, FTP, SFTP, TLS, CA/Spool, LRS VPS/DRS, InfoPrint, JQP, XPTR, Connect : Direct, XCOM, Enterprise Extender, Session Manager and...",
-      "datePosted": "2026-12-13",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Ensono"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138906",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "senior-backend-engineer-gitlab-orbit-gitlab-uk-remoteok-1138905",
     "slug": "senior-backend-engineer-gitlab-orbit-gitlab-uk-remoteok-1138905",
     "title": "Senior Backend Engineer, GitLab Orbit",
@@ -332,124 +671,6 @@
       "applicantLocationRequirements": {
         "@type": "Country",
         "name": "UK"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-technical-program-manager-cdp-coinbase-for-agents-coinbase-usa-remoteok-1138903",
-    "slug": "senior-technical-program-manager-cdp-coinbase-for-agents-coinbase-usa-remoteok-1138903",
-    "title": "Senior Technical Program Manager, CDP & Coinbase for Agents",
-    "seo_title": "Remote Senior Technical Program Manager, CDP & Coinbase for Agents Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Senior Technical Program Manager, CDP & Coinbase for Agents job at Coinbase in USA. Explore RAG, AWS, Generative AI, programming and...",
-    "company": {
-      "name": "Coinbase",
-      "slug": "coinbase",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "Generative AI",
-      "programming"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-technical-program-manager-cdp-coinbase-for-agents-coinbase-1138903",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138903",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Technical Program Manager, CDP & Coinbase for Agents",
-      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with...",
-      "datePosted": "2026-12-13",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Coinbase"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138903",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-technical-program-manager-onboarding-growth-yield-coinbase-usa-remoteok-1138902",
-    "slug": "senior-technical-program-manager-onboarding-growth-yield-coinbase-usa-remoteok-1138902",
-    "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
-    "seo_title": "Remote Senior Technical Program Manager, Onboarding, Growth & Yield Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Senior Technical Program Manager, Onboarding, Growth & Yield job at Coinbase in USA. Explore RAG, AWS, Generative AI, programming and...",
-    "company": {
-      "name": "Coinbase",
-      "slug": "coinbase",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "Generative AI",
-      "programming"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-technical-program-manager-onboarding-growth-yield-coinbase-1138902",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138902",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
-      "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with...",
-      "datePosted": "2026-12-13",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Coinbase"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138902",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
       }
     },
     "ai_relevant": true
@@ -618,118 +839,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/upstart-software-engineer-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "enterprise-customer-success-manager-ii-samsara-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-samsara-enterprise-customer-success-manager-ii",
-    "slug": "enterprise-customer-success-manager-ii-samsara-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-samsara-enterprise-customer-success-manager-ii",
-    "title": "Enterprise Customer Success Manager II",
-    "seo_title": "Remote Enterprise Customer Success Manager II Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Enterprise Customer Success Manager II job at Samsara in Worldwide. Explore RAG, Customer Support, Remote and remote AI jobs.",
-    "company": {
-      "name": "Samsara",
-      "slug": "samsara",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Customer Support",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Enterprise Customer Success Manager II",
-      "description": "Headquarters: Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet...",
-      "datePosted": "2026-12-13",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Samsara"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-compensation-analyst-tailscale-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-tailscale-senior-compensation-analyst-1",
-    "slug": "senior-compensation-analyst-tailscale-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-tailscale-senior-compensation-analyst-1",
-    "title": "Senior Compensation Analyst",
-    "seo_title": "Remote Senior Compensation Analyst Job | Data Science Jobs",
-    "seo_description": "Apply for a remote Senior Compensation Analyst job at Tailscale in Worldwide. Explore Python, SQL, RAG, Tableau and remote AI jobs.",
-    "company": {
-      "name": "Tailscale",
-      "slug": "tailscale",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "RAG",
-      "Tableau",
-      "Statistics",
-      "Full-Stack Programming",
-      "Remote"
-    ],
-    "category": "Data Science",
-    "description_summary": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/tailscale-senior-compensation-analyst-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/tailscale-senior-compensation-analyst-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Compensation Analyst",
-      "description": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if...",
-      "datePosted": "2026-12-13",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Tailscale"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/tailscale-senior-compensation-analyst-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -1235,61 +1344,6 @@
     "ai_relevant": true
   },
   {
-    "id": "customer-service-agent-fully-remote-disabled-veteran-solutions-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-disabled-veteran-solutions-customer",
-    "slug": "customer-service-agent-fully-remote-disabled-veteran-solutions-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-disabled-veteran-solutions-customer",
-    "title": "Customer Service Agent - Fully Remote",
-    "seo_title": "Remote Customer Service Agent - Fully Remote Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Customer Service Agent - Fully Remote job at Disabled Veteran Solutions in Worldwide. Explore RAG, AWS, Customer Support, Remote and...",
-    "company": {
-      "name": "Disabled Veteran Solutions",
-      "slug": "disabled-veteran-solutions",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "Customer Support",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: Elizabethtown, Pennsylvania, United States URL: https://disabledveteransolutions.isolvedhire.com Remote Inbound Customer Service Representative Build a Career Where Professionalism, Reliability, and Service Matter Disabled Veteran Solutions...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/disabled-veteran-solutions-customer-service-agent-fully-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/disabled-veteran-solutions-customer-service-agent-fully-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Customer Service Agent - Fully Remote",
-      "description": "Headquarters: Elizabethtown, Pennsylvania, United States URL: https://disabledveteransolutions.isolvedhire.com Remote Inbound Customer Service Representative Build a Career Where Professionalism, Reliability, and Service Matter Disabled Veteran Solutions...",
-      "datePosted": "2026-12-13",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Disabled Veteran Solutions"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/disabled-veteran-solutions-customer-service-agent-fully-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "senior-it-systems-engineer-pantheon-systems-inc-canada-remoteok-1138904",
     "slug": "senior-it-systems-engineer-pantheon-systems-inc-canada-remoteok-1138904",
     "title": "Senior IT Systems Engineer",
@@ -1341,419 +1395,6 @@
       },
       "directApply": false,
       "url": "https://remoteok.com/remote-jobs/1138904"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "member-support-specialist-lyra-health-usa-remoteok-1138886",
-    "slug": "member-support-specialist-lyra-health-usa-remoteok-1138886",
-    "title": "Member Support Specialist",
-    "seo_title": "Remote Member Support Specialist Job in USA | Robotics Jobs",
-    "seo_description": "Apply for a remote Member Support Specialist job at Lyra Health in USA. Explore RAG, customer support and remote AI jobs.",
-    "company": {
-      "name": "Lyra Health",
-      "slug": "lyra-health",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": 49920,
-    "salary_max": 49920,
-    "salary_currency": "USD",
-    "skills": [
-      "RAG",
-      "customer support"
-    ],
-    "category": "Robotics",
-    "description_summary": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138886",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Member Support Specialist",
-      "description": "About Lyra Health Lyra Health is a leading provider of evidence-based mental health care, serving more than 20 million people globally in partnership with employers and more than 100 million through health plan and partner relationships. The company has...",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Lyra Health"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138886",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 49920,
-          "maxValue": 49920,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "product-designer-growth-anthropic-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-anthropic-product-designer-growth",
-    "slug": "product-designer-growth-anthropic-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-anthropic-product-designer-growth",
-    "title": "Product Designer, Growth",
-    "seo_title": "Remote Product Designer, Growth Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Product Designer, Growth job at Anthropic in Worldwide. Explore SQL, RAG, AWS, Design and remote AI jobs.",
-    "company": {
-      "name": "Anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "SQL",
-      "RAG",
-      "AWS",
-      "Design",
-      "Remote"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Headquarters: New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 95,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Product Designer, Growth",
-      "description": "Headquarters: New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our...",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Anthropic"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "technical-account-manager-trackman-range-trackman-a-s-usa-remoteok-1138901",
-    "slug": "technical-account-manager-trackman-range-trackman-a-s-usa-remoteok-1138901",
-    "title": "Technical Account Manager - Trackman Range",
-    "seo_title": "Remote Technical Account Manager - Trackman Range Job in USA | Computer Vision Jobs",
-    "seo_description": "Apply for a remote Technical Account Manager - Trackman Range job at Trackman A/S in USA. Explore RAG, Computer Vision, Spark, exec and remote AI jobs.",
-    "company": {
-      "name": "Trackman A/S",
-      "slug": "trackman-a-s",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Computer Vision",
-      "Spark",
-      "exec"
-    ],
-    "category": "Computer Vision",
-    "description_summary": "Are you passionate about technology, problem-solving, and building strong customer relationships? Join Trackman and help deliver an exceptional experience to golf facilities across the US. We are looking for a proactive and technically skilled Technical...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138901",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Technical Account Manager - Trackman Range",
-      "description": "Are you passionate about technology, problem-solving, and building strong customer relationships? Join Trackman and help deliver an exceptional experience to golf facilities across the US. We are looking for a proactive and technically skilled Technical...",
-      "datePosted": "2026-12-12",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Trackman A/S"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138901",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "fraud-intelligence-analyst-healthcare-sentilink-usa-remoteok-1138899",
-    "slug": "fraud-intelligence-analyst-healthcare-sentilink-usa-remoteok-1138899",
-    "title": "Fraud Intelligence Analyst, Healthcare",
-    "seo_title": "Remote Fraud Intelligence Analyst, Healthcare Job in USA | Data Science Jobs",
-    "seo_description": "Apply for a remote Fraud Intelligence Analyst, Healthcare job at SentiLink in USA. Explore Python, SQL, other and remote AI jobs.",
-    "company": {
-      "name": "SentiLink",
-      "slug": "sentilink",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "other"
-    ],
-    "category": "Data Science",
-    "description_summary": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-healthcare-sentilink-1138899",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138899",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Fraud Intelligence Analyst, Healthcare",
-      "description": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and...",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "SentiLink"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138899",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "fraud-intelligence-analyst-aml-sentilink-usa-remoteok-1138898",
-    "slug": "fraud-intelligence-analyst-aml-sentilink-usa-remoteok-1138898",
-    "title": "Fraud Intelligence Analyst, AML",
-    "seo_title": "Remote Fraud Intelligence Analyst, AML Job in USA | Data Science Jobs",
-    "seo_description": "Apply for a remote Fraud Intelligence Analyst, AML job at SentiLink in USA. Explore Python, SQL, other and remote AI jobs.",
-    "company": {
-      "name": "SentiLink",
-      "slug": "sentilink",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "other"
-    ],
-    "category": "Data Science",
-    "description_summary": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-aml-sentilink-1138898",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138898",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Fraud Intelligence Analyst, AML",
-      "description": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and...",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "SentiLink"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138898",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "fraud-intelligence-analyst-public-sector-sentilink-usa-remoteok-1138897",
-    "slug": "fraud-intelligence-analyst-public-sector-sentilink-usa-remoteok-1138897",
-    "title": "Fraud Intelligence Analyst, Public Sector",
-    "seo_title": "Remote Fraud Intelligence Analyst, Public Sector Job in USA | Data Science Jobs",
-    "seo_description": "Apply for a remote Fraud Intelligence Analyst, Public Sector job at SentiLink in USA. Explore Python, SQL, other and remote AI jobs.",
-    "company": {
-      "name": "SentiLink",
-      "slug": "sentilink",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "SQL",
-      "other"
-    ],
-    "category": "Data Science",
-    "description_summary": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-intelligence-analyst-public-sector-sentilink-1138897",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138897",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Fraud Intelligence Analyst, Public Sector",
-      "description": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are challenging, and...",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "SentiLink"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138897",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "principal-partner-manager-channels-amer-gsi-datadog-usa-remoteok-1138894",
-    "slug": "principal-partner-manager-channels-amer-gsi-datadog-usa-remoteok-1138894",
-    "title": "Principal Partner Manager - Channels (AMER GSI)",
-    "seo_title": "Remote Principal Partner Manager - Channels (AMER GSI) Job in USA | MLOps Jobs",
-    "seo_description": "Apply for a remote Principal Partner Manager - Channels (AMER GSI) job at Datadog in USA. Explore RAG, sales and remote AI jobs.",
-    "company": {
-      "name": "Datadog",
-      "slug": "datadog",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "sales"
-    ],
-    "category": "MLOps",
-    "description_summary": "We are looking for an experienced Partner Sales Manager to ignite partnerships by identifying and recruiting new partners for long-term success and nurture ongoing relationships with key strategic Global Systems Integrator partners. Our ultimate goal is...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138894",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Principal Partner Manager - Channels (AMER GSI)",
-      "description": "We are looking for an experienced Partner Sales Manager to ignite partnerships by identifying and recruiting new partners for long-term success and nurture ongoing relationships with key strategic Global Systems Integrator partners. Our ultimate goal is...",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Datadog"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138894",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
     },
     "ai_relevant": true
   },
@@ -1931,64 +1572,6 @@
     "ai_relevant": true
   },
   {
-    "id": "senior-product-marketing-manager-sports-media-entertainment-qualtrics-usa-remoteok-1138890",
-    "slug": "senior-product-marketing-manager-sports-media-entertainment-qualtrics-usa-remoteok-1138890",
-    "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
-    "seo_title": "Remote Senior Product Marketing Manager, Sports, Media & Entertainment Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Senior Product Marketing Manager, Sports, Media & Entertainment job at Qualtrics in USA. Explore RAG, AWS, marketing and remote AI jobs.",
-    "company": {
-      "name": "Qualtrics",
-      "slug": "qualtrics",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "marketing"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "At Qualtrics, we create software the world's best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platformâwe are the creators and stewards of the Experience...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-sports-media-entertainment-qualtrics-1138890",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138890",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
-      "description": "At Qualtrics, we create software the world's best brands use to deliver exceptional frontline experiences, build high-performing teams, and design products people love. But we are more than a platformâwe are the creators and stewards of the Experience...",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Qualtrics"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138890",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "non-qm-underwriter-acrisure-mortgage-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acrisure-mortgage-llc-non-qm-underwriter",
     "slug": "non-qm-underwriter-acrisure-mortgage-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acrisure-mortgage-llc-non-qm-underwriter",
     "title": "Non-QM Underwriter",
@@ -2098,60 +1681,6 @@
     "ai_relevant": true
   },
   {
-    "id": "enterprise-customer-success-manager-samsara-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-samsara-enterprise-customer-success-manager-1",
-    "slug": "enterprise-customer-success-manager-samsara-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-samsara-enterprise-customer-success-manager-1",
-    "title": "Enterprise Customer Success Manager",
-    "seo_title": "Remote Enterprise Customer Success Manager Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Enterprise Customer Success Manager job at Samsara in Worldwide. Explore RAG, Customer Support, Remote and remote AI jobs.",
-    "company": {
-      "name": "Samsara",
-      "slug": "samsara",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Customer Support",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Enterprise Customer Success Manager",
-      "description": "Headquarters: Remote - Austin; Remote - CA; Remote - Chicago; Remote - Dallas; Remote - Houston; Remote - Seattle Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on...",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Samsara"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "staff-software-engineer-ts-sci-okta-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-okta-staff-software-engineer-ts-sci",
     "slug": "staff-software-engineer-ts-sci-okta-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-okta-staff-software-engineer-ts-sci",
     "title": "Staff Software Engineer (TS/SCI)",
@@ -2205,62 +1734,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/okta-staff-software-engineer-ts-sci?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "technical-success-manager-growth-circleci-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-circleci-technical-success-manager-growth",
-    "slug": "technical-success-manager-growth-circleci-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-circleci-technical-success-manager-growth",
-    "title": "Technical Success Manager, Growth",
-    "seo_title": "Remote Technical Success Manager, Growth Job | Prompt Engineering Jobs",
-    "seo_description": "Apply for a remote Technical Success Manager, Growth job at CircleCI in Worldwide. Explore RAG, AWS, Prompt Engineering, Customer Support and remote AI...",
-    "company": {
-      "name": "CircleCI",
-      "slug": "circleci",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "Prompt Engineering",
-      "Customer Support",
-      "Remote"
-    ],
-    "category": "Prompt Engineering",
-    "description_summary": "Headquarters: Remote, United States About the Team Customer Success at CircleCI plays a pivotal role with our customers. The team ensures our customers are getting value from our platform and identifying ways we can help solve meaningful business problems....",
-    "apply_url": "https://weworkremotely.com/remote-jobs/circleci-technical-success-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/circleci-technical-success-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Technical Success Manager, Growth",
-      "description": "Headquarters: Remote, United States About the Team Customer Success at CircleCI plays a pivotal role with our customers. The team ensures our customers are getting value from our platform and identifying ways we can help solve meaningful business problems....",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "CircleCI"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/circleci-technical-success-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -2591,6 +2064,175 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/lattice-staff-ai-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "lakebase-associate-director-public-sector-databricks-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-databricks-lakebase-associate-director-public",
+    "slug": "lakebase-associate-director-public-sector-databricks-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-databricks-lakebase-associate-director-public",
+    "title": "Lakebase Associate Director, Public Sector",
+    "seo_title": "Remote Lakebase Associate Director, Public Sector Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Lakebase Associate Director, Public Sector job at Databricks in Worldwide. Explore SQL, RAG, AWS, GCP and remote AI jobs.",
+    "company": {
+      "name": "Databricks",
+      "slug": "databricks",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "SQL",
+      "RAG",
+      "AWS",
+      "GCP",
+      "Azure",
+      "Back-End Programming",
+      "Remote"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Headquarters: Remote - Washington D.C. While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. Databricks is seeking a Lakebase Associate Director to help customers modernize their operational...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "published_at": "2026-12-12",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Lakebase Associate Director, Public Sector",
+      "description": "Headquarters: Remote - Washington D.C. While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. Databricks is seeking a Lakebase Associate Director to help customers modernize their operational...",
+      "datePosted": "2026-12-12",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Databricks"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/databricks-lakebase-associate-director-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "security-engineer-infrastructure-coinbase-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-coinbase-security-engineer-infrastructure",
+    "slug": "security-engineer-infrastructure-coinbase-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-coinbase-security-engineer-infrastructure",
+    "title": "Security Engineer, Infrastructure",
+    "seo_title": "Remote Security Engineer, Infrastructure Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Security Engineer, Infrastructure job at Coinbase in Worldwide. Explore AWS, GCP, Generative AI, DevOps and Sysadmin and remote AI jobs.",
+    "company": {
+      "name": "Coinbase",
+      "slug": "coinbase",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "AWS",
+      "GCP",
+      "Generative AI",
+      "DevOps and Sysadmin",
+      "Remote"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins,...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "published_at": "2026-12-12",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Security Engineer, Infrastructure",
+      "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins,...",
+      "datePosted": "2026-12-12",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Coinbase"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-security-engineer-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "product-manager-growth-clickhouse-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-clickhouse-product-manager-growth",
+    "slug": "product-manager-growth-clickhouse-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-clickhouse-product-manager-growth",
+    "title": "Product Manager, Growth",
+    "seo_title": "Remote Product Manager, Growth Job | Data Science Jobs",
+    "seo_description": "Apply for a remote Product Manager, Growth job at ClickHouse in Worldwide. Explore SQL, AWS, Product, Remote and remote AI jobs.",
+    "company": {
+      "name": "ClickHouse",
+      "slug": "clickhouse",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "SQL",
+      "AWS",
+      "Product",
+      "Remote"
+    ],
+    "category": "Data Science",
+    "description_summary": "Headquarters: United States ClickHouse is looking for a Growth Product Manager to be the advocate for our new users, human and agent alike. You'll own core areas of the first-time user experience and drive activation, with a focus on identifying and removing...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/clickhouse-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/clickhouse-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "published_at": "2026-12-12",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Product Manager, Growth",
+      "description": "Headquarters: United States ClickHouse is looking for a Growth Product Manager to be the advocate for our new users, human and agent alike. You'll own core areas of the first-time user experience and drive activation, with a focus on identifying and removing...",
+      "datePosted": "2026-12-12",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "ClickHouse"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/clickhouse-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -3587,62 +3229,6 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-cybersecurity-anthropic-australia-greenhouse-anthropic-5507949008",
-    "slug": "applied-ai-architect-cybersecurity-anthropic-australia-greenhouse-anthropic-5507949008",
-    "title": "Applied AI Architect,Cybersecurity",
-    "seo_title": "Remote Applied AI Architect,Cybersecurity Job in Australia | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect,Cybersecurity job at anthropic in Australia. Explore Python, LLM, RAG, AWS and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Australia",
-    "city": null,
-    "location": "Sydney, Australia",
-    "location_label": "Sydney, Australia",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Sydney, Australia"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
-    "published_at": "2026-12-11",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect,Cybersecurity",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-11",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-cybersecurity-anthropic-singapore-greenhouse-anthropic-5507943008",
     "slug": "applied-ai-architect-cybersecurity-anthropic-singapore-greenhouse-anthropic-5507943008",
     "title": "Applied AI Architect,Cybersecurity",
@@ -3695,6 +3281,62 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507943008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-cybersecurity-anthropic-australia-greenhouse-anthropic-5507949008",
+    "slug": "applied-ai-architect-cybersecurity-anthropic-australia-greenhouse-anthropic-5507949008",
+    "title": "Applied AI Architect,Cybersecurity",
+    "seo_title": "Remote Applied AI Architect,Cybersecurity Job in Australia | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect,Cybersecurity job at anthropic in Australia. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Australia",
+    "city": null,
+    "location": "Sydney, Australia",
+    "location_label": "Sydney, Australia",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Sydney, Australia"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008",
+    "published_at": "2026-12-11",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect,Cybersecurity",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-11",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507949008"
     },
     "ai_relevant": true
   },
@@ -4253,6 +3895,60 @@
         "@type": "Country",
         "name": "USA"
       }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "area-lead-data-center-security-texas-east-anthropic-worldwide-greenhouse-anthropic-5499504008",
+    "slug": "area-lead-data-center-security-texas-east-anthropic-worldwide-greenhouse-anthropic-5499504008",
+    "title": "Area Lead, Data Center Security - (Texas East)",
+    "seo_title": "Remote Area Lead, Data Center Security - (Texas East) Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Area Lead, Data Center Security - (Texas East) job at anthropic in Worldwide. Explore RAG, AWS, Security and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Dallas, TX",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "Security"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499504008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5499504008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 95,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Area Lead, Data Center Security - (Texas East)",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499504008",
+      "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
   },
@@ -5010,6 +4706,61 @@
     "ai_relevant": true
   },
   {
+    "id": "account-executive-startups-anthropic-ireland-greenhouse-anthropic-5391313008",
+    "slug": "account-executive-startups-anthropic-ireland-greenhouse-anthropic-5391313008",
+    "title": "Account Executive, Startups",
+    "seo_title": "Remote Account Executive, Startups Job in Ireland | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Account Executive, Startups job at anthropic in Ireland. Explore LLM, RAG, AWS, Sales and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Ireland",
+    "city": null,
+    "location": "Dublin, IE",
+    "location_label": "Dublin, IE",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "RAG",
+      "AWS",
+      "Sales",
+      "Dublin, IE"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Account Executive, Startups",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008"
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "account-executive-startups-anthropic-worldwide-greenhouse-anthropic-5400138008",
     "slug": "account-executive-startups-anthropic-worldwide-greenhouse-anthropic-5400138008",
     "title": "Account Executive, Startups",
@@ -5062,61 +4813,6 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400138008"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "account-executive-startups-anthropic-ireland-greenhouse-anthropic-5391313008",
-    "slug": "account-executive-startups-anthropic-ireland-greenhouse-anthropic-5391313008",
-    "title": "Account Executive, Startups",
-    "seo_title": "Remote Account Executive, Startups Job in Ireland | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Account Executive, Startups job at anthropic in Ireland. Explore LLM, RAG, AWS, Sales and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Ireland",
-    "city": null,
-    "location": "Dublin, IE",
-    "location_label": "Dublin, IE",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "LLM",
-      "RAG",
-      "AWS",
-      "Sales",
-      "Dublin, IE"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Account Executive, Startups",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008"
     },
     "ai_relevant": true
   },
@@ -5888,8 +5584,8 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5076109008",
-    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5076109008",
+    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
+    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
     "title": "Applied AI Architect",
     "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
     "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
@@ -5901,8 +5597,8 @@
     },
     "country": "Worldwide",
     "city": null,
-    "location": "Tokyo, Japan",
-    "location_label": "Tokyo, Japan",
+    "location": "Seoul, South Korea",
+    "location_label": "Seoul, South Korea",
     "remote_type": "hybrid",
     "employment_type": "internship",
     "experience_level": "intern",
@@ -5917,13 +5613,13 @@
       "RAG",
       "AWS",
       "Applied AI",
-      "Tokyo, Japan"
+      "Seoul, South Korea"
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
     "published_at": "2026-12-10",
     "expires_at": null,
     "quality_score": 75,
@@ -5940,7 +5636,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076109008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008"
     },
     "ai_relevant": true
   },
@@ -5998,63 +5694,6 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
-    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
-    "title": "Applied AI Architect",
-    "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Seoul, South Korea",
-    "location_label": "Seoul, South Korea",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Seoul, South Korea"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008"
     },
     "ai_relevant": true
   },
@@ -6165,61 +5804,6 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "applied-ai-architect-beneficial-deployments-global-education-anthropic-uk-greenhouse-anthropic-5502942008",
-    "slug": "applied-ai-architect-beneficial-deployments-global-education-anthropic-uk-greenhouse-anthropic-5502942008",
-    "title": "Applied AI Architect, Beneficial Deployments (Global Education)",
-    "seo_title": "Remote Applied AI Architect, Beneficial Deployments (Global Education) Job in UK | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Beneficial Deployments (Global Education) job at anthropic in UK. Explore LLM, RAG, AWS, Applied AI and remote AI...",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "UK",
-    "city": null,
-    "location": "London, UK",
-    "location_label": "London, UK",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "London, UK"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502942008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502942008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect, Beneficial Deployments (Global Education)",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502942008"
     },
     "ai_relevant": true
   },
@@ -6675,21 +6259,21 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5466640008",
-    "slug": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5466640008",
+    "id": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
+    "slug": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
     "title": "Applied AI Architect, Industries",
-    "seo_title": "Remote Applied AI Architect, Industries Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
+    "seo_title": "Remote Applied AI Architect, Industries Job in UK | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in UK. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
     "company": {
       "name": "anthropic",
       "slug": "anthropic",
       "logo_url": null,
       "website": null
     },
-    "country": "Worldwide",
+    "country": "UK",
     "city": null,
-    "location": "Zürich, CH",
-    "location_label": "Zürich, CH",
+    "location": "London, UK",
+    "location_label": "London, UK",
     "remote_type": "hybrid",
     "employment_type": "internship",
     "experience_level": "intern",
@@ -6704,13 +6288,13 @@
       "RAG",
       "AWS",
       "Applied AI",
-      "Zürich, CH"
+      "London, UK"
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
     "published_at": "2026-12-10",
     "expires_at": null,
     "quality_score": 75,
@@ -6727,7 +6311,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008"
     },
     "ai_relevant": true
   },
@@ -6789,8 +6373,8 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5482967008",
-    "slug": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5482967008",
+    "id": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5466640008",
+    "slug": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5466640008",
     "title": "Applied AI Architect, Industries",
     "seo_title": "Remote Applied AI Architect, Industries Job | AI Engineering Jobs",
     "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
@@ -6802,8 +6386,8 @@
     },
     "country": "Worldwide",
     "city": null,
-    "location": "Paris, France",
-    "location_label": "Paris, France",
+    "location": "Zürich, CH",
+    "location_label": "Zürich, CH",
     "remote_type": "hybrid",
     "employment_type": "internship",
     "experience_level": "intern",
@@ -6818,13 +6402,13 @@
       "RAG",
       "AWS",
       "Applied AI",
-      "Paris, France"
+      "Zürich, CH"
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
     "published_at": "2026-12-10",
     "expires_at": null,
     "quality_score": 75,
@@ -6841,64 +6425,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
-    "slug": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
-    "title": "Applied AI Architect, Industries",
-    "seo_title": "Remote Applied AI Architect, Industries Job in UK | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in UK. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "UK",
-    "city": null,
-    "location": "London, UK",
-    "location_label": "London, UK",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "London, UK"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect, Industries",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008"
     },
     "ai_relevant": true
   },
@@ -6962,21 +6489,21 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-industries-anthropic-germany-greenhouse-anthropic-5390778008",
-    "slug": "applied-ai-architect-industries-anthropic-germany-greenhouse-anthropic-5390778008",
+    "id": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5482967008",
+    "slug": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5482967008",
     "title": "Applied AI Architect, Industries",
-    "seo_title": "Remote Applied AI Architect, Industries Job in Germany | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in Germany. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
+    "seo_title": "Remote Applied AI Architect, Industries Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
     "company": {
       "name": "anthropic",
       "slug": "anthropic",
       "logo_url": null,
       "website": null
     },
-    "country": "Germany",
+    "country": "Worldwide",
     "city": null,
-    "location": "Munich, Germany",
-    "location_label": "Munich, Germany",
+    "location": "Paris, France",
+    "location_label": "Paris, France",
     "remote_type": "hybrid",
     "employment_type": "internship",
     "experience_level": "intern",
@@ -6991,13 +6518,13 @@
       "RAG",
       "AWS",
       "Applied AI",
-      "Munich, Germany"
+      "Paris, France"
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
     "published_at": "2026-12-10",
     "expires_at": null,
     "quality_score": 75,
@@ -7014,7 +6541,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008"
     },
     "ai_relevant": true
   },
@@ -7076,11 +6603,11 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-partnerships-anthropic-germany-greenhouse-anthropic-5426933008",
-    "slug": "applied-ai-architect-partnerships-anthropic-germany-greenhouse-anthropic-5426933008",
-    "title": "Applied AI Architect, Partnerships",
-    "seo_title": "Remote Applied AI Architect, Partnerships Job in Germany | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Partnerships job at anthropic in Germany. Explore Machine Learning, LLM, RAG, AWS and remote AI jobs.",
+    "id": "applied-ai-architect-industries-anthropic-germany-greenhouse-anthropic-5390778008",
+    "slug": "applied-ai-architect-industries-anthropic-germany-greenhouse-anthropic-5390778008",
+    "title": "Applied AI Architect, Industries",
+    "seo_title": "Remote Applied AI Architect, Industries Job in Germany | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in Germany. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
     "company": {
       "name": "anthropic",
       "slug": "anthropic",
@@ -7099,6 +6626,63 @@
     "salary_max": null,
     "salary_currency": null,
     "skills": [
+      "Python",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Munich, Germany"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Industries",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-partnerships-anthropic-uk-greenhouse-anthropic-5432583008",
+    "slug": "applied-ai-architect-partnerships-anthropic-uk-greenhouse-anthropic-5432583008",
+    "title": "Applied AI Architect, Partnerships",
+    "seo_title": "Remote Applied AI Architect, Partnerships Job in UK | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Partnerships job at anthropic in UK. Explore Machine Learning, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "London, UK",
+    "location_label": "London, UK",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
       "Machine Learning",
       "LLM",
       "RAG",
@@ -7106,13 +6690,13 @@
       "GCP",
       "Generative AI",
       "Applied AI",
-      "Munich, Germany"
+      "London, UK"
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
     "published_at": "2026-12-10",
     "expires_at": null,
     "quality_score": 75,
@@ -7129,7 +6713,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008"
     },
     "ai_relevant": true
   },
@@ -7248,21 +6832,21 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-partnerships-anthropic-uk-greenhouse-anthropic-5432583008",
-    "slug": "applied-ai-architect-partnerships-anthropic-uk-greenhouse-anthropic-5432583008",
+    "id": "applied-ai-architect-partnerships-anthropic-germany-greenhouse-anthropic-5426933008",
+    "slug": "applied-ai-architect-partnerships-anthropic-germany-greenhouse-anthropic-5426933008",
     "title": "Applied AI Architect, Partnerships",
-    "seo_title": "Remote Applied AI Architect, Partnerships Job in UK | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Partnerships job at anthropic in UK. Explore Machine Learning, LLM, RAG, AWS and remote AI jobs.",
+    "seo_title": "Remote Applied AI Architect, Partnerships Job in Germany | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Partnerships job at anthropic in Germany. Explore Machine Learning, LLM, RAG, AWS and remote AI jobs.",
     "company": {
       "name": "anthropic",
       "slug": "anthropic",
       "logo_url": null,
       "website": null
     },
-    "country": "UK",
+    "country": "Germany",
     "city": null,
-    "location": "London, UK",
-    "location_label": "London, UK",
+    "location": "Munich, Germany",
+    "location_label": "Munich, Germany",
     "remote_type": "hybrid",
     "employment_type": "internship",
     "experience_level": "intern",
@@ -7278,13 +6862,13 @@
       "GCP",
       "Generative AI",
       "Applied AI",
-      "London, UK"
+      "Munich, Germany"
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008",
     "published_at": "2026-12-10",
     "expires_at": null,
     "quality_score": 75,
@@ -7301,7 +6885,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008"
     },
     "ai_relevant": true
   },
@@ -7594,6 +7178,62 @@
     "ai_relevant": true
   },
   {
+    "id": "applied-ai-architect-startups-anthropic-uk-greenhouse-anthropic-5432573008",
+    "slug": "applied-ai-architect-startups-anthropic-uk-greenhouse-anthropic-5432573008",
+    "title": "Applied AI Architect, Startups",
+    "seo_title": "Remote Applied AI Architect, Startups Job in UK | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Startups job at anthropic in UK. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "London, UK",
+    "location_label": "London, UK",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "London, UK"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Startups",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008"
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "applied-ai-architect-startups-anthropic-worldwide-greenhouse-anthropic-5406982008",
     "slug": "applied-ai-architect-startups-anthropic-worldwide-greenhouse-anthropic-5406982008",
     "title": "Applied AI Architect, Startups",
@@ -7647,62 +7287,6 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406982008"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "applied-ai-architect-startups-anthropic-uk-greenhouse-anthropic-5432573008",
-    "slug": "applied-ai-architect-startups-anthropic-uk-greenhouse-anthropic-5432573008",
-    "title": "Applied AI Architect, Startups",
-    "seo_title": "Remote Applied AI Architect, Startups Job in UK | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Startups job at anthropic in UK. Explore Python, LLM, RAG, AWS and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "UK",
-    "city": null,
-    "location": "London, UK",
-    "location_label": "London, UK",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "London, UK"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect, Startups",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008"
     },
     "ai_relevant": true
   },
@@ -7872,61 +7456,6 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "applied-ai-engineer-beneficial-deployments-lab-automation-anthropic-uk-greenhouse-anthropic-5440821008",
-    "slug": "applied-ai-engineer-beneficial-deployments-lab-automation-anthropic-uk-greenhouse-anthropic-5440821008",
-    "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
-    "seo_title": "Remote Applied AI Engineer, Beneficial Deployments (Lab Automation) Job in UK | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Engineer, Beneficial Deployments (Lab Automation) job at anthropic in UK. Explore LLM, RAG, AWS, Applied AI and remote AI...",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "UK",
-    "city": null,
-    "location": "London, UK",
-    "location_label": "London, UK",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "London, UK"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008"
     },
     "ai_relevant": true
   },
@@ -8756,6 +8285,60 @@
     "ai_relevant": true
   },
   {
+    "id": "staff-customer-engineer-collibra-worldwide-remoteok-1138799",
+    "slug": "staff-customer-engineer-collibra-worldwide-remoteok-1138799",
+    "title": "Staff Customer Engineer",
+    "seo_title": "Remote Staff Customer Engineer Job | Prompt Engineering Jobs",
+    "seo_description": "Apply for a remote Staff Customer Engineer job at Collibra in Worldwide. Explore RAG, AWS, programming and remote AI jobs.",
+    "company": {
+      "name": "Collibra",
+      "slug": "collibra",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Asia",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "programming"
+    ],
+    "category": "Prompt Engineering",
+    "description_summary": "Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-customer-engineer-collibra-1138799",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138799",
+    "published_at": "2026-12-09",
+    "expires_at": null,
+    "quality_score": 95,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff Customer Engineer",
+      "description": "Joining Collibraâs Customer Engineering team We're shaping the way some of the largest organizations in the world manage data by helping customers connect the right data and insights for all Data Citizens. We are building a team of exceptional people to...",
+      "datePosted": "2026-12-09",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Collibra"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138799",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "business-development-representative-remote-united-states-est-cst-m-files-usa-remoteok-1138824",
     "slug": "business-development-representative-remote-united-states-est-cst-m-files-usa-remoteok-1138824",
     "title": "Business Development Representative (Remote, United States EST/CST)",
@@ -9111,6 +8694,419 @@
       "directApply": false,
       "url": "https://remoteok.com/remote-jobs/1138807",
       "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "solution-data-architect-veriforce-uk-remoteok-1138801",
+    "slug": "solution-data-architect-veriforce-uk-remoteok-1138801",
+    "title": "Solution Data Architect",
+    "seo_title": "Remote Solution Data Architect Job in UK | Machine Learning Jobs",
+    "seo_description": "Apply for a remote Solution Data Architect job at Veriforce in UK. Explore Machine Learning, RAG, MLOps, Azure and remote AI jobs.",
+    "company": {
+      "name": "Veriforce",
+      "slug": "veriforce",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "Remote - UK",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Machine Learning",
+      "RAG",
+      "MLOps",
+      "Azure",
+      "Power BI",
+      "programming"
+    ],
+    "category": "Machine Learning",
+    "description_summary": "At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing,...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-solution-data-architect-veriforce-1138801",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138801",
+    "published_at": "2026-12-09",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Solution Data Architect",
+      "description": "At Veriforce, we help companies in high-risk industries keep their people, worksites, and supply chains safe and compliant. As a global leader in contractor and supply chain risk management, our SaaS platform simplifies contractor onboarding, credentialing,...",
+      "datePosted": "2026-12-09",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Veriforce"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138801",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "UK"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-customer-value-architect-mixpanel-usa-remoteok-1138798",
+    "slug": "senior-customer-value-architect-mixpanel-usa-remoteok-1138798",
+    "title": "Senior Customer Value Architect",
+    "seo_title": "Remote Senior Customer Value Architect Job in USA | Data Analytics Jobs",
+    "seo_description": "Apply for a remote Senior Customer Value Architect job at Mixpanel in USA. Explore LLM, RAG, AWS, programming and remote AI jobs.",
+    "company": {
+      "name": "Mixpanel",
+      "slug": "mixpanel",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "RAG",
+      "AWS",
+      "programming"
+    ],
+    "category": "Data Analytics",
+    "description_summary": "About Mixpanel Mixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By combining powerful analytics with AI that knows your business, Mixpanel...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-customer-value-architect-mixpanel-1138798",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138798",
+    "published_at": "2026-12-09",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Customer Value Architect",
+      "description": "About Mixpanel Mixpanel is the leading product intelligence and analytics platform, trusted by more than 29,000 companies to help understand how people use the products they build. By combining powerful analytics with AI that knows your business, Mixpanel...",
+      "datePosted": "2026-12-09",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Mixpanel"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138798",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "system-engineering-manager-strategics-fsi-uk-everpure-uk-remoteok-1138797",
+    "slug": "system-engineering-manager-strategics-fsi-uk-everpure-uk-remoteok-1138797",
+    "title": "System Engineering Manager, Strategics - FSI - UK",
+    "seo_title": "Remote System Engineering Manager, Strategics - FSI - UK Job in UK | Robotics Jobs",
+    "seo_description": "Apply for a remote System Engineering Manager, Strategics - FSI - UK job at Everpure in UK. Explore RAG, AWS, sales and remote AI jobs.",
+    "company": {
+      "name": "Everpure",
+      "slug": "everpure",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "Remote - UK",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "sales"
+    ],
+    "category": "Robotics",
+    "description_summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138797",
+    "published_at": "2026-12-09",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "System Engineering Manager, Strategics - FSI - UK",
+      "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of...",
+      "datePosted": "2026-12-09",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Everpure"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138797",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "UK"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-pre-sales-systems-engineer-commercial-richmond-everpure-usa-remoteok-1138796",
+    "slug": "senior-pre-sales-systems-engineer-commercial-richmond-everpure-usa-remoteok-1138796",
+    "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
+    "seo_title": "Remote Senior Pre-Sales Systems Engineer, Commercial - Richmond Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Senior Pre-Sales Systems Engineer, Commercial - Richmond job at Everpure in USA. Explore SQL, RAG, Kubernetes, AWS and remote AI jobs.",
+    "company": {
+      "name": "Everpure",
+      "slug": "everpure",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "SQL",
+      "RAG",
+      "Kubernetes",
+      "AWS",
+      "GCP",
+      "Azure",
+      "sales"
+    ],
+    "category": "Robotics",
+    "description_summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-pre-sales-systems-engineer-commercial-richmond-everpure-1138796",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138796",
+    "published_at": "2026-12-09",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Pre-Sales Systems Engineer, Commercial - Richmond",
+      "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of...",
+      "datePosted": "2026-12-09",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Everpure"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138796",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "sr-services-solutions-consultant-advanced-services-everpure-usa-remoteok-1138795",
+    "slug": "sr-services-solutions-consultant-advanced-services-everpure-usa-remoteok-1138795",
+    "title": "Sr. Services Solutions Consultant, Advanced Services",
+    "seo_title": "Remote Sr. Services Solutions Consultant, Advanced Services Job in USA | MLOps Jobs",
+    "seo_description": "Apply for a remote Sr. Services Solutions Consultant, Advanced Services job at Everpure in USA. Explore RAG, AWS, sales and remote AI jobs.",
+    "company": {
+      "name": "Everpure",
+      "slug": "everpure",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "sales"
+    ],
+    "category": "MLOps",
+    "description_summary": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-services-solutions-consultant-advanced-services-everpure-1138795",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138795",
+    "published_at": "2026-12-09",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Sr. Services Solutions Consultant, Advanced Services",
+      "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of...",
+      "datePosted": "2026-12-09",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Everpure"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138795",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "principal-revenue-enablement-manager-salesloft-usa-remoteok-1138794",
+    "slug": "principal-revenue-enablement-manager-salesloft-usa-remoteok-1138794",
+    "title": "Principal Revenue Enablement Manager",
+    "seo_title": "Remote Principal Revenue Enablement Manager Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Principal Revenue Enablement Manager job at Salesloft in USA. Explore RAG, marketing and remote AI jobs.",
+    "company": {
+      "name": "Salesloft",
+      "slug": "salesloft",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "marketing"
+    ],
+    "category": "Robotics",
+    "description_summary": "Job Title: Principal Revenue Enablement Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Revenue is complex, and clarity is rare. Our mission at Salesloft...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-revenue-enablement-manager-salesloft-1138794",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138794",
+    "published_at": "2026-12-09",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Principal Revenue Enablement Manager",
+      "description": "Job Title: Principal Revenue Enablement Manager Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Revenue is complex, and clarity is rare. Our mission at Salesloft...",
+      "datePosted": "2026-12-09",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Salesloft"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138794",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "marketing-demand-generation-manager-uk-poland-loadsmart-uk-remoteok-1138793",
+    "slug": "marketing-demand-generation-manager-uk-poland-loadsmart-uk-remoteok-1138793",
+    "title": "Marketing Demand Generation Manager, UK/Poland",
+    "seo_title": "Remote Marketing Demand Generation Manager, UK/Poland Job in UK | Data Science Jobs",
+    "seo_description": "Apply for a remote Marketing Demand Generation Manager, UK/Poland job at Loadsmart in UK. Explore RAG, AWS, marketing and remote AI jobs.",
+    "company": {
+      "name": "Loadsmart",
+      "slug": "loadsmart",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "Remote - UK",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "marketing"
+    ],
+    "category": "Data Science",
+    "description_summary": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Â Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! Â We are a collection of industry veterans and user-centered engineers using innovative...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-marketing-demand-generation-manager-uk-poland-loadsmart-1138793",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1138793",
+    "published_at": "2026-12-09",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Marketing Demand Generation Manager, UK/Poland",
+      "description": "ARE YOU INTERESTED IN JOINING AN INNOVATIVE LOGISTICS TECHNOLOGY COMPANY? Â Loadsmart is a growth-stage technology company valued at over $1 billion (a true Tech Unicorn)! Â We are a collection of industry veterans and user-centered engineers using innovative...",
+      "datePosted": "2026-12-09",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Loadsmart"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1138793",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "UK"
+      }
     },
     "ai_relevant": true
   },
@@ -9894,61 +9890,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "product-quality-manager-unsecured-lending-upstart-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-upstart-product-quality-manager-unsecured-lendin",
-    "slug": "product-quality-manager-unsecured-lending-upstart-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-upstart-product-quality-manager-unsecured-lendin",
-    "title": "Product Quality Manager, Unsecured Lending",
-    "seo_title": "Remote Product Quality Manager, Unsecured Lending Job | NLP Jobs",
-    "seo_description": "Apply for a remote Product Quality Manager, Unsecured Lending job at Upstart in Worldwide. Explore LLM, RAG, Product, Remote and remote AI jobs.",
-    "company": {
-      "name": "Upstart",
-      "slug": "upstart",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "LLM",
-      "RAG",
-      "Product",
-      "Remote"
-    ],
-    "category": "NLP",
-    "description_summary": "Headquarters: United States URL: https://www.upstart.com/ The Team Upstart’s Product Quality Oversight team builds and operates the first line of defense quality oversight program for unsecured lending, including personal loans, small-dollar loans, and cash...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "published_at": "2026-11-17",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Product Quality Manager, Unsecured Lending",
-      "description": "Headquarters: United States URL: https://www.upstart.com/ The Team Upstart’s Product Quality Oversight team builds and operates the first line of defense quality oversight program for unsecured lending, including personal loans, small-dollar loans, and cash...",
-      "datePosted": "2026-11-17",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Upstart"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/upstart-product-quality-manager-unsecured-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
