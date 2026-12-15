@@ -11,14 +11,14 @@
     "slug": "gitlab",
     "logo_url": null,
     "website": null,
-    "jobs_count": 5
+    "jobs_count": 6
   },
   {
-    "name": "Everpure",
-    "slug": "everpure",
+    "name": "Paxos",
+    "slug": "paxos",
     "logo_url": null,
     "website": null,
-    "jobs_count": 5
+    "jobs_count": 3
   },
   {
     "name": "ClickHouse",
@@ -35,8 +35,15 @@
     "jobs_count": 3
   },
   {
-    "name": "Upstart",
-    "slug": "upstart",
+    "name": "TRM Labs",
+    "slug": "trm-labs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Thomson Reuters",
+    "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -63,6 +70,13 @@
     "jobs_count": 2
   },
   {
+    "name": "Everpure",
+    "slug": "everpure",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "M-Files",
     "slug": "m-files",
     "logo_url": null,
@@ -77,11 +91,74 @@
     "jobs_count": 2
   },
   {
+    "name": "Grafana Labs",
+    "slug": "grafana-labs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "Lemon.io",
     "slug": "lemon-io",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "FansAPI",
+    "slug": "fansapi",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Oscar Health",
+    "slug": "oscar-health",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "The Copper River Family of Companies",
+    "slug": "the-copper-river-family-of-companies",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Superior Insurance Partners LLC",
+    "slug": "superior-insurance-partners-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Mercer Advisors",
+    "slug": "mercer-advisors",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Adams Clinical",
+    "slug": "adams-clinical",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Peak Credit Union",
+    "slug": "peak-credit-union",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "JazzX AI",
+    "slug": "jazzx-ai",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "Rootstock Software",
@@ -91,43 +168,50 @@
     "jobs_count": 1
   },
   {
-    "name": "TRM Labs",
-    "slug": "trm-labs",
+    "name": "Evolve Digital GmbH",
+    "slug": "evolve-digital-gmbh",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Vultr",
-    "slug": "vultr",
+    "name": "actian",
+    "slug": "actian",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Salesforce",
-    "slug": "salesforce",
+    "name": "Adobe",
+    "slug": "adobe",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "SailPoint",
-    "slug": "sailpoint",
+    "name": "Medsien",
+    "slug": "medsien",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Rackspace",
-    "slug": "rackspace",
+    "name": "Twilio",
+    "slug": "twilio",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Dragos",
-    "slug": "dragos",
+    "name": "Ensono",
+    "slug": "ensono",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Kagi",
+    "slug": "kagi",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -163,13 +247,6 @@
   {
     "name": "Qualtrics",
     "slug": "qualtrics",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Acrisure Mortgage LLC",
-    "slug": "acrisure-mortgage-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -212,20 +289,6 @@
   {
     "name": "Databricks",
     "slug": "databricks",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Paxos",
-    "slug": "paxos",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "AECOM",
-    "slug": "aecom",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -329,13 +392,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Grafana Labs",
-    "slug": "grafana-labs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Hadley Designs",
     "slug": "hadley-designs",
     "logo_url": null,
@@ -364,13 +420,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Collibra",
-    "slug": "collibra",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Graylog",
     "slug": "graylog",
     "logo_url": null,
@@ -387,48 +436,6 @@
   {
     "name": "Skydio",
     "slug": "skydio",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Tether Operations Limited",
-    "slug": "tether-operations-limited",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Coconut",
-    "slug": "coconut",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Veriforce",
-    "slug": "veriforce",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Mixpanel",
-    "slug": "mixpanel",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Salesloft",
-    "slug": "salesloft",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Loadsmart",
-    "slug": "loadsmart",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -520,13 +527,6 @@
   {
     "name": "Sanctuary Computer",
     "slug": "sanctuary-computer",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Mitre Media",
-    "slug": "mitre-media",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
