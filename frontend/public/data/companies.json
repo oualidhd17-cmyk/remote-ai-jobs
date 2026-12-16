@@ -14,11 +14,46 @@
     "jobs_count": 6
   },
   {
+    "name": "Thomson Reuters",
+    "slug": "thomson-reuters",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
     "name": "Coinbase",
     "slug": "coinbase",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
+  },
+  {
+    "name": "Acera",
+    "slug": "acera",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "TRM Labs",
+    "slug": "trm-labs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Adobe",
+    "slug": "adobe",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "BrowserStack",
+    "slug": "browserstack",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "ElevenLabs",
@@ -28,22 +63,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Thomson Reuters",
-    "slug": "thomson-reuters",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Paxos",
     "slug": "paxos",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "ClickHouse",
-    "slug": "clickhouse",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -70,18 +91,32 @@
     "jobs_count": 2
   },
   {
-    "name": "Everpure",
-    "slug": "everpure",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Lemon.io",
     "slug": "lemon-io",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "Collaboration.Ai",
+    "slug": "collaboration-ai",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "M3USA",
+    "slug": "m3usa",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "Oscilar",
@@ -91,8 +126,8 @@
     "jobs_count": 1
   },
   {
-    "name": "BrowserStack",
-    "slug": "browserstack",
+    "name": "J.S. Held LLC",
+    "slug": "j-s-held-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -154,13 +189,6 @@
     "jobs_count": 1
   },
   {
-    "name": "SGS",
-    "slug": "sgs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "UV Cyber",
     "slug": "uv-cyber",
     "logo_url": null,
@@ -175,8 +203,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Rootstock Software",
-    "slug": "rootstock-software",
+    "name": "Mitre Media",
+    "slug": "mitre-media",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -210,13 +238,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Adobe",
-    "slug": "adobe",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Medsien",
     "slug": "medsien",
     "logo_url": null,
@@ -233,27 +254,6 @@
   {
     "name": "Ensono",
     "slug": "ensono",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "TRM Labs",
-    "slug": "trm-labs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Salesforce",
-    "slug": "salesforce",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "SailPoint",
-    "slug": "sailpoint",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -280,6 +280,13 @@
     "jobs_count": 1
   },
   {
+    "name": "ClickHouse",
+    "slug": "clickhouse",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Flag Theory",
     "slug": "flag-theory",
     "logo_url": null,
@@ -301,6 +308,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Everpure",
+    "slug": "everpure",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Salsify",
     "slug": "salsify",
     "logo_url": null,
@@ -310,6 +324,13 @@
   {
     "name": "Qualtrics",
     "slug": "qualtrics",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Acrisure Mortgage LLC",
+    "slug": "acrisure-mortgage-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -364,13 +385,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Protective Life",
-    "slug": "protective-life",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "M-Files",
     "slug": "m-files",
     "logo_url": null,
@@ -399,20 +413,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Tailscale",
-    "slug": "tailscale",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Grafana Labs",
-    "slug": "grafana-labs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "BETSOL",
     "slug": "betsol",
     "logo_url": null,
@@ -427,22 +427,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Commercial Realty",
-    "slug": "commercial-realty",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Credit Wellness, LLC",
     "slug": "credit-wellness-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Acera",
-    "slug": "acera",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
