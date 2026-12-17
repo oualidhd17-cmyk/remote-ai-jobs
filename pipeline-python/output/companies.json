@@ -21,13 +21,6 @@
     "jobs_count": 3
   },
   {
-    "name": "Coinbase",
-    "slug": "coinbase",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
     "name": "Acera",
     "slug": "acera",
     "logo_url": null,
@@ -37,6 +30,13 @@
   {
     "name": "TRM Labs",
     "slug": "trm-labs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Saviynt",
+    "slug": "saviynt",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -56,15 +56,15 @@
     "jobs_count": 2
   },
   {
-    "name": "ElevenLabs",
-    "slug": "elevenlabs",
+    "name": "Paxos",
+    "slug": "paxos",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "Paxos",
-    "slug": "paxos",
+    "name": "Coinbase",
+    "slug": "coinbase",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -98,6 +98,20 @@
     "jobs_count": 2
   },
   {
+    "name": "Working Solutions",
+    "slug": "working-solutions",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Foodsmart",
+    "slug": "foodsmart",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Collaboration.Ai",
     "slug": "collaboration-ai",
     "logo_url": null,
@@ -114,6 +128,13 @@
   {
     "name": "M3USA",
     "slug": "m3usa",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Lyra Health",
+    "slug": "lyra-health",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -142,6 +163,13 @@
   {
     "name": "GAMURS Group",
     "slug": "gamurs-group",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "ElevenLabs",
+    "slug": "elevenlabs",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -378,36 +406,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Lucidworks",
-    "slug": "lucidworks",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "M-Files",
     "slug": "m-files",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Turing Enterprise Inc.",
-    "slug": "turing-enterprise-inc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Metabase",
-    "slug": "metabase",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Hostaway",
-    "slug": "hostaway",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
