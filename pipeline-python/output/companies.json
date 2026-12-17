@@ -18,7 +18,21 @@
     "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
+    "jobs_count": 4
+  },
+  {
+    "name": "Coinbase",
+    "slug": "coinbase",
+    "logo_url": null,
+    "website": null,
     "jobs_count": 3
+  },
+  {
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "Acera",
@@ -63,13 +77,6 @@
     "jobs_count": 2
   },
   {
-    "name": "Coinbase",
-    "slug": "coinbase",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Stripe",
     "slug": "stripe",
     "logo_url": null,
@@ -105,6 +112,20 @@
     "jobs_count": 1
   },
   {
+    "name": "Mortgage and Beyond",
+    "slug": "mortgage-and-beyond",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Volga Partners",
+    "slug": "volga-partners",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Foodsmart",
     "slug": "foodsmart",
     "logo_url": null,
@@ -112,22 +133,15 @@
     "jobs_count": 1
   },
   {
+    "name": "CrowdStrike",
+    "slug": "crowdstrike",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Collaboration.Ai",
     "slug": "collaboration-ai",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "M3USA",
-    "slug": "m3usa",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -343,27 +357,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Salsify",
-    "slug": "salsify",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Qualtrics",
-    "slug": "qualtrics",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Acrisure Mortgage LLC",
-    "slug": "acrisure-mortgage-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Okta",
     "slug": "okta",
     "logo_url": null,
@@ -394,34 +387,6 @@
   {
     "name": "Databricks",
     "slug": "databricks",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Climavision",
-    "slug": "climavision",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "M-Files",
-    "slug": "m-files",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "BETSOL",
-    "slug": "betsol",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "AppZen",
-    "slug": "appzen",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
