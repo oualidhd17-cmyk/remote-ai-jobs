@@ -21,13 +21,6 @@
     "jobs_count": 5
   },
   {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
     "name": "Red Hat",
     "slug": "red-hat",
     "logo_url": null,
@@ -65,6 +58,13 @@
   {
     "name": "BrowserStack",
     "slug": "browserstack",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Paxos",
+    "slug": "paxos",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -121,6 +121,34 @@
   {
     "name": "Mortgage and Beyond",
     "slug": "mortgage-and-beyond",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Hopper",
+    "slug": "hopper",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Canary Technologies",
+    "slug": "canary-technologies",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Salesforce",
+    "slug": "salesforce",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -308,13 +336,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Paxos",
-    "slug": "paxos",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Kagi",
     "slug": "kagi",
     "logo_url": null,
@@ -380,13 +401,6 @@
   {
     "name": "Lattice",
     "slug": "lattice",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Databricks",
-    "slug": "databricks",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
