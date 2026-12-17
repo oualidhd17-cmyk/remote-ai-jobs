@@ -18,18 +18,18 @@
     "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
-    "jobs_count": 4
+    "jobs_count": 5
   },
   {
-    "name": "Coinbase",
-    "slug": "coinbase",
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
   },
   {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
+    "name": "Red Hat",
+    "slug": "red-hat",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -70,8 +70,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Paxos",
-    "slug": "paxos",
+    "name": "Coinbase",
+    "slug": "coinbase",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -105,6 +105,13 @@
     "jobs_count": 2
   },
   {
+    "name": "garden3d",
+    "slug": "garden3d",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Working Solutions",
     "slug": "working-solutions",
     "logo_url": null,
@@ -114,13 +121,6 @@
   {
     "name": "Mortgage and Beyond",
     "slug": "mortgage-and-beyond",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Volga Partners",
-    "slug": "volga-partners",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -163,13 +163,6 @@
   {
     "name": "J.S. Held LLC",
     "slug": "j-s-held-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Workiva",
-    "slug": "workiva",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -315,6 +308,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Paxos",
+    "slug": "paxos",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Kagi",
     "slug": "kagi",
     "logo_url": null,
@@ -350,8 +350,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Everpure",
-    "slug": "everpure",
+    "name": "Acrisure Mortgage LLC",
+    "slug": "acrisure-mortgage-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -413,22 +413,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Barn2",
-    "slug": "barn2",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Meowtel",
     "slug": "meowtel",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Forward Push Law Firm Marketing",
-    "slug": "forward-push-law-firm-marketing",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
