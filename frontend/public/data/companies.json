@@ -7,6 +7,13 @@
     "jobs_count": 80
   },
   {
+    "name": "Red Hat",
+    "slug": "red-hat",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
+  },
+  {
     "name": "Thomson Reuters",
     "slug": "thomson-reuters",
     "logo_url": null,
@@ -21,18 +28,18 @@
     "jobs_count": 3
   },
   {
-    "name": "Coinbase",
-    "slug": "coinbase",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
     "name": "GitLab",
     "slug": "gitlab",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
+  },
+  {
+    "name": "Veeva Systems",
+    "slug": "veeva-systems",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "ClickHouse",
@@ -42,15 +49,15 @@
     "jobs_count": 2
   },
   {
-    "name": "FinStrat Management",
-    "slug": "finstrat-management",
+    "name": "garden3d",
+    "slug": "garden3d",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "Red Hat",
-    "slug": "red-hat",
+    "name": "FinStrat Management",
+    "slug": "finstrat-management",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -72,6 +79,13 @@
   {
     "name": "BrowserStack",
     "slug": "browserstack",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Coinbase",
+    "slug": "coinbase",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -105,6 +119,13 @@
     "jobs_count": 2
   },
   {
+    "name": "Pinpoint",
+    "slug": "pinpoint",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Vultr",
     "slug": "vultr",
     "logo_url": null,
@@ -114,6 +135,13 @@
   {
     "name": "Decile Group",
     "slug": "decile-group",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Tether Operations Limited",
+    "slug": "tether-operations-limited",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -147,13 +175,6 @@
     "jobs_count": 1
   },
   {
-    "name": "garden3d",
-    "slug": "garden3d",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Working Solutions",
     "slug": "working-solutions",
     "logo_url": null,
@@ -163,13 +184,6 @@
   {
     "name": "Mortgage and Beyond",
     "slug": "mortgage-and-beyond",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Canary Technologies",
-    "slug": "canary-technologies",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -315,22 +329,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Veeva Systems",
-    "slug": "veeva-systems",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Zoom",
     "slug": "zoom",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Evolve Digital GmbH",
-    "slug": "evolve-digital-gmbh",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -350,20 +350,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Paxos",
-    "slug": "paxos",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Kagi",
-    "slug": "kagi",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Flag Theory",
     "slug": "flag-theory",
     "logo_url": null,
@@ -373,6 +359,13 @@
   {
     "name": "Datadog",
     "slug": "datadog",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Acrisure Mortgage LLC",
+    "slug": "acrisure-mortgage-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -401,13 +394,6 @@
   {
     "name": "Lattice",
     "slug": "lattice",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Databricks",
-    "slug": "databricks",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -443,13 +429,6 @@
   {
     "name": "Meowtel",
     "slug": "meowtel",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Omni Interactions",
-    "slug": "omni-interactions",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
