@@ -35,6 +35,20 @@
     "jobs_count": 3
   },
   {
+    "name": "CrowdStrike",
+    "slug": "crowdstrike",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "VetsEZ",
+    "slug": "vetsez",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "Veeva Systems",
     "slug": "veeva-systems",
     "logo_url": null,
@@ -98,13 +112,6 @@
     "jobs_count": 2
   },
   {
-    "name": "Dropbox",
-    "slug": "dropbox",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Pinterest",
     "slug": "pinterest",
     "logo_url": null,
@@ -119,15 +126,29 @@
     "jobs_count": 2
   },
   {
-    "name": "Pinpoint",
-    "slug": "pinpoint",
+    "name": "Equinix",
+    "slug": "equinix",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Vultr",
-    "slug": "vultr",
+    "name": "SGS",
+    "slug": "sgs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Hi Rasmus",
+    "slug": "hi-rasmus",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Pinpoint",
+    "slug": "pinpoint",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -205,13 +226,6 @@
   {
     "name": "Foodsmart",
     "slug": "foodsmart",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "CrowdStrike",
-    "slug": "crowdstrike",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -301,13 +315,6 @@
     "jobs_count": 1
   },
   {
-    "name": "VetsEZ",
-    "slug": "vetsez",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "UV Cyber",
     "slug": "uv-cyber",
     "logo_url": null,
@@ -364,6 +371,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Dropbox",
+    "slug": "dropbox",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Acrisure Mortgage LLC",
     "slug": "acrisure-mortgage-llc",
     "logo_url": null,
@@ -380,27 +394,6 @@
   {
     "name": "Mercury",
     "slug": "mercury",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Reddit",
-    "slug": "reddit",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Lattice",
-    "slug": "lattice",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Commercial Realty",
-    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -429,6 +422,13 @@
   {
     "name": "Meowtel",
     "slug": "meowtel",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Omni Interactions",
+    "slug": "omni-interactions",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
