@@ -11,13 +11,6 @@
     "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
-    "jobs_count": 5
-  },
-  {
-    "name": "GitLab",
-    "slug": "gitlab",
-    "logo_url": null,
-    "website": null,
     "jobs_count": 4
   },
   {
@@ -26,6 +19,34 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 3
+  },
+  {
+    "name": "Coinbase",
+    "slug": "coinbase",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "GitLab",
+    "slug": "gitlab",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "ClickHouse",
+    "slug": "clickhouse",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "FinStrat Management",
+    "slug": "finstrat-management",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "Red Hat",
@@ -49,22 +70,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Adobe",
-    "slug": "adobe",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "BrowserStack",
     "slug": "browserstack",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Coinbase",
-    "slug": "coinbase",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -98,8 +105,8 @@
     "jobs_count": 2
   },
   {
-    "name": "ClickHouse",
-    "slug": "clickhouse",
+    "name": "Vultr",
+    "slug": "vultr",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -112,8 +119,29 @@
     "jobs_count": 1
   },
   {
+    "name": "aduna",
+    "slug": "aduna",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Motorola Solutions",
+    "slug": "motorola-solutions",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Salsify",
     "slug": "salsify",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "YNAB",
+    "slug": "ynab",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -135,13 +163,6 @@
   {
     "name": "Mortgage and Beyond",
     "slug": "mortgage-and-beyond",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Hopper",
-    "slug": "hopper",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -205,6 +226,13 @@
   {
     "name": "J.S. Held LLC",
     "slug": "j-s-held-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Adobe",
+    "slug": "adobe",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -308,34 +336,6 @@
     "jobs_count": 1
   },
   {
-    "name": "actian",
-    "slug": "actian",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Medsien",
-    "slug": "medsien",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Twilio",
-    "slug": "twilio",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Ensono",
-    "slug": "ensono",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Coupa",
     "slug": "coupa",
     "logo_url": null,
@@ -378,13 +378,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Acrisure Mortgage LLC",
-    "slug": "acrisure-mortgage-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Okta",
     "slug": "okta",
     "logo_url": null,
@@ -415,6 +408,13 @@
   {
     "name": "Databricks",
     "slug": "databricks",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Commercial Realty",
+    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
