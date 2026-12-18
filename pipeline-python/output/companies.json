@@ -7,18 +7,25 @@
     "jobs_count": 80
   },
   {
-    "name": "GitLab",
-    "slug": "gitlab",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 6
-  },
-  {
     "name": "Thomson Reuters",
     "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
     "jobs_count": 5
+  },
+  {
+    "name": "GitLab",
+    "slug": "gitlab",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
+  },
+  {
+    "name": "Saviynt",
+    "slug": "saviynt",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
   },
   {
     "name": "Red Hat",
@@ -42,13 +49,6 @@
     "jobs_count": 2
   },
   {
-    "name": "Saviynt",
-    "slug": "saviynt",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Adobe",
     "slug": "adobe",
     "logo_url": null,
@@ -58,13 +58,6 @@
   {
     "name": "BrowserStack",
     "slug": "browserstack",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Paxos",
-    "slug": "paxos",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -103,6 +96,27 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "ClickHouse",
+    "slug": "clickhouse",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Decile Group",
+    "slug": "decile-group",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Salsify",
+    "slug": "salsify",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "garden3d",
@@ -336,15 +350,15 @@
     "jobs_count": 1
   },
   {
-    "name": "Kagi",
-    "slug": "kagi",
+    "name": "Paxos",
+    "slug": "paxos",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "ClickHouse",
-    "slug": "clickhouse",
+    "name": "Kagi",
+    "slug": "kagi",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -359,13 +373,6 @@
   {
     "name": "Datadog",
     "slug": "datadog",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Pantheon Systems, Inc",
-    "slug": "pantheon-systems-inc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -401,6 +408,13 @@
   {
     "name": "Lattice",
     "slug": "lattice",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Databricks",
+    "slug": "databricks",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -457,13 +471,6 @@
   {
     "name": "Expensify",
     "slug": "expensify",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Elvoro",
-    "slug": "elvoro",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
