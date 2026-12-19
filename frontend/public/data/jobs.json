@@ -1,5 +1,60 @@
 [
   {
+    "id": "director-trust-safety-docker-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-docker-director-trust-safety",
+    "slug": "director-trust-safety-docker-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-docker-director-trust-safety",
+    "title": "Director, Trust & Safety",
+    "seo_title": "Remote Director, Trust & Safety Job | MLOps Jobs",
+    "seo_description": "Apply for a remote Director, Trust & Safety job at Docker in Worldwide. Explore LLM, Docker, DevOps and Sysadmin, Remote and remote AI jobs.",
+    "company": {
+      "name": "Docker",
+      "slug": "docker",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "Docker",
+      "DevOps and Sysadmin",
+      "Remote"
+    ],
+    "category": "MLOps",
+    "description_summary": "Headquarters: Canada About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/docker-director-trust-safety?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/docker-director-trust-safety?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "published_at": "2026-12-19",
+    "expires_at": null,
+    "quality_score": 95,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Director, Trust & Safety",
+      "description": "Headquarters: Canada About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run software consistently across...",
+      "datePosted": "2026-12-19",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Docker"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/docker-director-trust-safety?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "part-time-growth-marketing-manager-grouse-software-labs-inc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-grouse-software-labs-inc-part-time-gro",
     "slug": "part-time-growth-marketing-manager-grouse-software-labs-inc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-grouse-software-labs-inc-part-time-gro",
     "title": "Part Time: Growth & Marketing Manager",
@@ -54,14 +109,14 @@
     "ai_relevant": true
   },
   {
-    "id": "cloud-qa-engineer-clickhouse-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-clickhouse-cloud-qa-engineer",
-    "slug": "cloud-qa-engineer-clickhouse-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-clickhouse-cloud-qa-engineer",
-    "title": "Cloud QA Engineer",
-    "seo_title": "Remote Cloud QA Engineer Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Cloud QA Engineer job at ClickHouse in Worldwide. Explore Python, LLM, RAG, Kubernetes and remote AI jobs.",
+    "id": "director-corporate-development-m-a-integration-operations-remote-crowdstrike-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-crowdstrike-director",
+    "slug": "director-corporate-development-m-a-integration-operations-remote-crowdstrike-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-crowdstrike-director",
+    "title": "Director, Corporate Development: M&A Integration & Operations (Remote)",
+    "seo_title": "Remote Director, Corporate Development: M&A Integration & Operations (Remote) Job | Data Science Jobs",
+    "seo_description": "Apply for a remote Director, Corporate Development: M&A Integration & Operations (Remote) job at CrowdStrike in Worldwide. Explore RAG, DevOps and...",
     "company": {
-      "name": "ClickHouse",
-      "slug": "clickhouse",
+      "name": "CrowdStrike",
+      "slug": "crowdstrike",
       "logo_url": null,
       "website": null
     },
@@ -70,28 +125,22 @@
     "location": "Remote",
     "location_label": "Remote - Worldwide",
     "remote_type": "remote",
-    "employment_type": "full-time",
+    "employment_type": "contract",
     "experience_level": "senior",
     "visa_sponsorship": false,
     "salary_min": null,
     "salary_max": null,
     "salary_currency": null,
     "skills": [
-      "Python",
-      "LLM",
       "RAG",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "Azure",
-      "Full-Stack Programming",
+      "DevOps and Sysadmin",
       "Remote"
     ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: The Netherlands Data Plane - Cloud QA Engineer About the team The Data Plane team builds and operates the platform behind ClickHouse Cloud, a managed database service running on AWS, GCP and Azure. Changes to core database features, cloud...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "category": "Data Science",
+    "description_summary": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source_url": "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "published_at": "2026-12-19",
     "expires_at": null,
     "quality_score": 85,
@@ -99,16 +148,128 @@
     "schema": {
       "@context": "https://schema.org",
       "@type": "JobPosting",
-      "title": "Cloud QA Engineer",
-      "description": "Headquarters: The Netherlands Data Plane - Cloud QA Engineer About the team The Data Plane team builds and operates the platform behind ClickHouse Cloud, a managed database service running on AWS, GCP and Azure. Changes to core database features, cloud...",
+      "title": "Director, Corporate Development: M&A Integration & Operations (Remote)",
+      "description": "Headquarters: USA - Remote As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern...",
       "datePosted": "2026-12-19",
-      "employmentType": "FULL_TIME",
+      "employmentType": "CONTRACTOR",
       "hiringOrganization": {
         "@type": "Organization",
-        "name": "ClickHouse"
+        "name": "CrowdStrike"
       },
       "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/clickhouse-cloud-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/crowdstrike-director-corporate-development-m-a-integration-operations-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "vp-product-design-ai-agency-eversana-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-eversana-vp-product-design-ai-agency",
+    "slug": "vp-product-design-ai-agency-eversana-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-eversana-vp-product-design-ai-agency",
+    "title": "VP, Product Design – AI Agency",
+    "seo_title": "Remote VP, Product Design – AI Agency Job | Machine Learning Jobs",
+    "seo_description": "Apply for a remote VP, Product Design – AI Agency job at EVERSANA in Worldwide. Explore Machine Learning, AWS, Full-Stack Programming, Remote and remote...",
+    "company": {
+      "name": "EVERSANA",
+      "slug": "eversana",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Machine Learning",
+      "AWS",
+      "Full-Stack Programming",
+      "Remote"
+    ],
+    "category": "Machine Learning",
+    "description_summary": "Headquarters: Chicago, IL, United States Company Description EVERSANA INTOUCH® is a global, full-service marketing agency network serving the life sciences industry, and is the first – and only – agency network to be part of a fully integrated...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "published_at": "2026-12-19",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "VP, Product Design – AI Agency",
+      "description": "Headquarters: Chicago, IL, United States Company Description EVERSANA INTOUCH® is a global, full-service marketing agency network serving the life sciences industry, and is the first – and only – agency network to be part of a fully integrated...",
+      "datePosted": "2026-12-19",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "EVERSANA"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/eversana-vp-product-design-ai-agency?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "llm-engineer-post-training-remote-turkey-everai-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-everai-llm-engineer-post-training-remote-turkey",
+    "slug": "llm-engineer-post-training-remote-turkey-everai-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-everai-llm-engineer-post-training-remote-turkey",
+    "title": "LLM Engineer — Post-Training (Remote - Turkey)",
+    "seo_title": "Remote LLM Engineer — Post-Training (Remote - Turkey) Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote LLM Engineer — Post-Training (Remote - Turkey) job at EverAI in Worldwide. Explore Python, PyTorch, LLM, AWS and remote AI jobs.",
+    "company": {
+      "name": "EverAI",
+      "slug": "everai",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "LLM",
+      "AWS",
+      "DevOps and Sysadmin",
+      "Remote"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Headquarters: Turkey Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "published_at": "2026-12-19",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "LLM Engineer — Post-Training (Remote - Turkey)",
+      "description": "Headquarters: Turkey Our Vision & Products 🚀 EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what...",
+      "datePosted": "2026-12-19",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "EverAI"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/everai-llm-engineer-post-training-remote-turkey?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -291,6 +452,404 @@
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499517008",
       "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "enterprise-account-executive-zoom-usa-remoteok-1139241",
+    "slug": "enterprise-account-executive-zoom-usa-remoteok-1139241",
+    "title": "Enterprise Account Executive",
+    "seo_title": "Remote Enterprise Account Executive Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Enterprise Account Executive job at Zoom in USA. Explore RAG, sales and remote AI jobs.",
+    "company": {
+      "name": "Zoom",
+      "slug": "zoom",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "sales"
+    ],
+    "category": "Robotics",
+    "description_summary": "Job Profile Purpose This job drives revenue growth through consultative selling and strategic engagement with sophisticated upmarket technology customers. It develops comprehensive account strategies while mentoring junior sales staff in complex...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-enterprise-account-executive-zoom-1139241",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139241",
+    "published_at": "2026-12-18",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Enterprise Account Executive",
+      "description": "Job Profile Purpose This job drives revenue growth through consultative selling and strategic engagement with sophisticated upmarket technology customers. It develops comprehensive account strategies while mentoring junior sales staff in complex...",
+      "datePosted": "2026-12-18",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Zoom"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139241",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "sr-corporate-account-executive-remote-nzd-crowdstrike-worldwide-remoteok-1139238",
+    "slug": "sr-corporate-account-executive-remote-nzd-crowdstrike-worldwide-remoteok-1139238",
+    "title": "Sr. Corporate Account Executive (Remote, NZD)",
+    "seo_title": "Remote Sr. Corporate Account Executive (Remote, NZD) Job | Data Science Jobs",
+    "seo_description": "Apply for a remote Sr. Corporate Account Executive (Remote, NZD) job at CrowdStrike in Worldwide. Explore RAG, sales and remote AI jobs.",
+    "company": {
+      "name": "CrowdStrike",
+      "slug": "crowdstrike",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Oceania",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "sales"
+    ],
+    "category": "Data Science",
+    "description_summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-corporate-account-executive-remote-nzd-crowdstrike-1139238",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139238",
+    "published_at": "2026-12-18",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Sr. Corporate Account Executive (Remote, NZD)",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
+      "datePosted": "2026-12-18",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "CrowdStrike"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139238",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-usa-remoteok-1139237",
+    "slug": "full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-usa-remoteok-1139237",
+    "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+    "seo_title": "Remote Full Stack Engineer III - Infrastructure team (Remote) Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote Full Stack Engineer III - Infrastructure team (Remote) job at CrowdStrike in USA. Explore RAG, Docker, Kubernetes, programming and...",
+    "company": {
+      "name": "CrowdStrike",
+      "slug": "crowdstrike",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Docker",
+      "Kubernetes",
+      "programming"
+    ],
+    "category": "Data Science",
+    "description_summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139237",
+    "published_at": "2026-12-18",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
+      "datePosted": "2026-12-18",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "CrowdStrike"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139237",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-usa-remoteok-1139236",
+    "slug": "senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-usa-remoteok-1139236",
+    "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+    "seo_title": "Remote Senior Full Stack Software Engineer (C#/.NET and Angular) Job in USA | Data Analytics Jobs",
+    "seo_description": "Apply for a remote Senior Full Stack Software Engineer (C#/.NET and Angular) job at Motorola Solutions in USA. Explore SQL, LLM, RAG, Azure and remote AI...",
+    "company": {
+      "name": "Motorola Solutions",
+      "slug": "motorola-solutions",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "Latin America",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "SQL",
+      "LLM",
+      "RAG",
+      "Azure",
+      "Power BI",
+      "programming"
+    ],
+    "category": "Data Analytics",
+    "description_summary": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people,...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139236",
+    "published_at": "2026-12-18",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)",
+      "description": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people,...",
+      "datePosted": "2026-12-18",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Motorola Solutions"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139236",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "strategist-customer-advocacy-programs-zoom-usa-remoteok-1139235",
+    "slug": "strategist-customer-advocacy-programs-zoom-usa-remoteok-1139235",
+    "title": "Strategist, Customer Advocacy Programs",
+    "seo_title": "Remote Strategist, Customer Advocacy Programs Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Strategist, Customer Advocacy Programs job at Zoom in USA. Explore RAG, programming and remote AI jobs.",
+    "company": {
+      "name": "Zoom",
+      "slug": "zoom",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "programming"
+    ],
+    "category": "Robotics",
+    "description_summary": "What You Can Expect As Strategist, Customer Advocacy Programs, you will lead Zoom's end-to-end customer reviews strategy across Gartner Peer Insights, TrustRadius, and G2, building a sustainable, always-on program that transforms customer evidence into a...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-strategist-customer-advocacy-programs-zoom-1139235",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139235",
+    "published_at": "2026-12-18",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Strategist, Customer Advocacy Programs",
+      "description": "What You Can Expect As Strategist, Customer Advocacy Programs, you will lead Zoom's end-to-end customer reviews strategy across Gartner Peer Insights, TrustRadius, and G2, building a sustainable, always-on program that transforms customer evidence into a...",
+      "datePosted": "2026-12-18",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Zoom"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139235",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-worldwide-remoteok-1139234",
+    "slug": "sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-worldwide-remoteok-1139234",
+    "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+    "seo_title": "Remote SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales Job | Robotics Jobs",
+    "seo_description": "Apply for a remote SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales job at BrowserStack in Worldwide. Explore RAG,...",
+    "company": {
+      "name": "BrowserStack",
+      "slug": "browserstack",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Asia",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "programming"
+    ],
+    "category": "Robotics",
+    "description_summary": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139234",
+    "published_at": "2026-12-18",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+      "description": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh...",
+      "datePosted": "2026-12-18",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "BrowserStack"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139234",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "developer-relations-manager-wdk-tether-operations-limited-uk-remoteok-1139233",
+    "slug": "developer-relations-manager-wdk-tether-operations-limited-uk-remoteok-1139233",
+    "title": "Developer Relations Manager - WDK",
+    "seo_title": "Remote Developer Relations Manager - WDK Job in UK | Data Science Jobs",
+    "seo_description": "Apply for a remote Developer Relations Manager - WDK job at Tether Operations Limited in UK. Explore RAG, AWS, programming and remote AI jobs.",
+    "company": {
+      "name": "Tether Operations Limited",
+      "slug": "tether-operations-limited",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "UK Only",
+    "location_label": "Remote - UK",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "programming"
+    ],
+    "category": "Data Science",
+    "description_summary": "Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower businessesâfrom exchanges and wallets to payment processors and ATMsâto...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139233",
+    "published_at": "2026-12-18",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Developer Relations Manager - WDK",
+      "description": "Join Tether and Shape the Future of Digital Finance At Tether, weâre not just building products, weâre pioneering a global financial revolution. Our cutting-edge solutions empower businessesâfrom exchanges and wallets to payment processors and ATMsâto...",
+      "datePosted": "2026-12-18",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Tether Operations Limited"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139233",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "UK"
+      }
     },
     "ai_relevant": true
   },
@@ -2462,59 +3021,6 @@
     "ai_relevant": true
   },
   {
-    "id": "senior-marketing-designer-salesforce-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-salesforce-senior-marketing-designer",
-    "slug": "senior-marketing-designer-salesforce-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-salesforce-senior-marketing-designer",
-    "title": "Senior Marketing Designer",
-    "seo_title": "Remote Senior Marketing Designer Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Senior Marketing Designer job at Salesforce in Worldwide. Explore Customer Support, Remote and remote AI jobs.",
-    "company": {
-      "name": "Salesforce",
-      "slug": "salesforce",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Customer Support",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: California - Remote To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Marketing & Communications Job Details About Salesforce...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/salesforce-senior-marketing-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/salesforce-senior-marketing-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "published_at": "2026-12-17",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Marketing Designer",
-      "description": "Headquarters: California - Remote To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Marketing & Communications Job Details About Salesforce...",
-      "datePosted": "2026-12-17",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Salesforce"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/salesforce-senior-marketing-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "strategic-accounts-manager-uk-defence-primes-red-hat-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-red-hat-strategic-accounts-manager-uk-defence",
     "slug": "strategic-accounts-manager-uk-defence-primes-red-hat-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-red-hat-strategic-accounts-manager-uk-defence",
     "title": "Strategic Accounts Manager - UK Defence Primes",
@@ -3705,115 +4211,6 @@
     "ai_relevant": true
   },
   {
-    "id": "senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-worldwide-remoteok-1139002",
-    "slug": "senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-worldwide-remoteok-1139002",
-    "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
-    "seo_title": "Remote Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales | Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales | job at BrowserStack in Worldwide. Explore...",
-    "company": {
-      "name": "BrowserStack",
-      "slug": "browserstack",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Asia",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "RAG",
-      "programming"
-    ],
-    "category": "Robotics",
-    "description_summary": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139002",
-    "published_at": "2026-12-15",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales |",
-      "description": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh...",
-      "datePosted": "2026-12-15",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "BrowserStack"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139002",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-worldwide-remoteok-1138989",
-    "slug": "lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-worldwide-remoteok-1138989",
-    "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-    "seo_title": "Remote Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales job at BrowserStack in Worldwide. Explore...",
-    "company": {
-      "name": "BrowserStack",
-      "slug": "browserstack",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Asia",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "RAG",
-      "Azure",
-      "programming"
-    ],
-    "category": "Robotics",
-    "description_summary": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1138989",
-    "published_at": "2026-12-15",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-      "description": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh...",
-      "datePosted": "2026-12-15",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "BrowserStack"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1138989",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "enterprise-account-executive-c4media-inc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-c4media-inc-enterprise-account-executive-1",
     "slug": "enterprise-account-executive-c4media-inc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-c4media-inc-enterprise-account-executive-1",
     "title": "Enterprise Account Executive",
@@ -4089,62 +4486,6 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
-    "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
-    "title": "Applied AI Architect, Cyber",
-    "seo_title": "Remote Applied AI Architect, Cyber Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Cyber job at anthropic in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Seoul, South Korea",
-    "location_label": "Seoul, South Korea",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Seoul, South Korea"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-    "published_at": "2026-12-15",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect, Cyber",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-15",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507447008",
     "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507447008",
     "title": "Applied AI Architect, Cyber",
@@ -4197,6 +4538,62 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
+    "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
+    "title": "Applied AI Architect, Cyber",
+    "seo_title": "Remote Applied AI Architect, Cyber Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Cyber job at anthropic in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Seoul, South Korea",
+    "location_label": "Seoul, South Korea",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Seoul, South Korea"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "published_at": "2026-12-15",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Cyber",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-15",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
     },
     "ai_relevant": true
   },
@@ -4274,63 +4671,6 @@
           "unitText": "YEAR"
         }
       }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "enterprise-security-engineer-trm-labs-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-trm-labs-enterprise-security-engineer",
-    "slug": "enterprise-security-engineer-trm-labs-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-trm-labs-enterprise-security-engineer",
-    "title": "Enterprise Security Engineer",
-    "seo_title": "Remote Enterprise Security Engineer Job | Data Science Jobs",
-    "seo_description": "Apply for a remote Enterprise Security Engineer job at TRM Labs in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
-    "company": {
-      "name": "TRM Labs",
-      "slug": "trm-labs",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "AWS",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "Data Science",
-    "description_summary": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-14",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Enterprise Security Engineer",
-      "description": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and...",
-      "datePosted": "2026-12-14",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "TRM Labs"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/trm-labs-enterprise-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
   },
@@ -4610,116 +4950,6 @@
     "ai_relevant": true
   },
   {
-    "id": "enterprise-sales-engineer-datadog-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-datadog-enterprise-sales-engineer",
-    "slug": "enterprise-sales-engineer-datadog-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-datadog-enterprise-sales-engineer",
-    "title": "Enterprise Sales Engineer",
-    "seo_title": "Remote Enterprise Sales Engineer Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Enterprise Sales Engineer job at Datadog in Worldwide. Explore Python, RAG, DevOps and Sysadmin, Remote and remote AI jobs.",
-    "company": {
-      "name": "Datadog",
-      "slug": "datadog",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "RAG",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: Thailand, Remote As an Enterprise Sales Engineer, you will provide technical expertise through sales presentations, product demonstrations, and supporting technical evaluations (POVs). Sales Engineers help qualify and close opportunities with...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Enterprise Sales Engineer",
-      "description": "Headquarters: Thailand, Remote As an Enterprise Sales Engineer, you will provide technical expertise through sales presentations, product demonstrations, and supporting technical evaluations (POVs). Sales Engineers help qualify and close opportunities with...",
-      "datePosted": "2026-12-13",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Datadog"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/datadog-enterprise-sales-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-atlassian-cloud-engineer-confluence-ai-enablement-dropbox-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-dropbox-senior-atlassian-cloud-en",
-    "slug": "senior-atlassian-cloud-engineer-confluence-ai-enablement-dropbox-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-dropbox-senior-atlassian-cloud-en",
-    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
-    "seo_title": "Remote Senior Atlassian Cloud Engineer, Confluence & AI Enablement Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Senior Atlassian Cloud Engineer, Confluence & AI Enablement job at Dropbox in Worldwide. Explore Python, RAG, DevOps and Sysadmin,...",
-    "company": {
-      "name": "Dropbox",
-      "slug": "dropbox",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "RAG",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization,...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
-      "description": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity & Collaboration organization,...",
-      "datePosted": "2026-12-13",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Dropbox"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "staff-software-engineering-analytics-engineering-core-data-science-pinterest-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-pinterest-staff-softw",
     "slug": "staff-software-engineering-analytics-engineering-core-data-science-pinterest-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-pinterest-staff-softw",
     "title": "Staff Software, Engineering – Analytics Engineering, Core Data Science",
@@ -4944,6 +5174,60 @@
     "ai_relevant": true
   },
   {
+    "id": "non-qm-underwriter-acrisure-mortgage-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acrisure-mortgage-llc-non-qm-underwriter",
+    "slug": "non-qm-underwriter-acrisure-mortgage-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acrisure-mortgage-llc-non-qm-underwriter",
+    "title": "Non-QM Underwriter",
+    "seo_title": "Remote Non-QM Underwriter Job | MLOps Jobs",
+    "seo_description": "Apply for a remote Non-QM Underwriter job at Acrisure Mortgage LLC in Worldwide. Explore RAG, Management and Finance, Remote and remote AI jobs.",
+    "company": {
+      "name": "Acrisure Mortgage LLC",
+      "slug": "acrisure-mortgage-llc",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Management and Finance",
+      "Remote"
+    ],
+    "category": "MLOps",
+    "description_summary": "Headquarters: Orlando, Florida Job Description Job Description Acrisure Mortgage is looking for an experienced Non-QM Underwriter to join our growing team. We are seeking a detail-oriented mortgage professional with strong credit analysis skills and extensive...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "published_at": "2026-12-12",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Non-QM Underwriter",
+      "description": "Headquarters: Orlando, Florida Job Description Job Description Acrisure Mortgage is looking for an experienced Non-QM Underwriter to join our growing team. We are seeking a detail-oriented mortgage professional with strong credit analysis skills and extensive...",
+      "datePosted": "2026-12-12",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Acrisure Mortgage LLC"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "staff-software-engineer-ts-sci-okta-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-okta-staff-software-engineer-ts-sci",
     "slug": "staff-software-engineer-ts-sci-okta-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-okta-staff-software-engineer-ts-sci",
     "title": "Staff Software Engineer (TS/SCI)",
@@ -5159,63 +5443,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/dropbox-principal-product-manager-tigris-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-software-engineer-ads-reddit-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-reddit-senior-software-engineer-ads",
-    "slug": "senior-software-engineer-ads-reddit-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-reddit-senior-software-engineer-ads",
-    "title": "Senior Software Engineer, Ads",
-    "seo_title": "Remote Senior Software Engineer, Ads Job | Data Analytics Jobs",
-    "seo_description": "Apply for a remote Senior Software Engineer, Ads job at Reddit in Worldwide. Explore Python, Docker, Kubernetes, Spark and remote AI jobs.",
-    "company": {
-      "name": "Reddit",
-      "slug": "reddit",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Docker",
-      "Kubernetes",
-      "Spark",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "Data Analytics",
-    "description_summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Software Engineer, Ads",
-      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the...",
-      "datePosted": "2026-12-12",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Reddit"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-software-engineer-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -5893,61 +6120,6 @@
     "ai_relevant": true
   },
   {
-    "id": "account-executive-startups-anthropic-ireland-greenhouse-anthropic-5391313008",
-    "slug": "account-executive-startups-anthropic-ireland-greenhouse-anthropic-5391313008",
-    "title": "Account Executive, Startups",
-    "seo_title": "Remote Account Executive, Startups Job in Ireland | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Account Executive, Startups job at anthropic in Ireland. Explore LLM, RAG, AWS, Sales and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Ireland",
-    "city": null,
-    "location": "Dublin, IE",
-    "location_label": "Dublin, IE",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "LLM",
-      "RAG",
-      "AWS",
-      "Sales",
-      "Dublin, IE"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Account Executive, Startups",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "account-executive-startups-anthropic-worldwide-greenhouse-anthropic-5400138008",
     "slug": "account-executive-startups-anthropic-worldwide-greenhouse-anthropic-5400138008",
     "title": "Account Executive, Startups",
@@ -6000,6 +6172,61 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5400138008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "account-executive-startups-anthropic-ireland-greenhouse-anthropic-5391313008",
+    "slug": "account-executive-startups-anthropic-ireland-greenhouse-anthropic-5391313008",
+    "title": "Account Executive, Startups",
+    "seo_title": "Remote Account Executive, Startups Job in Ireland | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Account Executive, Startups job at anthropic in Ireland. Explore LLM, RAG, AWS, Sales and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Ireland",
+    "city": null,
+    "location": "Dublin, IE",
+    "location_label": "Dublin, IE",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "RAG",
+      "AWS",
+      "Sales",
+      "Dublin, IE"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Account Executive, Startups",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391313008"
     },
     "ai_relevant": true
   },
@@ -6659,63 +6886,6 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
-    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
-    "title": "Applied AI Architect",
-    "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Seoul, South Korea",
-    "location_label": "Seoul, South Korea",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Seoul, South Korea"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-anthropic-australia-greenhouse-anthropic-5450798008",
     "slug": "applied-ai-architect-anthropic-australia-greenhouse-anthropic-5450798008",
     "title": "Applied AI Architect",
@@ -6769,6 +6939,63 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
+    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
+    "title": "Applied AI Architect",
+    "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Seoul, South Korea",
+    "location_label": "Seoul, South Korea",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Seoul, South Korea"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5476577008"
     },
     "ai_relevant": true
   },
@@ -6830,61 +7057,6 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-beneficial-deployment-anthropic-worldwide-greenhouse-anthropic-5486776008",
-    "slug": "applied-ai-architect-beneficial-deployment-anthropic-worldwide-greenhouse-anthropic-5486776008",
-    "title": "Applied AI Architect, Beneficial Deployment",
-    "seo_title": "Remote Applied AI Architect, Beneficial Deployment Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Beneficial Deployment job at anthropic in Worldwide. Explore LLM, RAG, AWS, Applied AI and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Bangalore, India",
-    "location_label": "Bangalore, India",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Bangalore, India"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect, Beneficial Deployment",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-beneficial-deployment-anthropic-australia-greenhouse-anthropic-5486780008",
     "slug": "applied-ai-architect-beneficial-deployment-anthropic-australia-greenhouse-anthropic-5486780008",
     "title": "Applied AI Architect, Beneficial Deployment",
@@ -6936,6 +7108,61 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-beneficial-deployment-anthropic-worldwide-greenhouse-anthropic-5486776008",
+    "slug": "applied-ai-architect-beneficial-deployment-anthropic-worldwide-greenhouse-anthropic-5486776008",
+    "title": "Applied AI Architect, Beneficial Deployment",
+    "seo_title": "Remote Applied AI Architect, Beneficial Deployment Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Beneficial Deployment job at anthropic in Worldwide. Explore LLM, RAG, AWS, Applied AI and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Bangalore, India",
+    "location_label": "Bangalore, India",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Bangalore, India"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Beneficial Deployment",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008"
     },
     "ai_relevant": true
   },
@@ -7391,8 +7618,8 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5390765008",
-    "slug": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5390765008",
+    "id": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
+    "slug": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
     "title": "Applied AI Architect, Industries",
     "seo_title": "Remote Applied AI Architect, Industries Job in UK | AI Engineering Jobs",
     "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in UK. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
@@ -7424,9 +7651,9 @@
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
     "published_at": "2026-12-10",
     "expires_at": null,
     "quality_score": 75,
@@ -7443,7 +7670,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008"
     },
     "ai_relevant": true
   },
@@ -7505,65 +7732,8 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5466640008",
-    "slug": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5466640008",
-    "title": "Applied AI Architect, Industries",
-    "seo_title": "Remote Applied AI Architect, Industries Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Zürich, CH",
-    "location_label": "Zürich, CH",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Zürich, CH"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect, Industries",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
-    "slug": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5502013008",
+    "id": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5390765008",
+    "slug": "applied-ai-architect-industries-anthropic-uk-greenhouse-anthropic-5390765008",
     "title": "Applied AI Architect, Industries",
     "seo_title": "Remote Applied AI Architect, Industries Job in UK | AI Engineering Jobs",
     "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in UK. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
@@ -7595,9 +7765,9 @@
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008",
     "published_at": "2026-12-10",
     "expires_at": null,
     "quality_score": 75,
@@ -7614,7 +7784,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390765008"
     },
     "ai_relevant": true
   },
@@ -7678,8 +7848,8 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5390770008",
-    "slug": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5390770008",
+    "id": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5466640008",
+    "slug": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5466640008",
     "title": "Applied AI Architect, Industries",
     "seo_title": "Remote Applied AI Architect, Industries Job | AI Engineering Jobs",
     "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
@@ -7691,8 +7861,8 @@
     },
     "country": "Worldwide",
     "city": null,
-    "location": "Milan, Italy",
-    "location_label": "Milan, Italy",
+    "location": "Zürich, CH",
+    "location_label": "Zürich, CH",
     "remote_type": "hybrid",
     "employment_type": "internship",
     "experience_level": "intern",
@@ -7707,13 +7877,13 @@
       "RAG",
       "AWS",
       "Applied AI",
-      "Milan, Italy"
+      "Zürich, CH"
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390770008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390770008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008",
     "published_at": "2026-12-10",
     "expires_at": null,
     "quality_score": 75,
@@ -7730,7 +7900,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390770008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5466640008"
     },
     "ai_relevant": true
   },
@@ -7788,6 +7958,63 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5390770008",
+    "slug": "applied-ai-architect-industries-anthropic-worldwide-greenhouse-anthropic-5390770008",
+    "title": "Applied AI Architect, Industries",
+    "seo_title": "Remote Applied AI Architect, Industries Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Industries job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Milan, Italy",
+    "location_label": "Milan, Italy",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Milan, Italy"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390770008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5390770008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Industries",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390770008"
     },
     "ai_relevant": true
   },
@@ -7907,63 +8134,6 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-partnerships-anthropic-australia-greenhouse-anthropic-5472677008",
-    "slug": "applied-ai-architect-partnerships-anthropic-australia-greenhouse-anthropic-5472677008",
-    "title": "Applied AI Architect, Partnerships",
-    "seo_title": "Remote Applied AI Architect, Partnerships Job in Australia | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Partnerships job at anthropic in Australia. Explore Machine Learning, LLM, RAG, AWS and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Australia",
-    "city": null,
-    "location": "Sydney, Australia",
-    "location_label": "Sydney, Australia",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Machine Learning",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Generative AI",
-      "Applied AI",
-      "Sydney, Australia"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect, Partnerships",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-partnerships-anthropic-germany-greenhouse-anthropic-5426933008",
     "slug": "applied-ai-architect-partnerships-anthropic-germany-greenhouse-anthropic-5426933008",
     "title": "Applied AI Architect, Partnerships",
@@ -8018,6 +8188,63 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5426933008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-partnerships-anthropic-australia-greenhouse-anthropic-5472677008",
+    "slug": "applied-ai-architect-partnerships-anthropic-australia-greenhouse-anthropic-5472677008",
+    "title": "Applied AI Architect, Partnerships",
+    "seo_title": "Remote Applied AI Architect, Partnerships Job in Australia | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Partnerships job at anthropic in Australia. Explore Machine Learning, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Australia",
+    "city": null,
+    "location": "Sydney, Australia",
+    "location_label": "Sydney, Australia",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Generative AI",
+      "Applied AI",
+      "Sydney, Australia"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Partnerships",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008"
     },
     "ai_relevant": true
   },
@@ -8253,62 +8480,6 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-startups-anthropic-uk-greenhouse-anthropic-5432573008",
-    "slug": "applied-ai-architect-startups-anthropic-uk-greenhouse-anthropic-5432573008",
-    "title": "Applied AI Architect, Startups",
-    "seo_title": "Remote Applied AI Architect, Startups Job in UK | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Startups job at anthropic in UK. Explore Python, LLM, RAG, AWS and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "UK",
-    "city": null,
-    "location": "London, UK",
-    "location_label": "London, UK",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "London, UK"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
-    "published_at": "2026-12-10",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect, Startups",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-10",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-startups-anthropic-worldwide-greenhouse-anthropic-5406982008",
     "slug": "applied-ai-architect-startups-anthropic-worldwide-greenhouse-anthropic-5406982008",
     "title": "Applied AI Architect, Startups",
@@ -8362,6 +8533,62 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5406982008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-startups-anthropic-uk-greenhouse-anthropic-5432573008",
+    "slug": "applied-ai-architect-startups-anthropic-uk-greenhouse-anthropic-5432573008",
+    "title": "Applied AI Architect, Startups",
+    "seo_title": "Remote Applied AI Architect, Startups Job in UK | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Startups job at anthropic in UK. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "UK",
+    "city": null,
+    "location": "London, UK",
+    "location_label": "London, UK",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "London, UK"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008",
+    "published_at": "2026-12-10",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Startups",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-10",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432573008"
     },
     "ai_relevant": true
   },
