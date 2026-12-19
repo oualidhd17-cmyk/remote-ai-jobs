@@ -7,15 +7,15 @@
     "jobs_count": 80
   },
   {
-    "name": "Red Hat",
-    "slug": "red-hat",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 5
-  },
-  {
     "name": "ClickHouse",
     "slug": "clickhouse",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 6
+  },
+  {
+    "name": "Red Hat",
+    "slug": "red-hat",
     "logo_url": null,
     "website": null,
     "jobs_count": 5
@@ -119,15 +119,15 @@
     "jobs_count": 2
   },
   {
-    "name": "Lemon.io",
-    "slug": "lemon-io",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Docker",
     "slug": "docker",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Code4AI",
+    "slug": "code4ai",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -392,13 +392,6 @@
     "jobs_count": 1
   },
   {
-    "name": "CVEDIA",
-    "slug": "cvedia",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "VXI Global Solutions",
     "slug": "vxi-global-solutions",
     "logo_url": null,
@@ -406,15 +399,15 @@
     "jobs_count": 1
   },
   {
-    "name": "Meowtel",
-    "slug": "meowtel",
+    "name": "Lemon.io",
+    "slug": "lemon-io",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Omni Interactions",
-    "slug": "omni-interactions",
+    "name": "Meowtel",
+    "slug": "meowtel",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
