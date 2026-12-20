@@ -119,8 +119,22 @@
     "jobs_count": 2
   },
   {
+    "name": "Ethena",
+    "slug": "ethena",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Docker",
     "slug": "docker",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Lemnis",
+    "slug": "lemnis",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -149,6 +163,13 @@
   {
     "name": "EverAI",
     "slug": "everai",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "VergeSense",
+    "slug": "vergesense",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -296,20 +317,6 @@
   {
     "name": "Lyra Health",
     "slug": "lyra-health",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "J.S. Held LLC",
-    "slug": "j-s-held-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Adobe",
-    "slug": "adobe",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
