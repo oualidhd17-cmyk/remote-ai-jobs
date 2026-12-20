@@ -7,13 +7,6 @@
     "jobs_count": 80
   },
   {
-    "name": "CrowdStrike",
-    "slug": "crowdstrike",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 6
-  },
-  {
     "name": "ClickHouse",
     "slug": "clickhouse",
     "logo_url": null,
@@ -21,8 +14,8 @@
     "jobs_count": 6
   },
   {
-    "name": "Red Hat",
-    "slug": "red-hat",
+    "name": "CrowdStrike",
+    "slug": "crowdstrike",
     "logo_url": null,
     "website": null,
     "jobs_count": 5
@@ -35,11 +28,18 @@
     "jobs_count": 5
   },
   {
+    "name": "Red Hat",
+    "slug": "red-hat",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
+  },
+  {
     "name": "Thomson Reuters",
     "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
-    "jobs_count": 4
+    "jobs_count": 3
   },
   {
     "name": "Zoom",
@@ -392,6 +392,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Acrisure Mortgage LLC",
+    "slug": "acrisure-mortgage-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Okta",
     "slug": "okta",
     "logo_url": null,
@@ -408,13 +415,6 @@
   {
     "name": "Dropbox",
     "slug": "dropbox",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Commercial Realty",
-    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
