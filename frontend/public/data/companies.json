@@ -7,6 +7,13 @@
     "jobs_count": 80
   },
   {
+    "name": "CrowdStrike",
+    "slug": "crowdstrike",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 6
+  },
+  {
     "name": "ClickHouse",
     "slug": "clickhouse",
     "logo_url": null,
@@ -28,25 +35,11 @@
     "jobs_count": 5
   },
   {
-    "name": "CrowdStrike",
-    "slug": "crowdstrike",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 4
-  },
-  {
     "name": "Thomson Reuters",
     "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
     "jobs_count": 4
-  },
-  {
-    "name": "Saviynt",
-    "slug": "saviynt",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
   },
   {
     "name": "Zoom",
@@ -65,6 +58,13 @@
   {
     "name": "Tether Operations Limited",
     "slug": "tether-operations-limited",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Lemon.io",
+    "slug": "lemon-io",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -119,6 +119,13 @@
     "jobs_count": 2
   },
   {
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Ethena",
     "slug": "ethena",
     "logo_url": null,
@@ -128,6 +135,48 @@
   {
     "name": "Docker",
     "slug": "docker",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "HighLevel",
+    "slug": "highlevel",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Directive",
+    "slug": "directive",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Super Dispatch",
+    "slug": "super-dispatch",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Reddit",
+    "slug": "reddit",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Everpure",
+    "slug": "everpure",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Algolia",
+    "slug": "algolia",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -266,6 +315,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Saviynt",
+    "slug": "saviynt",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "YNAB",
     "slug": "ynab",
     "logo_url": null,
@@ -287,20 +343,6 @@
     "jobs_count": 1
   },
   {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Foodsmart",
-    "slug": "foodsmart",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Collaboration.Ai",
     "slug": "collaboration-ai",
     "logo_url": null,
@@ -310,13 +352,6 @@
   {
     "name": "TRM Labs",
     "slug": "trm-labs",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Lyra Health",
-    "slug": "lyra-health",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -352,13 +387,6 @@
   {
     "name": "Flag Theory",
     "slug": "flag-theory",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Acrisure Mortgage LLC",
-    "slug": "acrisure-mortgage-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -401,13 +429,6 @@
   {
     "name": "VXI Global Solutions",
     "slug": "vxi-global-solutions",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Lemon.io",
-    "slug": "lemon-io",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
