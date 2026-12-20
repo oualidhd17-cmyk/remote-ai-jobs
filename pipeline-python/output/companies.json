@@ -21,18 +21,25 @@
     "jobs_count": 5
   },
   {
-    "name": "GitLab",
-    "slug": "gitlab",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 5
-  },
-  {
     "name": "Red Hat",
     "slug": "red-hat",
     "logo_url": null,
     "website": null,
     "jobs_count": 4
+  },
+  {
+    "name": "GitLab",
+    "slug": "gitlab",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
+  },
+  {
+    "name": "garden3d",
+    "slug": "garden3d",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
   },
   {
     "name": "Thomson Reuters",
@@ -72,13 +79,6 @@
   {
     "name": "VetsEZ",
     "slug": "vetsez",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "garden3d",
-    "slug": "garden3d",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
