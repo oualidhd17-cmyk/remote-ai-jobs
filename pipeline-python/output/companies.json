@@ -7,6 +7,20 @@
     "jobs_count": 80
   },
   {
+    "name": "Thomson Reuters",
+    "slug": "thomson-reuters",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 10
+  },
+  {
+    "name": "CrowdStrike",
+    "slug": "crowdstrike",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 7
+  },
+  {
     "name": "GitLab",
     "slug": "gitlab",
     "logo_url": null,
@@ -14,22 +28,8 @@
     "jobs_count": 5
   },
   {
-    "name": "CrowdStrike",
-    "slug": "crowdstrike",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 5
-  },
-  {
-    "name": "ClickHouse",
-    "slug": "clickhouse",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 5
-  },
-  {
-    "name": "Red Hat",
-    "slug": "red-hat",
+    "name": "Zoom",
+    "slug": "zoom",
     "logo_url": null,
     "website": null,
     "jobs_count": 4
@@ -42,29 +42,29 @@
     "jobs_count": 3
   },
   {
-    "name": "Thomson Reuters",
-    "slug": "thomson-reuters",
+    "name": "ClickHouse",
+    "slug": "clickhouse",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
   },
   {
+    "name": "Red Hat",
+    "slug": "red-hat",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Unisys",
+    "slug": "unisys",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "Reddit",
     "slug": "reddit",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Zoom",
-    "slug": "zoom",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Motorola Solutions",
-    "slug": "motorola-solutions",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -84,13 +84,6 @@
     "jobs_count": 2
   },
   {
-    "name": "VetsEZ",
-    "slug": "vetsez",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Acera",
     "slug": "acera",
     "logo_url": null,
@@ -105,18 +98,32 @@
     "jobs_count": 2
   },
   {
-    "name": "Stripe",
-    "slug": "stripe",
+    "name": "NVIDIA",
+    "slug": "nvidia",
     "logo_url": null,
     "website": null,
-    "jobs_count": 2
+    "jobs_count": 1
   },
   {
-    "name": "Pinterest",
-    "slug": "pinterest",
+    "name": "Norbeck Technologies Inc",
+    "slug": "norbeck-technologies-inc",
     "logo_url": null,
     "website": null,
-    "jobs_count": 2
+    "jobs_count": 1
+  },
+  {
+    "name": "WorldVia",
+    "slug": "worldvia",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Buildertrend",
+    "slug": "buildertrend",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "Feedzai",
@@ -135,13 +142,6 @@
   {
     "name": "Ethena",
     "slug": "ethena",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Docker",
-    "slug": "docker",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -203,20 +203,6 @@
     "jobs_count": 1
   },
   {
-    "name": "EVERSANA",
-    "slug": "eversana",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "EverAI",
-    "slug": "everai",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "VergeSense",
     "slug": "vergesense",
     "logo_url": null,
@@ -226,6 +212,13 @@
   {
     "name": "Kaizen",
     "slug": "kaizen",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Motorola Solutions",
+    "slug": "motorola-solutions",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -259,13 +252,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Equinix",
-    "slug": "equinix",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Hi Rasmus",
     "slug": "hi-rasmus",
     "logo_url": null,
@@ -273,8 +259,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Pinpoint",
-    "slug": "pinpoint",
+    "name": "VetsEZ",
+    "slug": "vetsez",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -289,20 +275,6 @@
   {
     "name": "Protective Life",
     "slug": "protective-life",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "aduna",
-    "slug": "aduna",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "FinStrat Management",
-    "slug": "finstrat-management",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -331,13 +303,6 @@
   {
     "name": "Collaboration.Ai",
     "slug": "collaboration-ai",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "TRM Labs",
-    "slug": "trm-labs",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -378,8 +343,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Acrisure Mortgage LLC",
-    "slug": "acrisure-mortgage-llc",
+    "name": "Stripe",
+    "slug": "stripe",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -399,8 +364,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Dropbox",
-    "slug": "dropbox",
+    "name": "Commercial Realty",
+    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -408,6 +373,13 @@
   {
     "name": "Credit Wellness, LLC",
     "slug": "credit-wellness-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "CVEDIA",
+    "slug": "cvedia",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
