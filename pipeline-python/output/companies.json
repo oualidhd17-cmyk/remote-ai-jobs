@@ -7,11 +7,11 @@
     "jobs_count": 80
   },
   {
-    "name": "ClickHouse",
-    "slug": "clickhouse",
+    "name": "GitLab",
+    "slug": "gitlab",
     "logo_url": null,
     "website": null,
-    "jobs_count": 6
+    "jobs_count": 5
   },
   {
     "name": "CrowdStrike",
@@ -21,15 +21,15 @@
     "jobs_count": 5
   },
   {
-    "name": "Red Hat",
-    "slug": "red-hat",
+    "name": "ClickHouse",
+    "slug": "clickhouse",
     "logo_url": null,
     "website": null,
-    "jobs_count": 4
+    "jobs_count": 5
   },
   {
-    "name": "GitLab",
-    "slug": "gitlab",
+    "name": "Red Hat",
+    "slug": "red-hat",
     "logo_url": null,
     "website": null,
     "jobs_count": 4
@@ -47,6 +47,13 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 3
+  },
+  {
+    "name": "Reddit",
+    "slug": "reddit",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "Zoom",
@@ -84,13 +91,6 @@
     "jobs_count": 2
   },
   {
-    "name": "FinStrat Management",
-    "slug": "finstrat-management",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Acera",
     "slug": "acera",
     "logo_url": null,
@@ -117,6 +117,13 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "Feedzai",
+    "slug": "feedzai",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "NielsenIQ",
@@ -156,13 +163,6 @@
   {
     "name": "Super Dispatch",
     "slug": "super-dispatch",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Reddit",
-    "slug": "reddit",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -294,13 +294,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Decile Group",
-    "slug": "decile-group",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "aduna",
     "slug": "aduna",
     "logo_url": null,
@@ -308,15 +301,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Salsify",
-    "slug": "salsify",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Saviynt",
-    "slug": "saviynt",
+    "name": "FinStrat Management",
+    "slug": "finstrat-management",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
