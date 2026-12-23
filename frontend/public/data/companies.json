@@ -7,36 +7,29 @@
     "jobs_count": 80
   },
   {
-    "name": "CrowdStrike",
-    "slug": "crowdstrike",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 9
-  },
-  {
     "name": "Thomson Reuters",
     "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
-    "jobs_count": 9
+    "jobs_count": 8
+  },
+  {
+    "name": "CrowdStrike",
+    "slug": "crowdstrike",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 6
   },
   {
     "name": "GitLab",
     "slug": "gitlab",
     "logo_url": null,
     "website": null,
-    "jobs_count": 6
+    "jobs_count": 4
   },
   {
-    "name": "Reddit",
-    "slug": "reddit",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
-    "name": "Lemon.io",
-    "slug": "lemon-io",
+    "name": "Red Hat",
+    "slug": "red-hat",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -49,22 +42,22 @@
     "jobs_count": 3
   },
   {
-    "name": "Unisys",
-    "slug": "unisys",
+    "name": "Lemon.io",
+    "slug": "lemon-io",
     "logo_url": null,
     "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Red Hat",
-    "slug": "red-hat",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
+    "jobs_count": 3
   },
   {
     "name": "Think Ahead",
     "slug": "think-ahead",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "Percheron LLC",
+    "slug": "percheron-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -77,8 +70,15 @@
     "jobs_count": 2
   },
   {
-    "name": "ŌURA",
-    "slug": "oura",
+    "name": "Reddit",
+    "slug": "reddit",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Unisys",
+    "slug": "unisys",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -105,8 +105,57 @@
     "jobs_count": 2
   },
   {
+    "name": "GliaCell Technologies",
+    "slug": "gliacell-technologies",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Model N",
+    "slug": "model-n",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "CDW",
+    "slug": "cdw",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Fiserv",
+    "slug": "fiserv",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "SGS",
+    "slug": "sgs",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Veeva Systems",
+    "slug": "veeva-systems",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "LiveKit",
     "slug": "livekit",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Super Dispatch",
+    "slug": "super-dispatch",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -140,15 +189,15 @@
     "jobs_count": 1
   },
   {
-    "name": "Nooks",
-    "slug": "nooks",
+    "name": "ŌURA",
+    "slug": "oura",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Doximity",
-    "slug": "doximity",
+    "name": "EVERSANA",
+    "slug": "eversana",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -224,13 +273,6 @@
     "jobs_count": 1
   },
   {
-    "name": "HighLevel",
-    "slug": "highlevel",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Code4AI",
     "slug": "code4ai",
     "logo_url": null,
@@ -254,13 +296,6 @@
   {
     "name": "Working Solutions",
     "slug": "working-solutions",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Mortgage and Beyond",
-    "slug": "mortgage-and-beyond",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -294,13 +329,6 @@
     "jobs_count": 1
   },
   {
-    "name": "The Copper River Family of Companies",
-    "slug": "the-copper-river-family-of-companies",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Mitre Media",
     "slug": "mitre-media",
     "logo_url": null,
@@ -315,8 +343,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Commercial Realty",
-    "slug": "commercial-realty",
+    "name": "Acrisure Mortgage LLC",
+    "slug": "acrisure-mortgage-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
