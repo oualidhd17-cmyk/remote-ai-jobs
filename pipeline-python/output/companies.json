@@ -7,6 +7,13 @@
     "jobs_count": 80
   },
   {
+    "name": "CrowdStrike",
+    "slug": "crowdstrike",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 9
+  },
+  {
     "name": "Thomson Reuters",
     "slug": "thomson-reuters",
     "logo_url": null,
@@ -14,18 +21,11 @@
     "jobs_count": 9
   },
   {
-    "name": "CrowdStrike",
-    "slug": "crowdstrike",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 7
-  },
-  {
     "name": "GitLab",
     "slug": "gitlab",
     "logo_url": null,
     "website": null,
-    "jobs_count": 5
+    "jobs_count": 6
   },
   {
     "name": "Reddit",
@@ -84,13 +84,6 @@
     "jobs_count": 2
   },
   {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Mind Computing",
     "slug": "mind-computing",
     "logo_url": null,
@@ -112,8 +105,15 @@
     "jobs_count": 2
   },
   {
-    "name": "Priority Tax Relief",
-    "slug": "priority-tax-relief",
+    "name": "LiveKit",
+    "slug": "livekit",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Lyzr Inc.",
+    "slug": "lyzr-inc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -147,13 +147,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Vercel",
-    "slug": "vercel",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Doximity",
     "slug": "doximity",
     "logo_url": null,
@@ -177,6 +170,13 @@
   {
     "name": "AllTrails",
     "slug": "alltrails",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -231,20 +231,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Directive",
-    "slug": "directive",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Super Dispatch",
-    "slug": "super-dispatch",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Code4AI",
     "slug": "code4ai",
     "logo_url": null,
@@ -280,15 +266,15 @@
     "jobs_count": 1
   },
   {
-    "name": "Acera",
-    "slug": "acera",
+    "name": "Collaboration.Ai",
+    "slug": "collaboration-ai",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Collaboration.Ai",
-    "slug": "collaboration-ai",
+    "name": "Acera",
+    "slug": "acera",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -324,20 +310,6 @@
   {
     "name": "Flag Theory",
     "slug": "flag-theory",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Stripe",
-    "slug": "stripe",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Acrisure Mortgage LLC",
-    "slug": "acrisure-mortgage-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1

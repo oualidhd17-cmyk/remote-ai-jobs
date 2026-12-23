@@ -1,13 +1,13 @@
 [
   {
-    "id": "product-manager-ii-priority-tax-relief-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-priority-tax-relief-product-manager-ii",
-    "slug": "product-manager-ii-priority-tax-relief-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-priority-tax-relief-product-manager-ii",
-    "title": "Product Manager II",
-    "seo_title": "Remote Product Manager II Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Product Manager II job at Priority Tax Relief in Worldwide. Explore RAG, Product, Remote and remote AI jobs.",
+    "id": "senior-data-engineer-livekit-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-livekit-senior-data-engineer",
+    "slug": "senior-data-engineer-livekit-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-livekit-senior-data-engineer",
+    "title": "Senior Data Engineer",
+    "seo_title": "Remote Senior Data Engineer Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Senior Data Engineer job at LiveKit in Worldwide. Explore Python, SQL, OpenAI, Kubernetes and remote AI jobs.",
     "company": {
-      "name": "Priority Tax Relief",
-      "slug": "priority-tax-relief",
+      "name": "LiveKit",
+      "slug": "livekit",
       "logo_url": null,
       "website": null
     },
@@ -23,15 +23,20 @@
     "salary_max": null,
     "salary_currency": null,
     "skills": [
-      "RAG",
-      "Product",
+      "Python",
+      "SQL",
+      "OpenAI",
+      "Kubernetes",
+      "GCP",
+      "Airflow",
+      "DevOps and Sysadmin",
       "Remote"
     ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: URL: https://www.prioritytaxrelief.com Product Manager II $95,000 - $125,000 Role Details: Work Location: Remote Job Type: Full-time Reports To: Senior Vice President of Product Experience: 2 to 5 years of progressive product management, product...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "category": "AI Engineering",
+    "description_summary": "Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/livekit-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "source_url": "https://weworkremotely.com/remote-jobs/livekit-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
     "published_at": "2026-12-23",
     "expires_at": null,
     "quality_score": 85,
@@ -39,16 +44,124 @@
     "schema": {
       "@context": "https://schema.org",
       "@type": "JobPosting",
-      "title": "Product Manager II",
-      "description": "Headquarters: URL: https://www.prioritytaxrelief.com Product Manager II $95,000 - $125,000 Role Details: Work Location: Remote Job Type: Full-time Reports To: Senior Vice President of Product Experience: 2 to 5 years of progressive product management, product...",
+      "title": "Senior Data Engineer",
+      "description": "Headquarters: United States (Remote) About LiveKit LiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, observe, and evaluate agents in...",
       "datePosted": "2026-12-23",
       "employmentType": "FULL_TIME",
       "hiringOrganization": {
         "@type": "Organization",
-        "name": "Priority Tax Relief"
+        "name": "LiveKit"
       },
       "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/priority-tax-relief-product-manager-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "url": "https://weworkremotely.com/remote-jobs/livekit-senior-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "staff-product-designer-ai-automations-and-events-gitlab-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gitlab-staff-product-designer-ai-automatio",
+    "slug": "staff-product-designer-ai-automations-and-events-gitlab-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gitlab-staff-product-designer-ai-automatio",
+    "title": "Staff Product Designer, AI Automations and Events",
+    "seo_title": "Remote Staff Product Designer, AI Automations and Events Job | MLOps Jobs",
+    "seo_description": "Apply for a remote Staff Product Designer, AI Automations and Events job at GitLab in Worldwide. Explore LLM, Design, Remote and remote AI jobs.",
+    "company": {
+      "name": "GitLab",
+      "slug": "gitlab",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "Design",
+      "Remote"
+    ],
+    "category": "MLOps",
+    "description_summary": "Headquarters: Remote, Israel; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff Product Designer, AI Automations and Events",
+      "description": "Headquarters: Remote, Israel; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and...",
+      "datePosted": "2026-12-23",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "GitLab"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-automations-and-events?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "staff-product-designer-ai-models-gitlab-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gitlab-staff-product-designer-ai-models",
+    "slug": "staff-product-designer-ai-models-gitlab-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gitlab-staff-product-designer-ai-models",
+    "title": "Staff Product Designer, AI Models",
+    "seo_title": "Remote Staff Product Designer, AI Models Job | AI Product Jobs",
+    "seo_description": "Apply for a remote Staff Product Designer, AI Models job at GitLab in Worldwide. Explore LLM, Design, Remote and remote AI jobs.",
+    "company": {
+      "name": "GitLab",
+      "slug": "gitlab",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "Design",
+      "Remote"
+    ],
+    "category": "AI Product",
+    "description_summary": "Headquarters: Remote, Israel; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff Product Designer, AI Models",
+      "description": "Headquarters: Remote, Israel; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and...",
+      "datePosted": "2026-12-23",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "GitLab"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-designer-ai-models?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -110,6 +223,191 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "business-finance-manager-lyzr-inc-worldwide-remoteok-1139406",
+    "slug": "business-finance-manager-lyzr-inc-worldwide-remoteok-1139406",
+    "title": "Business Finance Manager",
+    "seo_title": "Remote Business Finance Manager Job | Data Science Jobs",
+    "seo_description": "Apply for a remote Business Finance Manager job at Lyzr Inc. in Worldwide. Explore SQL, RAG, exec, design and remote AI jobs.",
+    "company": {
+      "name": "Lyzr Inc.",
+      "slug": "lyzr-inc",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Bengaluru",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "SQL",
+      "RAG",
+      "exec",
+      "design",
+      "saas",
+      "infosec",
+      "full stack",
+      "customer support",
+      "marketing",
+      "finance",
+      "c",
+      "cloud"
+    ],
+    "category": "Data Science",
+    "description_summary": "About Lyzr Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move beyond isolated AI use cases and into...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-business-finance-manager-lyzr-inc-1139406",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139406",
+    "published_at": "2026-12-22",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Business Finance Manager",
+      "description": "About Lyzr Lyzr is a Series Aâbacked enterprise AI company building a full-stack agent infrastructure platform that helps organizations design, deploy, and govern AI agents. Our platform enables enterprises to move beyond isolated AI use cases and into...",
+      "datePosted": "2026-12-22",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Lyzr Inc."
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139406",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "principal-product-manager-ai-systems-remote-crowdstrike-usa-remoteok-1139401",
+    "slug": "principal-product-manager-ai-systems-remote-crowdstrike-usa-remoteok-1139401",
+    "title": "Principal Product Manager, AI Systems (Remote)",
+    "seo_title": "Remote Principal Product Manager, AI Systems (Remote) Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Principal Product Manager, AI Systems (Remote) job at CrowdStrike in USA. Explore Machine Learning, LLM, RAG, MLOps and remote AI jobs.",
+    "company": {
+      "name": "CrowdStrike",
+      "slug": "crowdstrike",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "MLOps",
+      "Generative AI",
+      "product"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-ai-systems-remote-crowdstrike-1139401",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139401",
+    "published_at": "2026-12-22",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Principal Product Manager, AI Systems (Remote)",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
+      "datePosted": "2026-12-22",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "CrowdStrike"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139401",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-usa-remoteok-1139400",
+    "slug": "sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-usa-remoteok-1139400",
+    "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+    "seo_title": "Remote Sr. Data Scientist II, Applied AI/ML (Remote) Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Sr. Data Scientist II, Applied AI/ML (Remote) job at CrowdStrike in USA. Explore Python, Machine Learning, Deep Learning, LLM and...",
+    "company": {
+      "name": "CrowdStrike",
+      "slug": "crowdstrike",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "LLM",
+      "RAG",
+      "devops"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139400",
+    "published_at": "2026-12-22",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
+      "datePosted": "2026-12-22",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "CrowdStrike"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139400",
       "jobLocationType": "TELECOMMUTE",
       "applicantLocationRequirements": {
         "@type": "Country",
@@ -1296,61 +1594,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/gitlab-staff-product-manager-authentication?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "solutions-architect-lead-japan-vercel-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-vercel-solutions-architect-lead-japan",
-    "slug": "solutions-architect-lead-japan-vercel-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-vercel-solutions-architect-lead-japan",
-    "title": "Solutions Architect Lead, Japan",
-    "seo_title": "Remote Solutions Architect Lead, Japan Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Solutions Architect Lead, Japan job at Vercel in Worldwide. Explore OpenAI, RAG, DevOps and Sysadmin, Remote and remote AI jobs.",
-    "company": {
-      "name": "Vercel",
-      "slug": "vercel",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "OpenAI",
-      "RAG",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: Remote - Japan About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-22",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Solutions Architect Lead, Japan",
-      "description": "Headquarters: Remote - Japan About Vercel: Vercel is the agentic infrastructure company, freeing people and agents to ship what's next. For more than a decade we've helped builders move from idea to production with speed, security, and exceptional developer...",
-      "datePosted": "2026-12-22",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Vercel"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -3569,74 +3812,6 @@
     "ai_relevant": true
   },
   {
-    "id": "senior-manager-technical-accounting-nielseniq-usa-remoteok-1139263",
-    "slug": "senior-manager-technical-accounting-nielseniq-usa-remoteok-1139263",
-    "title": "Senior Manager, Technical Accounting",
-    "seo_title": "Remote Senior Manager, Technical Accounting Job in USA | Robotics Jobs",
-    "seo_description": "Apply for a remote Senior Manager, Technical Accounting job at NielsenIQ in USA. Explore RAG, AWS, finance and remote AI jobs.",
-    "company": {
-      "name": "NielsenIQ",
-      "slug": "nielseniq",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": 114800,
-    "salary_max": 170000,
-    "salary_currency": "USD",
-    "skills": [
-      "RAG",
-      "AWS",
-      "finance"
-    ],
-    "category": "Robotics",
-    "description_summary": "Company Description Location: US-Remote, must be based in US at time of application R26_0030153 #LI-Remote Job Description NielsenIQ is a global measurement and data analytics company that provides the most complete and trusted view of consumers and markets...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-technical-accounting-nielseniq-1139263",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139263",
-    "published_at": "2026-12-19",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Manager, Technical Accounting",
-      "description": "Company Description Location: US-Remote, must be based in US at time of application R26_0030153 #LI-Remote Job Description NielsenIQ is a global measurement and data analytics company that provides the most complete and trusted view of consumers and markets...",
-      "datePosted": "2026-12-19",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "NielsenIQ"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139263",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 114800,
-          "maxValue": 170000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "pre-sales-legal-engineer-gllf-thomson-reuters-usa-remoteok-1139284",
     "slug": "pre-sales-legal-engineer-gllf-thomson-reuters-usa-remoteok-1139284",
     "title": "Pre-Sales Legal Engineer - GLLF",
@@ -3921,122 +4096,6 @@
         "@type": "Country",
         "name": "USA"
       }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-recruiter-directive-worldwide-remoteok-1139270",
-    "slug": "senior-recruiter-directive-worldwide-remoteok-1139270",
-    "title": "Senior Recruiter",
-    "seo_title": "Remote Senior Recruiter Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Senior Recruiter job at Directive in Worldwide. Explore RAG, sys admin, consulting, recruiter and remote AI jobs.",
-    "company": {
-      "name": "Directive",
-      "slug": "directive",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Toronto",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "sys admin",
-      "consulting",
-      "recruiter",
-      "customer support",
-      "dev",
-      "testing",
-      "exec",
-      "finance",
-      "seo",
-      "content writing",
-      "senior"
-    ],
-    "category": "MLOps",
-    "description_summary": "Directive Consulting is the leading B2B marketing agency for brands that are serious about the metrics that matter most. With over a decade of expertise and 420+ B2B brands under our belt, we've earned our reputation on real outcomes. We run through 3...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-recruiter-directive-1139270",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139270",
-    "published_at": "2026-12-19",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Recruiter",
-      "description": "Directive Consulting is the leading B2B marketing agency for brands that are serious about the metrics that matter most. With over a decade of expertise and 420+ B2B brands under our belt, we've earned our reputation on real outcomes. We run through 3...",
-      "datePosted": "2026-12-19",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Directive"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139270",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "product-manager-super-dispatch-worldwide-remoteok-1139266",
-    "slug": "product-manager-super-dispatch-worldwide-remoteok-1139266",
-    "title": "Product Manager",
-    "seo_title": "Remote Product Manager Job | Data Science Jobs",
-    "seo_description": "Apply for a remote Product Manager job at Super Dispatch in Worldwide. Explore RAG, product and remote AI jobs.",
-    "company": {
-      "name": "Super Dispatch",
-      "slug": "super-dispatch",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Europe",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "entry",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "product"
-    ],
-    "category": "Data Science",
-    "description_summary": "Super Dispatch is looking for a Product Manager to lead our Payments products, which move money between shippers, brokers, and carriers across the Super Dispatch ecosystem. The portfolio includes SuperPay, Instant Transfer, Expedited Pay, and new products...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-super-dispatch-1139266",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139266",
-    "published_at": "2026-12-19",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Product Manager",
-      "description": "Super Dispatch is looking for a Product Manager to lead our Payments products, which move money between shippers, brokers, and carriers across the Super Dispatch ecosystem. The portfolio includes SuperPay, Instant Transfer, Expedited Pay, and new products...",
-      "datePosted": "2026-12-19",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Super Dispatch"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139266",
-      "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
   },
@@ -4865,60 +4924,6 @@
     "ai_relevant": true
   },
   {
-    "id": "remote-market-mentor-training-acera-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acera-remote-market-mentor-training",
-    "slug": "remote-market-mentor-training-acera-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acera-remote-market-mentor-training",
-    "title": "Remote Market Mentor (Training)",
-    "seo_title": "Remote Remote Market Mentor (Training) Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Remote Market Mentor (Training) job at Acera in Worldwide. Explore RAG, Management and Finance, Remote and remote AI jobs.",
-    "company": {
-      "name": "Acera",
-      "slug": "acera",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Management and Finance",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: Populierestraat 18/A,9550Herzele URL: https://aceragri.com Application Link: https://aceragri.com/careers/defimaketmentor1 ACERA is a company operating in the field of digital assets and financial markets, specializing in decentralized finance...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "published_at": "2026-12-16",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Remote Market Mentor (Training)",
-      "description": "Headquarters: Populierestraat 18/A,9550Herzele URL: https://aceragri.com Application Link: https://aceragri.com/careers/defimaketmentor1 ACERA is a company operating in the field of digital assets and financial markets, specializing in decentralized finance...",
-      "datePosted": "2026-12-16",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Acera"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "senior-software-engineer-collaboration-ai-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-collaboration-ai-senior-software-engineer-1",
     "slug": "senior-software-engineer-collaboration-ai-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-collaboration-ai-senior-software-engineer-1",
     "title": "Senior Software Engineer",
@@ -4974,6 +4979,60 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "remote-market-mentor-training-acera-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acera-remote-market-mentor-training",
+    "slug": "remote-market-mentor-training-acera-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acera-remote-market-mentor-training",
+    "title": "Remote Market Mentor (Training)",
+    "seo_title": "Remote Remote Market Mentor (Training) Job | Robotics Jobs",
+    "seo_description": "Apply for a remote Remote Market Mentor (Training) job at Acera in Worldwide. Explore RAG, Management and Finance, Remote and remote AI jobs.",
+    "company": {
+      "name": "Acera",
+      "slug": "acera",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Management and Finance",
+      "Remote"
+    ],
+    "category": "Robotics",
+    "description_summary": "Headquarters: Populierestraat 18/A,9550Herzele URL: https://aceragri.com Application Link: https://aceragri.com/careers/defimaketmentor1 ACERA is a company operating in the field of digital assets and financial markets, specializing in decentralized finance...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "published_at": "2026-12-16",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Remote Market Mentor (Training)",
+      "description": "Headquarters: Populierestraat 18/A,9550Herzele URL: https://aceragri.com Application Link: https://aceragri.com/careers/defimaketmentor1 ACERA is a company operating in the field of digital assets and financial markets, specializing in decentralized finance...",
+      "datePosted": "2026-12-16",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Acera"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/acera-remote-market-mentor-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -5493,168 +5552,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "product-designer-terminal-stripe-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-stripe-product-designer-terminal",
-    "slug": "product-designer-terminal-stripe-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-stripe-product-designer-terminal",
-    "title": "Product Designer, Terminal",
-    "seo_title": "Remote Product Designer, Terminal Job | Data Analytics Jobs",
-    "seo_description": "Apply for a remote Product Designer, Terminal job at Stripe in Worldwide. Explore RAG, Design, Remote and remote AI jobs.",
-    "company": {
-      "name": "Stripe",
-      "slug": "stripe",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Design",
-      "Remote"
-    ],
-    "category": "Data Analytics",
-    "description_summary": "Headquarters: US Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Product Designer, Terminal",
-      "description": "Headquarters: US Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and...",
-      "datePosted": "2026-12-13",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Stripe"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "intermediate-backend-engineer-pipeline-authoring-gitlab-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gitlab-intermediate-backend-engineer-pipel",
-    "slug": "intermediate-backend-engineer-pipeline-authoring-gitlab-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gitlab-intermediate-backend-engineer-pipel",
-    "title": "Intermediate Backend Engineer, Pipeline Authoring",
-    "seo_title": "Remote Intermediate Backend Engineer, Pipeline Authoring Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Intermediate Backend Engineer, Pipeline Authoring job at GitLab in Worldwide. Explore SQL, Back-End Programming, Remote and remote AI...",
-    "company": {
-      "name": "GitLab",
-      "slug": "gitlab",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "SQL",
-      "Back-End Programming",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "published_at": "2026-12-13",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Intermediate Backend Engineer, Pipeline Authoring",
-      "description": "Headquarters: Remote, Poland GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital...",
-      "datePosted": "2026-12-13",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "GitLab"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/gitlab-intermediate-backend-engineer-pipeline-authoring?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "non-qm-underwriter-acrisure-mortgage-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acrisure-mortgage-llc-non-qm-underwriter",
-    "slug": "non-qm-underwriter-acrisure-mortgage-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acrisure-mortgage-llc-non-qm-underwriter",
-    "title": "Non-QM Underwriter",
-    "seo_title": "Remote Non-QM Underwriter Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Non-QM Underwriter job at Acrisure Mortgage LLC in Worldwide. Explore RAG, Management and Finance, Remote and remote AI jobs.",
-    "company": {
-      "name": "Acrisure Mortgage LLC",
-      "slug": "acrisure-mortgage-llc",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Management and Finance",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: Orlando, Florida Job Description Job Description Acrisure Mortgage is looking for an experienced Non-QM Underwriter to join our growing team. We are seeking a detail-oriented mortgage professional with strong credit analysis skills and extensive...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "published_at": "2026-12-12",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Non-QM Underwriter",
-      "description": "Headquarters: Orlando, Florida Job Description Job Description Acrisure Mortgage is looking for an experienced Non-QM Underwriter to join our growing team. We are seeking a detail-oriented mortgage professional with strong credit analysis skills and extensive...",
-      "datePosted": "2026-12-12",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Acrisure Mortgage LLC"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
