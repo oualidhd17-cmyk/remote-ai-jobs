@@ -7,13 +7,6 @@
     "jobs_count": 80
   },
   {
-    "name": "CrowdStrike",
-    "slug": "crowdstrike",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 9
-  },
-  {
     "name": "Thomson Reuters",
     "slug": "thomson-reuters",
     "logo_url": null,
@@ -21,11 +14,25 @@
     "jobs_count": 9
   },
   {
+    "name": "CrowdStrike",
+    "slug": "crowdstrike",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 7
+  },
+  {
     "name": "GitLab",
     "slug": "gitlab",
     "logo_url": null,
     "website": null,
     "jobs_count": 5
+  },
+  {
+    "name": "Reddit",
+    "slug": "reddit",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
   },
   {
     "name": "Lemon.io",
@@ -42,11 +49,11 @@
     "jobs_count": 3
   },
   {
-    "name": "Reddit",
-    "slug": "reddit",
+    "name": "Unisys",
+    "slug": "unisys",
     "logo_url": null,
     "website": null,
-    "jobs_count": 3
+    "jobs_count": 2
   },
   {
     "name": "Red Hat",
@@ -84,6 +91,13 @@
     "jobs_count": 2
   },
   {
+    "name": "Mind Computing",
+    "slug": "mind-computing",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "Buildertrend",
     "slug": "buildertrend",
     "logo_url": null,
@@ -98,11 +112,18 @@
     "jobs_count": 2
   },
   {
-    "name": "Acera",
-    "slug": "acera",
+    "name": "Priority Tax Relief",
+    "slug": "priority-tax-relief",
     "logo_url": null,
     "website": null,
-    "jobs_count": 2
+    "jobs_count": 1
+  },
+  {
+    "name": "Absorb",
+    "slug": "absorb",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "NetworkTigers, Inc.",
@@ -114,13 +135,6 @@
   {
     "name": "TTEC Digital",
     "slug": "ttec-digital",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Unisys",
-    "slug": "unisys",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -140,15 +154,22 @@
     "jobs_count": 1
   },
   {
-    "name": "Ping Identity",
-    "slug": "ping-identity",
+    "name": "Doximity",
+    "slug": "doximity",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Doximity",
-    "slug": "doximity",
+    "name": "Xsolla",
+    "slug": "xsolla",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Reveleer",
+    "slug": "reveleer",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -168,13 +189,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Mind Computing",
-    "slug": "mind-computing",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Oportun",
     "slug": "oportun",
     "logo_url": null,
@@ -184,13 +198,6 @@
   {
     "name": "Freenome",
     "slug": "freenome",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "agiloft",
-    "slug": "agiloft",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -217,13 +224,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Ethena",
-    "slug": "ethena",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "HighLevel",
     "slug": "highlevel",
     "logo_url": null,
@@ -245,27 +245,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Everpure",
-    "slug": "everpure",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Algolia",
-    "slug": "algolia",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Lemnis",
-    "slug": "lemnis",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Code4AI",
     "slug": "code4ai",
     "logo_url": null,
@@ -275,20 +254,6 @@
   {
     "name": "Grouse Software Labs Inc",
     "slug": "grouse-software-labs-inc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "VergeSense",
-    "slug": "vergesense",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Zoom",
-    "slug": "zoom",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -310,6 +275,13 @@
   {
     "name": "Mortgage and Beyond",
     "slug": "mortgage-and-beyond",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Acera",
+    "slug": "acera",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
