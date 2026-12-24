@@ -11,14 +11,14 @@
     "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
-    "jobs_count": 8
+    "jobs_count": 7
   },
   {
     "name": "CrowdStrike",
     "slug": "crowdstrike",
     "logo_url": null,
     "website": null,
-    "jobs_count": 6
+    "jobs_count": 5
   },
   {
     "name": "GitLab",
@@ -26,13 +26,6 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 4
-  },
-  {
-    "name": "Red Hat",
-    "slug": "red-hat",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
   },
   {
     "name": "ClickHouse",
@@ -56,8 +49,29 @@
     "jobs_count": 3
   },
   {
+    "name": "TTEC Digital",
+    "slug": "ttec-digital",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Oportun",
+    "slug": "oportun",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
     "name": "Percheron LLC",
     "slug": "percheron-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "CDW",
+    "slug": "cdw",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -70,8 +84,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Reddit",
-    "slug": "reddit",
+    "name": "Red Hat",
+    "slug": "red-hat",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -105,6 +119,34 @@
     "jobs_count": 2
   },
   {
+    "name": "Sardine",
+    "slug": "sardine",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Vultr",
+    "slug": "vultr",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Glean",
+    "slug": "glean",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "agiloft",
+    "slug": "agiloft",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "GliaCell Technologies",
     "slug": "gliacell-technologies",
     "logo_url": null,
@@ -114,13 +156,6 @@
   {
     "name": "Model N",
     "slug": "model-n",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "CDW",
-    "slug": "cdw",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -161,8 +196,22 @@
     "jobs_count": 1
   },
   {
+    "name": "Broadcom",
+    "slug": "broadcom",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Lyzr Inc.",
     "slug": "lyzr-inc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Reddit",
+    "slug": "reddit",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -177,13 +226,6 @@
   {
     "name": "NetworkTigers, Inc.",
     "slug": "networktigers-inc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "TTEC Digital",
-    "slug": "ttec-digital",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -238,13 +280,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Oportun",
-    "slug": "oportun",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Freenome",
     "slug": "freenome",
     "logo_url": null,
@@ -261,13 +296,6 @@
   {
     "name": "BrowserStack",
     "slug": "browserstack",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Feedzai",
-    "slug": "feedzai",
     "logo_url": null,
     "website": null,
     "jobs_count": 1

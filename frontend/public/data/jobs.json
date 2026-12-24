@@ -1,5 +1,500 @@
 [
   {
+    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
+    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
+    "title": "Applied AI Architect",
+    "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Tokyo, Japan",
+    "location_label": "Tokyo, Japan",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Tokyo, Japan"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
+    "published_at": "2026-12-24",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-24",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "fraud-ops-analyst-sardine-usa-remoteok-1139449",
+    "slug": "fraud-ops-analyst-sardine-usa-remoteok-1139449",
+    "title": "Fraud Ops Analyst",
+    "seo_title": "Remote Fraud Ops Analyst Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote Fraud Ops Analyst job at Sardine in USA. Explore SQL, RAG, programming and remote AI jobs.",
+    "company": {
+      "name": "Sardine",
+      "slug": "sardine",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": 95000,
+    "salary_max": 120000,
+    "salary_currency": "USD",
+    "skills": [
+      "SQL",
+      "RAG",
+      "programming"
+    ],
+    "category": "Data Science",
+    "description_summary": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations....",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139449",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 100,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Fraud Ops Analyst",
+      "description": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations....",
+      "datePosted": "2026-12-23",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Sardine"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139449",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      },
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 95000,
+          "maxValue": 120000,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-data-scientist-marketing-analytics-copy-ttec-digital-usa-remoteok-1139439",
+    "slug": "senior-data-scientist-marketing-analytics-copy-ttec-digital-usa-remoteok-1139439",
+    "title": "Senior Data Scientist, Marketing Analytics (copy)",
+    "seo_title": "Remote Senior Data Scientist, Marketing Analytics (copy) Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Senior Data Scientist, Marketing Analytics (copy) job at TTEC Digital in USA. Explore Python, SQL, Machine Learning, TensorFlow and...",
+    "company": {
+      "name": "TTEC Digital",
+      "slug": "ttec-digital",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "entry",
+    "visa_sponsorship": false,
+    "salary_min": 150000,
+    "salary_max": 170000,
+    "salary_currency": "USD",
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning",
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "LLM",
+      "LangChain",
+      "RAG",
+      "NLP"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. The Senior Data Scientist,...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-data-scientist-marketing-analytics-copy-ttec-digital-1139439",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139439",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 100,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Data Scientist, Marketing Analytics (copy)",
+      "description": "At TTEC Digital, we coach clients to ensure their employees feel valued, and fully supported, because an amazing customer experience is an employee first process. Our vision is the same, a place where employees know they can thrive. The Senior Data Scientist,...",
+      "datePosted": "2026-12-23",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "TTEC Digital"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139439",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      },
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 150000,
+          "maxValue": 170000,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "principal-software-engineer-cloud-networking-vultr-usa-remoteok-1139450",
+    "slug": "principal-software-engineer-cloud-networking-vultr-usa-remoteok-1139450",
+    "title": "Principal Software Engineer Cloud Networking",
+    "seo_title": "Remote Principal Software Engineer Cloud Networking Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Principal Software Engineer Cloud Networking job at Vultr in USA. Explore RAG, AWS, programming and remote AI jobs.",
+    "company": {
+      "name": "Vultr",
+      "slug": "vultr",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "programming"
+    ],
+    "category": "Robotics",
+    "description_summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139450",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Principal Software Engineer Cloud Networking",
+      "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of...",
+      "datePosted": "2026-12-23",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Vultr"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139450",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-staff-software-engineer-r14418-oportun-worldwide-remoteok-1139447",
+    "slug": "senior-staff-software-engineer-r14418-oportun-worldwide-remoteok-1139447",
+    "title": "Senior Staff Software Engineer (R14418)",
+    "seo_title": "Remote Senior Staff Software Engineer (R14418) Job | Data Science Jobs",
+    "seo_description": "Apply for a remote Senior Staff Software Engineer (R14418) job at Oportun in Worldwide. Explore Python, RAG, Kubernetes, AWS and remote AI jobs.",
+    "company": {
+      "name": "Oportun",
+      "slug": "oportun",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Asia",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "RAG",
+      "Kubernetes",
+      "AWS",
+      "programming"
+    ],
+    "category": "Data Science",
+    "description_summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139447",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Staff Software Engineer (R14418)",
+      "description": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a...",
+      "datePosted": "2026-12-23",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Oportun"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139447",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "new-business-account-executive-west-gitlab-usa-remoteok-1139443",
+    "slug": "new-business-account-executive-west-gitlab-usa-remoteok-1139443",
+    "title": "New Business Account Executive - West",
+    "seo_title": "Remote New Business Account Executive - West Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote New Business Account Executive - West job at GitLab in USA. Explore RAG, sales and remote AI jobs.",
+    "company": {
+      "name": "GitLab",
+      "slug": "gitlab",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "sales"
+    ],
+    "category": "Data Science",
+    "description_summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-new-business-account-executive-west-gitlab-1139443",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139443",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "New Business Account Executive - West",
+      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million...",
+      "datePosted": "2026-12-23",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "GitLab"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139443",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "regional-sales-manager-enterprise-install-base-remote-east-glean-usa-remoteok-1139442",
+    "slug": "regional-sales-manager-enterprise-install-base-remote-east-glean-usa-remoteok-1139442",
+    "title": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
+    "seo_title": "Remote Regional Sales Manager, Enterprise Install Base (Remote, East) Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Regional Sales Manager, Enterprise Install Base (Remote, East) job at Glean in USA. Explore LLM, RAG, AWS, sales and remote AI jobs.",
+    "company": {
+      "name": "Glean",
+      "slug": "glean",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "RAG",
+      "AWS",
+      "sales"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Glean: Â Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industryâs most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-enterprise-install-base-remote-east-glean-1139442",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139442",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Regional Sales Manager, Enterprise Install Base (Remote, East)",
+      "description": "About Glean: Â Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industryâs most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable...",
+      "datePosted": "2026-12-23",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Glean"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139442",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "staff-software-engineer-backend-agiloft-usa-remoteok-1139441",
+    "slug": "staff-software-engineer-backend-agiloft-usa-remoteok-1139441",
+    "title": "Staff Software Engineer - Backend",
+    "seo_title": "Remote Staff Software Engineer - Backend Job in USA | MLOps Jobs",
+    "seo_description": "Apply for a remote Staff Software Engineer - Backend job at agiloft in USA. Explore Python, SQL, LLM, RAG and remote AI jobs.",
+    "company": {
+      "name": "agiloft",
+      "slug": "agiloft",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "SQL",
+      "LLM",
+      "RAG",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "product"
+    ],
+    "category": "MLOps",
+    "description_summary": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139441",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff Software Engineer - Backend",
+      "description": "As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement...",
+      "datePosted": "2026-12-23",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "agiloft"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139441",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "junior-java-software-engineer-gliacell-technologies-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gliacell-technologies-junior-java-software-eng",
     "slug": "junior-java-software-engineer-gliacell-technologies-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-gliacell-technologies-junior-java-software-eng",
     "title": "Junior Java Software Engineer",
@@ -158,6 +653,60 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/percheron-llc-mineral-title-agent?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "client-executive-phoenix-az-cdw-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-cdw-client-executive-phoenix-az",
+    "slug": "client-executive-phoenix-az-cdw-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-cdw-client-executive-phoenix-az",
+    "title": "Client Executive - Phoenix, AZ",
+    "seo_title": "Remote Client Executive - Phoenix, AZ Job | Data Science Jobs",
+    "seo_description": "Apply for a remote Client Executive - Phoenix, AZ job at CDW in Worldwide. Explore RAG, Product, Remote and remote AI jobs.",
+    "company": {
+      "name": "CDW",
+      "slug": "cdw",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Product",
+      "Remote"
+    ],
+    "category": "Data Science",
+    "description_summary": "Headquarters: Tempe - AZ Job Description The Client Executive is responsible for driving strategic growth through the delivery of high-value solutions and services, with a core focus on generating product gross profit (GP) and expanding services revenue...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "published_at": "2026-12-23",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Client Executive - Phoenix, AZ",
+      "description": "Headquarters: Tempe - AZ Job Description The Client Executive is responsible for driving strategic growth through the delivery of high-value solutions and services, with a core focus on generating product gross profit (GP) and expanding services revenue...",
+      "datePosted": "2026-12-23",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "CDW"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/cdw-client-executive-phoenix-az?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -791,6 +1340,59 @@
         "@type": "Country",
         "name": "USA"
       }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "solutions-engineer-management-india-bangalore-remote-broadcom-worldwide-remoteok-1139438",
+    "slug": "solutions-engineer-management-india-bangalore-remote-broadcom-worldwide-remoteok-1139438",
+    "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+    "seo_title": "Remote Solutions Engineer Management (India, Bangalore, Remote) Job | Robotics Jobs",
+    "seo_description": "Apply for a remote Solutions Engineer Management (India, Bangalore, Remote) job at Broadcom in Worldwide. Explore RAG, devops and remote AI jobs.",
+    "company": {
+      "name": "Broadcom",
+      "slug": "broadcom",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Asia",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "devops"
+    ],
+    "category": "Robotics",
+    "description_summary": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139438",
+    "published_at": "2026-12-22",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+      "description": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY...",
+      "datePosted": "2026-12-22",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Broadcom"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139438",
+      "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
   },
@@ -1781,62 +2383,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/red-hat-strategic-accounts-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "ai-sales-specialist-telco-cable-red-hat-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-red-hat-ai-sales-specialist-telco-cable",
-    "slug": "ai-sales-specialist-telco-cable-red-hat-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-red-hat-ai-sales-specialist-telco-cable",
-    "title": "AI Sales Specialist - Telco & Cable",
-    "seo_title": "Remote AI Sales Specialist - Telco & Cable Job | MLOps Jobs",
-    "seo_description": "Apply for a remote AI Sales Specialist - Telco & Cable job at Red Hat in Worldwide. Explore RAG, Kubernetes, AWS, Product and remote AI jobs.",
-    "company": {
-      "name": "Red Hat",
-      "slug": "red-hat",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Kubernetes",
-      "AWS",
-      "Product",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: Atlanta - MSO The Sales Specialist is responsible for leading and managing the most complex net new/strategic sales opportunities, often involving multiple stakeholders and significant revenue potential. This role may lead other professional...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "published_at": "2026-12-22",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "AI Sales Specialist - Telco & Cable",
-      "description": "Headquarters: Atlanta - MSO The Sales Specialist is responsible for leading and managing the most complex net new/strategic sales opportunities, often involving multiple stakeholders and significant revenue potential. This role may lead other professional...",
-      "datePosted": "2026-12-22",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Red Hat"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -3832,297 +4378,6 @@
     "ai_relevant": true
   },
   {
-    "id": "assistant-general-counsel-thomson-reuters-worldwide-remoteok-1139308",
-    "slug": "assistant-general-counsel-thomson-reuters-worldwide-remoteok-1139308",
-    "title": "Assistant General Counsel",
-    "seo_title": "Remote Assistant General Counsel Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Assistant General Counsel job at Thomson Reuters in Worldwide. Explore Machine Learning, RAG, AWS, devops and remote AI jobs.",
-    "company": {
-      "name": "Thomson Reuters",
-      "slug": "thomson-reuters",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Europe",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Machine Learning",
-      "RAG",
-      "AWS",
-      "devops"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Job Description Thomson Reuters is seeking an experienced, commercially minded, and people-focusedÂ Assistant General Counsel Â to join our Legal & Privacy function. Reporting directly to the Chief Privacy Officer, this senior leadership role will be integral...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139308",
-    "published_at": "2026-12-20",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Assistant General Counsel",
-      "description": "Job Description Thomson Reuters is seeking an experienced, commercially minded, and people-focusedÂ Assistant General Counsel Â to join our Legal & Privacy function. Reporting directly to the Chief Privacy Officer, this senior leadership role will be integral...",
-      "datePosted": "2026-12-20",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Thomson Reuters"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139308",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-worldwide-remoteok-1139303",
-    "slug": "regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-worldwide-remoteok-1139303",
-    "title": "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
-    "seo_title": "Remote Regional Sales Manager - Public Sector, QLD (Remote, AUS) Job | Data Science Jobs",
-    "seo_description": "Apply for a remote Regional Sales Manager - Public Sector, QLD (Remote, AUS) job at CrowdStrike in Worldwide. Explore RAG, sales and remote AI jobs.",
-    "company": {
-      "name": "CrowdStrike",
-      "slug": "crowdstrike",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Oceania",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "sales"
-    ],
-    "category": "Data Science",
-    "description_summary": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-1139303",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139303",
-    "published_at": "2026-12-20",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
-      "description": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the...",
-      "datePosted": "2026-12-20",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "CrowdStrike"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139303",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "backend-engineer-iii-user-safety-reddit-usa-remoteok-1139298",
-    "slug": "backend-engineer-iii-user-safety-reddit-usa-remoteok-1139298",
-    "title": "Backend Engineer III, User Safety",
-    "seo_title": "Remote Backend Engineer III, User Safety Job in USA | Machine Learning Jobs",
-    "seo_description": "Apply for a remote Backend Engineer III, User Safety job at Reddit in USA. Explore Python, Machine Learning, programming and remote AI jobs.",
-    "company": {
-      "name": "Reddit",
-      "slug": "reddit",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "programming"
-    ],
-    "category": "Machine Learning",
-    "description_summary": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139298",
-    "published_at": "2026-12-20",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Backend Engineer III, User Safety",
-      "description": "Reddit is a community of communities. Itâs built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With...",
-      "datePosted": "2026-12-20",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Reddit"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139298",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "engineering-manager-performance-reliability-feedzai-uk-remoteok-1139297",
-    "slug": "engineering-manager-performance-reliability-feedzai-uk-remoteok-1139297",
-    "title": "Engineering Manager - Performance & Reliability",
-    "seo_title": "Remote Engineering Manager - Performance & Reliability Job in UK | Machine Learning Jobs",
-    "seo_description": "Apply for a remote Engineering Manager - Performance & Reliability job at Feedzai in UK. Explore SQL, Machine Learning, RAG, Kubernetes and remote AI jobs.",
-    "company": {
-      "name": "Feedzai",
-      "slug": "feedzai",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "UK",
-    "city": null,
-    "location": "UK Only",
-    "location_label": "Remote - UK",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "entry",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "SQL",
-      "Machine Learning",
-      "RAG",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "Azure",
-      "programming"
-    ],
-    "category": "Machine Learning",
-    "description_summary": "At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use trusted AI to detect and...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139297",
-    "published_at": "2026-12-20",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Engineering Manager - Performance & Reliability",
-      "description": "At Feedzai, we're building a world of safer money. A world where financial institutions move faster than criminals. Where the payments that fund real lives through salaries, savings, and businesses are protected in real time. We use trusted AI to detect and...",
-      "datePosted": "2026-12-20",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Feedzai"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139297",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "UK"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "staff-backend-engineer-python-ai-platform-evaluations-gitlab-usa-remoteok-1139294",
-    "slug": "staff-backend-engineer-python-ai-platform-evaluations-gitlab-usa-remoteok-1139294",
-    "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
-    "seo_title": "Remote Staff Backend Engineer (Python), AI Platform: Evaluations Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Staff Backend Engineer (Python), AI Platform: Evaluations job at GitLab in USA. Explore Python, Machine Learning, LLM, Kubernetes and...",
-    "company": {
-      "name": "GitLab",
-      "slug": "gitlab",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "North America",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "LLM",
-      "Kubernetes",
-      "AWS",
-      "GCP",
-      "programming"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139294",
-    "published_at": "2026-12-20",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
-      "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million...",
-      "datePosted": "2026-12-20",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "GitLab"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139294",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "motion-designer-garden3d-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-garden3d-motion-designer",
     "slug": "motion-designer-garden3d-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-garden3d-motion-designer",
     "title": "Motion Designer",
@@ -5165,63 +5420,6 @@
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
-    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
-    "title": "Applied AI Architect",
-    "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Tokyo, Japan",
-    "location_label": "Tokyo, Japan",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Tokyo, Japan"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
-    "published_at": "2026-12-15",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-15",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
     },
     "ai_relevant": true
   },
