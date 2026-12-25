@@ -28,13 +28,6 @@
     "jobs_count": 4
   },
   {
-    "name": "GitLab",
-    "slug": "gitlab",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 4
-  },
-  {
     "name": "NVIDIA",
     "slug": "nvidia",
     "logo_url": null,
@@ -44,6 +37,13 @@
   {
     "name": "Red Hat",
     "slug": "red-hat",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "GitLab",
+    "slug": "gitlab",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -61,6 +61,13 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 3
+  },
+  {
+    "name": "Hard Rock Digital",
+    "slug": "hard-rock-digital",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "Mixpanel",
@@ -121,6 +128,13 @@
   {
     "name": "Stardog",
     "slug": "stardog",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Mastercard",
+    "slug": "mastercard",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -315,8 +329,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Xsolla",
-    "slug": "xsolla",
+    "name": "MailerLite",
+    "slug": "mailerlite",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -406,6 +420,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Acrisure Mortgage LLC",
+    "slug": "acrisure-mortgage-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Commercial Realty",
     "slug": "commercial-realty",
     "logo_url": null,
@@ -429,6 +450,13 @@
   {
     "name": "Meowtel",
     "slug": "meowtel",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Appleseed",
+    "slug": "appleseed",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
