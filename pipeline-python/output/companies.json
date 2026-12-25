@@ -11,7 +11,7 @@
     "slug": "crowdstrike",
     "logo_url": null,
     "website": null,
-    "jobs_count": 7
+    "jobs_count": 10
   },
   {
     "name": "Vultr",
@@ -21,8 +21,8 @@
     "jobs_count": 5
   },
   {
-    "name": "NVIDIA",
-    "slug": "nvidia",
+    "name": "Reddit",
+    "slug": "reddit",
     "logo_url": null,
     "website": null,
     "jobs_count": 4
@@ -33,6 +33,13 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 4
+  },
+  {
+    "name": "NVIDIA",
+    "slug": "nvidia",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
   },
   {
     "name": "Red Hat",
@@ -84,25 +91,25 @@
     "jobs_count": 2
   },
   {
-    "name": "Reddit",
-    "slug": "reddit",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Mind Computing",
-    "slug": "mind-computing",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "garden3d",
     "slug": "garden3d",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "Ping Identity",
+    "slug": "ping-identity",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Prestige Veteran Medical Consulting",
+    "slug": "prestige-veteran-medical-consulting",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "Comfrt",
@@ -119,15 +126,22 @@
     "jobs_count": 1
   },
   {
-    "name": "Chief Rebel",
-    "slug": "chief-rebel",
+    "name": "Solvative",
+    "slug": "solvative",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "TRM Labs",
-    "slug": "trm-labs",
+    "name": "Juniper Square",
+    "slug": "juniper-square",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Chief Rebel",
+    "slug": "chief-rebel",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -287,13 +301,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Absorb",
-    "slug": "absorb",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "NetworkTigers, Inc.",
     "slug": "networktigers-inc",
     "logo_url": null,
@@ -310,13 +317,6 @@
   {
     "name": "Xsolla",
     "slug": "xsolla",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Reveleer",
-    "slug": "reveleer",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -406,8 +406,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Acrisure Mortgage LLC",
-    "slug": "acrisure-mortgage-llc",
+    "name": "Commercial Realty",
+    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
