@@ -4,7 +4,7 @@
     "slug": "anthropic",
     "logo_url": null,
     "website": null,
-    "jobs_count": 80
+    "jobs_count": 23
   },
   {
     "name": "CrowdStrike",
@@ -12,6 +12,13 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 7
+  },
+  {
+    "name": "Vultr",
+    "slug": "vultr",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 5
   },
   {
     "name": "NVIDIA",
@@ -28,13 +35,6 @@
     "jobs_count": 4
   },
   {
-    "name": "Vultr",
-    "slug": "vultr",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
     "name": "Red Hat",
     "slug": "red-hat",
     "logo_url": null,
@@ -49,13 +49,6 @@
     "jobs_count": 3
   },
   {
-    "name": "ClickHouse",
-    "slug": "clickhouse",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
     "name": "Lemon.io",
     "slug": "lemon-io",
     "logo_url": null,
@@ -63,8 +56,22 @@
     "jobs_count": 3
   },
   {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
+    "name": "Mixpanel",
+    "slug": "mixpanel",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Lattice",
+    "slug": "lattice",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Think Ahead",
+    "slug": "think-ahead",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -84,13 +91,6 @@
     "jobs_count": 2
   },
   {
-    "name": "Think Ahead",
-    "slug": "think-ahead",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Mind Computing",
     "slug": "mind-computing",
     "logo_url": null,
@@ -103,6 +103,20 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "Comfrt",
+    "slug": "comfrt",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Stardog",
+    "slug": "stardog",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "Chief Rebel",
@@ -121,6 +135,20 @@
   {
     "name": "Greater Oregon Behavioral Health, Inc",
     "slug": "greater-oregon-behavioral-health-inc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "AllTrails",
+    "slug": "alltrails",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -245,6 +273,13 @@
     "jobs_count": 1
   },
   {
+    "name": "ClickHouse",
+    "slug": "clickhouse",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Lyzr Inc.",
     "slug": "lyzr-inc",
     "logo_url": null,
@@ -282,13 +317,6 @@
   {
     "name": "Reveleer",
     "slug": "reveleer",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "AllTrails",
-    "slug": "alltrails",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -378,22 +406,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Stripe",
-    "slug": "stripe",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Acrisure Mortgage LLC",
     "slug": "acrisure-mortgage-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Commercial Realty",
-    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
