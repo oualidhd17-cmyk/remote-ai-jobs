@@ -11,7 +11,7 @@
     "slug": "crowdstrike",
     "logo_url": null,
     "website": null,
-    "jobs_count": 10
+    "jobs_count": 9
   },
   {
     "name": "GitLab",
@@ -28,6 +28,13 @@
     "jobs_count": 5
   },
   {
+    "name": "Red Hat",
+    "slug": "red-hat",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
+  },
+  {
     "name": "Reddit",
     "slug": "reddit",
     "logo_url": null,
@@ -37,13 +44,6 @@
   {
     "name": "NVIDIA",
     "slug": "nvidia",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 3
-  },
-  {
-    "name": "Red Hat",
-    "slug": "red-hat",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -61,6 +61,13 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 3
+  },
+  {
+    "name": "Acrisure Mortgage LLC",
+    "slug": "acrisure-mortgage-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "Hard Rock Digital",
@@ -84,13 +91,6 @@
     "jobs_count": 2
   },
   {
-    "name": "Think Ahead",
-    "slug": "think-ahead",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Zoom",
     "slug": "zoom",
     "logo_url": null,
@@ -103,6 +103,20 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "Superior Choice Credit Union",
+    "slug": "superior-choice-credit-union",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Focused HR Solutions",
+    "slug": "focused-hr-solutions",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "Stellar",
@@ -170,6 +184,13 @@
   {
     "name": "AllTrails",
     "slug": "alltrails",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Think Ahead",
+    "slug": "think-ahead",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -252,13 +273,6 @@
     "jobs_count": 1
   },
   {
-    "name": "GliaCell Technologies",
-    "slug": "gliacell-technologies",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "CDW",
     "slug": "cdw",
     "logo_url": null,
@@ -296,13 +310,6 @@
   {
     "name": "Broadcom",
     "slug": "broadcom",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "ClickHouse",
-    "slug": "clickhouse",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -357,6 +364,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Mortgage and Beyond",
+    "slug": "mortgage-and-beyond",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Collaboration.Ai",
     "slug": "collaboration-ai",
     "logo_url": null,
@@ -385,13 +399,6 @@
     "jobs_count": 1
   },
   {
-    "name": "The Copper River Family of Companies",
-    "slug": "the-copper-river-family-of-companies",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Mitre Media",
     "slug": "mitre-media",
     "logo_url": null,
@@ -401,20 +408,6 @@
   {
     "name": "Flag Theory",
     "slug": "flag-theory",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Acrisure Mortgage LLC",
-    "slug": "acrisure-mortgage-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Commercial Realty",
-    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
