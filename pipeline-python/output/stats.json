@@ -1,6 +1,6 @@
 {
-  "raw_count": 252,
-  "processed_count": 252,
+  "raw_count": 251,
+  "processed_count": 251,
   "published_count": 117,
   "ai_relevant_count": 202,
   "remote_count": 102,
@@ -9,12 +9,12 @@
   "status_counts": {
     "published": 117,
     "pending": 76,
-    "rejected": 50,
+    "rejected": 49,
     "expired": 9
   },
   "source_counts": {
     "remoteok": 80,
-    "remotive": 12,
+    "remotive": 11,
     "weworkremotely": 80,
     "greenhouse": 80
   },
