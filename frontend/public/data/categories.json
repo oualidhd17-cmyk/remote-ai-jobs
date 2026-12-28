@@ -2,7 +2,7 @@
   {
     "name": "AI Engineering",
     "slug": "ai-engineering",
-    "jobs_count": 41
+    "jobs_count": 39
   },
   {
     "name": "Data Science",
@@ -12,12 +12,12 @@
   {
     "name": "Robotics",
     "slug": "robotics",
-    "jobs_count": 20
+    "jobs_count": 21
   },
   {
     "name": "MLOps",
     "slug": "mlops",
-    "jobs_count": 13
+    "jobs_count": 11
   },
   {
     "name": "Machine Learning",
@@ -30,13 +30,13 @@
     "jobs_count": 3
   },
   {
-    "name": "AI Product",
-    "slug": "ai-product",
-    "jobs_count": 1
-  },
-  {
     "name": "Data Analytics",
     "slug": "data-analytics",
+    "jobs_count": 2
+  },
+  {
+    "name": "AI Product",
+    "slug": "ai-product",
     "jobs_count": 1
   }
 ]
