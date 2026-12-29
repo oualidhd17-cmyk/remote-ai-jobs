@@ -21,18 +21,18 @@
     "jobs_count": 6
   },
   {
-    "name": "Vultr",
-    "slug": "vultr",
+    "name": "Red Hat",
+    "slug": "red-hat",
     "logo_url": null,
     "website": null,
     "jobs_count": 5
   },
   {
-    "name": "Red Hat",
-    "slug": "red-hat",
+    "name": "Vultr",
+    "slug": "vultr",
     "logo_url": null,
     "website": null,
-    "jobs_count": 4
+    "jobs_count": 5
   },
   {
     "name": "NVIDIA",
@@ -42,15 +42,15 @@
     "jobs_count": 3
   },
   {
-    "name": "System One",
-    "slug": "system-one",
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "Stellar",
-    "slug": "stellar",
+    "name": "System One",
+    "slug": "system-one",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -98,18 +98,18 @@
     "jobs_count": 2
   },
   {
-    "name": "Thomson Reuters",
-    "slug": "thomson-reuters",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Lemon.io",
     "slug": "lemon-io",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "UV Cyber",
+    "slug": "uv-cyber",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "Diaconia LLC",
@@ -119,8 +119,29 @@
     "jobs_count": 1
   },
   {
+    "name": "Protective Life",
+    "slug": "protective-life",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Entrata",
     "slug": "entrata",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Mirantis",
+    "slug": "mirantis",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Zscaler",
+    "slug": "zscaler",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -135,6 +156,13 @@
   {
     "name": "SerpNames.com",
     "slug": "serpnames-com",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Stellar",
+    "slug": "stellar",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -205,13 +233,6 @@
   {
     "name": "Think Ahead",
     "slug": "think-ahead",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -294,22 +315,8 @@
     "jobs_count": 1
   },
   {
-    "name": "Fiserv",
-    "slug": "fiserv",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Veeva Systems",
     "slug": "veeva-systems",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Super Dispatch",
-    "slug": "super-dispatch",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -324,6 +331,13 @@
   {
     "name": "NetworkTigers, Inc.",
     "slug": "networktigers-inc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Thomson Reuters",
+    "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -364,6 +378,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Mortgage and Beyond",
+    "slug": "mortgage-and-beyond",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Collaboration.Ai",
     "slug": "collaboration-ai",
     "logo_url": null,
@@ -394,6 +415,13 @@
   {
     "name": "Flag Theory",
     "slug": "flag-theory",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Acrisure Mortgage LLC",
+    "slug": "acrisure-mortgage-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1

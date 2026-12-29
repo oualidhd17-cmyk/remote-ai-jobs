@@ -1,5 +1,170 @@
 [
   {
+    "id": "associate-client-manager-retail-nielseniq-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nielseniq-associate-client-manager-retail",
+    "slug": "associate-client-manager-retail-nielseniq-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nielseniq-associate-client-manager-retail",
+    "title": "Associate Client Manager - Retail",
+    "seo_title": "Remote Associate Client Manager - Retail Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Associate Client Manager - Retail job at NielsenIQ in Worldwide. Explore RAG, AWS, Customer Support, Remote and remote AI jobs.",
+    "company": {
+      "name": "NielsenIQ",
+      "slug": "nielseniq",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "Customer Support",
+      "Remote"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Headquarters: Boston, MA, United States Company Description R26_0022470 At NIQ, we deliver the most complete and clear understanding of consumer buying behavior that reveals new pathways to growth. We are looking to add an Associate Client Manager to join our...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+    "published_at": "2026-12-29",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Associate Client Manager - Retail",
+      "description": "Headquarters: Boston, MA, United States Company Description R26_0022470 At NIQ, we deliver the most complete and clear understanding of consumer buying behavior that reveals new pathways to growth. We are looking to add an Associate Client Manager to join our...",
+      "datePosted": "2026-12-29",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "NielsenIQ"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/nielseniq-associate-client-manager-retail?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "splunk-engineer-uv-cyber-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-uv-cyber-splunk-engineer",
+    "slug": "splunk-engineer-uv-cyber-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-uv-cyber-splunk-engineer",
+    "title": "Splunk Engineer",
+    "seo_title": "Remote Splunk Engineer Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Splunk Engineer job at UV Cyber in Worldwide. Explore RAG, DevOps and Sysadmin, Remote and remote AI jobs.",
+    "company": {
+      "name": "UV Cyber",
+      "slug": "uv-cyber",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "DevOps and Sysadmin",
+      "Remote"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Headquarters: Remote We are hiring for a Cyber Security Analyst/Engineer to join forces with a team supporting one of our Federal customers. They will assist in implementing Federal risk and compliance standards in a Splunk Cloud environment. The primary...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/uv-cyber-splunk-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/uv-cyber-splunk-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "published_at": "2026-12-29",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Splunk Engineer",
+      "description": "Headquarters: Remote We are hiring for a Cyber Security Analyst/Engineer to join forces with a team supporting one of our Federal customers. They will assist in implementing Federal risk and compliance standards in a Splunk Cloud environment. The primary...",
+      "datePosted": "2026-12-29",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "UV Cyber"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/uv-cyber-splunk-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-system-software-engineer-nvidia-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nvidia-senior-system-software-engineer",
+    "slug": "senior-system-software-engineer-nvidia-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nvidia-senior-system-software-engineer",
+    "title": "Senior System Software Engineer",
+    "seo_title": "Remote Senior System Software Engineer Job | Machine Learning Jobs",
+    "seo_description": "Apply for a remote Senior System Software Engineer job at NVIDIA in Worldwide. Explore Python, PyTorch, RAG, Product and remote AI jobs.",
+    "company": {
+      "name": "NVIDIA",
+      "slug": "nvidia",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "RAG",
+      "Product",
+      "Remote"
+    ],
+    "category": "Machine Learning",
+    "description_summary": "Headquarters: US, CA, Remote NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+    "published_at": "2026-12-29",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior System Software Engineer",
+      "description": "Headquarters: US, CA, Remote NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the...",
+      "datePosted": "2026-12-29",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "NVIDIA"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-system-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "help-desk-analyst-diaconia-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-diaconia-llc-help-desk-analyst",
     "slug": "help-desk-analyst-diaconia-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-diaconia-llc-help-desk-analyst",
     "title": "Help Desk Analyst",
@@ -50,6 +215,73 @@
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/diaconia-llc-help-desk-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "customer-experience-manager-protective-life-usa-remoteok-1139547",
+    "slug": "customer-experience-manager-protective-life-usa-remoteok-1139547",
+    "title": "Customer Experience Manager",
+    "seo_title": "Remote Customer Experience Manager Job in USA | Robotics Jobs",
+    "seo_description": "Apply for a remote Customer Experience Manager job at Protective Life in USA. Explore RAG, exec and remote AI jobs.",
+    "company": {
+      "name": "Protective Life",
+      "slug": "protective-life",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": 61000,
+    "salary_max": 80000,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "exec"
+    ],
+    "category": "Robotics",
+    "description_summary": "The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-customer-experience-manager-protective-life-1139547",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139547",
+    "published_at": "2026-12-28",
+    "expires_at": null,
+    "quality_score": 100,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Customer Experience Manager",
+      "description": "The work we do has an impact on millions of lives, and you can be a part of it. WeÂ help protect our customers against lifeâs uncertainties.Â Regardless ofÂ where you work within theÂ company, youâll beÂ helping provide protection and peace of mind when...",
+      "datePosted": "2026-12-28",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Protective Life"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139547",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      },
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 61000,
+          "maxValue": 80000,
+          "unitText": "YEAR"
+        }
+      }
     },
     "ai_relevant": true
   },
@@ -117,6 +349,185 @@
           "maxValue": 56805,
           "unitText": "YEAR"
         }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "specialist-adoption-architect-red-hat-usa-remoteok-1139560",
+    "slug": "specialist-adoption-architect-red-hat-usa-remoteok-1139560",
+    "title": "Specialist Adoption Architect",
+    "seo_title": "Remote Specialist Adoption Architect Job in USA | MLOps Jobs",
+    "seo_description": "Apply for a remote Specialist Adoption Architect job at Red Hat in USA. Explore Python, RAG, Kubernetes, devops and remote AI jobs.",
+    "company": {
+      "name": "Red Hat",
+      "slug": "red-hat",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "RAG",
+      "Kubernetes",
+      "devops"
+    ],
+    "category": "MLOps",
+    "description_summary": "The Specialist Adoption Architect works independently to resolve complex adoption challenges through creative solutioning, ensuring successful product deployment and consumption growth. This role assesses technical and organizational barriers, designs...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-specialist-adoption-architect-red-hat-1139560",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139560",
+    "published_at": "2026-12-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Specialist Adoption Architect",
+      "description": "The Specialist Adoption Architect works independently to resolve complex adoption challenges through creative solutioning, ensuring successful product deployment and consumption growth. This role assesses technical and organizational barriers, designs...",
+      "datePosted": "2026-12-28",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Red Hat"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139560",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-hpc-networking-engineer-mirantis-usa-remoteok-1139549",
+    "slug": "senior-hpc-networking-engineer-mirantis-usa-remoteok-1139549",
+    "title": "Senior HPC Networking Engineer",
+    "seo_title": "Remote Senior HPC Networking Engineer Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Senior HPC Networking Engineer job at Mirantis in USA. Explore Python, Machine Learning, RAG, Kubernetes and remote AI jobs.",
+    "company": {
+      "name": "Mirantis",
+      "slug": "mirantis",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "RAG",
+      "Kubernetes",
+      "customer support"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139549",
+    "published_at": "2026-12-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior HPC Networking Engineer",
+      "description": "Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open...",
+      "datePosted": "2026-12-28",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Mirantis"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139549",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-usa-remoteok-1139548",
+    "slug": "principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-usa-remoteok-1139548",
+    "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+    "seo_title": "Remote Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors job at Zscaler in USA. Explore LLM, RAG, AWS, Generative AI...",
+    "company": {
+      "name": "Zscaler",
+      "slug": "zscaler",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "RAG",
+      "AWS",
+      "Generative AI",
+      "customer support"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users,...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-specialist-sales-engineer-zero-trust-branch-south-east-majors-zscaler-1139548",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139548",
+    "published_at": "2026-12-28",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users,...",
+      "datePosted": "2026-12-28",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Zscaler"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139548",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
       }
     },
     "ai_relevant": true
@@ -1355,60 +1766,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "remote-customer-success-manager-stellar-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-stellar-remote-customer-success-manager",
-    "slug": "remote-customer-success-manager-stellar-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-stellar-remote-customer-success-manager",
-    "title": "Remote - Customer Success Manager",
-    "seo_title": "Remote Remote - Customer Success Manager Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Remote - Customer Success Manager job at Stellar in Worldwide. Explore RAG, Customer Support, Remote and remote AI jobs.",
-    "company": {
-      "name": "Stellar",
-      "slug": "stellar",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "mid",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Customer Support",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: United States URL: http://www.MyStellar.com Position Overview Stellar Home Maintenance is seeking a proactive and customer-oriented Customer Success Manager to oversee client relationships, improve service satisfaction, and support long-term...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/stellar-remote-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/stellar-remote-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-    "published_at": "2026-12-26",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Remote - Customer Success Manager",
-      "description": "Headquarters: United States URL: http://www.MyStellar.com Position Overview Stellar Home Maintenance is seeking a proactive and customer-oriented Customer Success Manager to oversee client relationships, improve service satisfaction, and support long-term...",
-      "datePosted": "2026-12-26",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Stellar"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/stellar-remote-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -2976,62 +3333,6 @@
     "ai_relevant": true
   },
   {
-    "id": "senior-distributed-software-engineer-golang-dgx-cloud-nvidia-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nvidia-senior-distributed-software-en",
-    "slug": "senior-distributed-software-engineer-golang-dgx-cloud-nvidia-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nvidia-senior-distributed-software-en",
-    "title": "Senior Distributed Software Engineer, Golang - DGX Cloud",
-    "seo_title": "Remote Senior Distributed Software Engineer, Golang - DGX Cloud Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Senior Distributed Software Engineer, Golang - DGX Cloud job at NVIDIA in Worldwide. Explore Deep Learning, RAG, Kubernetes, DevOps and...",
-    "company": {
-      "name": "NVIDIA",
-      "slug": "nvidia",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Deep Learning",
-      "RAG",
-      "Kubernetes",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Headquarters: US, CA, Santa Clara NVIDIA is seeking a Senior Software Engineer to help us develop distributed storage services for AI/ML. In this role you will work closely with the broader NVIDIA team to design and build a reliable, scalable, and efficient...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-24",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Distributed Software Engineer, Golang - DGX Cloud",
-      "description": "Headquarters: US, CA, Santa Clara NVIDIA is seeking a Senior Software Engineer to help us develop distributed storage services for AI/ML. In this role you will work closely with the broader NVIDIA team to design and build a reliable, scalable, and efficient...",
-      "datePosted": "2026-12-24",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "NVIDIA"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "outdoor-data-operations-contractor-alltrails-usa-remoteok-1139499",
     "slug": "outdoor-data-operations-contractor-alltrails-usa-remoteok-1139499",
     "title": "Outdoor Data Operations Contractor",
@@ -4397,60 +4698,6 @@
     "ai_relevant": true
   },
   {
-    "id": "cashflow-central-program-manager-fiserv-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-fiserv-cashflow-central-program-manager",
-    "slug": "cashflow-central-program-manager-fiserv-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-fiserv-cashflow-central-program-manager",
-    "title": "CashFlow Central Program Manager",
-    "seo_title": "Remote CashFlow Central Program Manager Job | Robotics Jobs",
-    "seo_description": "Apply for a remote CashFlow Central Program Manager job at Fiserv in Worldwide. Explore RAG, Product, Remote and remote AI jobs.",
-    "company": {
-      "name": "Fiserv",
-      "slug": "fiserv",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Product",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: Remote, South Carolina Calling all innovators – find your future at Fiserv. We’re Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations,...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/fiserv-cashflow-central-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/fiserv-cashflow-central-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "published_at": "2026-12-23",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "CashFlow Central Program Manager",
-      "description": "Headquarters: Remote, South Carolina Calling all innovators – find your future at Fiserv. We’re Fiserv, a global leader in Fintech and payments, and we move money and information in a way that moves the world. We connect financial institutions, corporations,...",
-      "datePosted": "2026-12-23",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Fiserv"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/fiserv-cashflow-central-program-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "technical-product-manager-ai-promomats-commercial-content-veeva-systems-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-veeva-systems-technical-pr",
     "slug": "technical-product-manager-ai-promomats-commercial-content-veeva-systems-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-veeva-systems-technical-pr",
     "title": "Technical Product Manager (AI) - PromoMats - Commercial Content",
@@ -4618,74 +4865,6 @@
     "ai_relevant": true
   },
   {
-    "id": "sr-product-marketing-manager-super-dispatch-usa-remoteok-1139433",
-    "slug": "sr-product-marketing-manager-super-dispatch-usa-remoteok-1139433",
-    "title": "Sr. Product Marketing Manager",
-    "seo_title": "Remote Sr. Product Marketing Manager Job in USA | Data Science Jobs",
-    "seo_description": "Apply for a remote Sr. Product Marketing Manager job at Super Dispatch in USA. Explore RAG, AWS, marketing and remote AI jobs.",
-    "company": {
-      "name": "Super Dispatch",
-      "slug": "super-dispatch",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": 110000,
-    "salary_max": 125000,
-    "salary_currency": "USD",
-    "skills": [
-      "RAG",
-      "AWS",
-      "marketing"
-    ],
-    "category": "Data Science",
-    "description_summary": "Super Dispatch is looking for a Senior Product Marketing Manager to be the connective tissue between Product, Sales, and Marketing and will be a pivotal part of driving awareness around new product and feature launches. About the role You will own product...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-marketing-manager-super-dispatch-1139433",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139433",
-    "published_at": "2026-12-22",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Sr. Product Marketing Manager",
-      "description": "Super Dispatch is looking for a Senior Product Marketing Manager to be the connective tissue between Product, Sales, and Marketing and will be a pivotal part of driving awareness around new product and feature launches. About the role You will own product...",
-      "datePosted": "2026-12-22",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Super Dispatch"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139433",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 110000,
-          "maxValue": 125000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "anthropic-fellows-program-ai-safety-security-anthropic-usa-greenhouse-anthropic-5183044008",
     "slug": "anthropic-fellows-program-ai-safety-security-anthropic-usa-greenhouse-anthropic-5183044008",
     "title": "Anthropic Fellows Program, AI Safety & Security",
@@ -4800,63 +4979,6 @@
       "directApply": false,
       "url": "https://remoteok.com/remote-jobs/1139438",
       "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "audit-accounting-ai-solutions-specialist-thomson-reuters-usa-remoteok-1139431",
-    "slug": "audit-accounting-ai-solutions-specialist-thomson-reuters-usa-remoteok-1139431",
-    "title": "Audit/Accounting AI Solutions Specialist",
-    "seo_title": "Remote Audit/Accounting AI Solutions Specialist Job in USA | Data Science Jobs",
-    "seo_description": "Apply for a remote Audit/Accounting AI Solutions Specialist job at Thomson Reuters in USA. Explore AWS, finance and remote AI jobs.",
-    "company": {
-      "name": "Thomson Reuters",
-      "slug": "thomson-reuters",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "AWS",
-      "finance"
-    ],
-    "category": "Data Science",
-    "description_summary": "Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professionals, and we're looking tech-savvy auditors and accountants to translate their subject matter...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-audit-accounting-ai-solutions-specialist-thomson-reuters-1139431",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139431",
-    "published_at": "2026-12-22",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Audit/Accounting AI Solutions Specialist",
-      "description": "Audit/Accounting AI Solutions Specialist Job Description: We are building the next generation of AI-powered platforms for tax, audit, and accounting professionals, and we're looking tech-savvy auditors and accountants to translate their subject matter...",
-      "datePosted": "2026-12-22",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Thomson Reuters"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139431",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
     },
     "ai_relevant": true
   },
@@ -5949,6 +6071,60 @@
     "ai_relevant": true
   },
   {
+    "id": "mortgage-originator-team-leader-remote-mortgage-and-beyond-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-mortgage-and-beyond-mortgage-originator",
+    "slug": "mortgage-originator-team-leader-remote-mortgage-and-beyond-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-mortgage-and-beyond-mortgage-originator",
+    "title": "Mortgage Originator - Team Leader - Remote",
+    "seo_title": "Remote Mortgage Originator - Team Leader - Remote Job | MLOps Jobs",
+    "seo_description": "Apply for a remote Mortgage Originator - Team Leader - Remote job at Mortgage and Beyond in Worldwide. Explore RAG, Management and Finance, Remote and...",
+    "company": {
+      "name": "Mortgage and Beyond",
+      "slug": "mortgage-and-beyond",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Management and Finance",
+      "Remote"
+    ],
+    "category": "MLOps",
+    "description_summary": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales,...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "published_at": "2026-12-17",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Mortgage Originator - Team Leader - Remote",
+      "description": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales,...",
+      "datePosted": "2026-12-17",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Mortgage and Beyond"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "anthropic-fellows-program-ml-systems-reinforcement-learning-anthropic-usa-greenhouse-anthropic-5183051008",
     "slug": "anthropic-fellows-program-ml-systems-reinforcement-learning-anthropic-usa-greenhouse-anthropic-5183051008",
     "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
@@ -6370,6 +6546,60 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/flag-theory-junior-client-accounting-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "non-qm-underwriter-acrisure-mortgage-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acrisure-mortgage-llc-non-qm-underwriter",
+    "slug": "non-qm-underwriter-acrisure-mortgage-llc-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-acrisure-mortgage-llc-non-qm-underwriter",
+    "title": "Non-QM Underwriter",
+    "seo_title": "Remote Non-QM Underwriter Job | MLOps Jobs",
+    "seo_description": "Apply for a remote Non-QM Underwriter job at Acrisure Mortgage LLC in Worldwide. Explore RAG, Management and Finance, Remote and remote AI jobs.",
+    "company": {
+      "name": "Acrisure Mortgage LLC",
+      "slug": "acrisure-mortgage-llc",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Management and Finance",
+      "Remote"
+    ],
+    "category": "MLOps",
+    "description_summary": "Headquarters: Orlando, Florida Job Description Job Description Acrisure Mortgage is looking for an experienced Non-QM Underwriter to join our growing team. We are seeking a detail-oriented mortgage professional with strong credit analysis skills and extensive...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "published_at": "2026-12-12",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Non-QM Underwriter",
+      "description": "Headquarters: Orlando, Florida Job Description Job Description Acrisure Mortgage is looking for an experienced Non-QM Underwriter to join our growing team. We are seeking a detail-oriented mortgage professional with strong credit analysis skills and extensive...",
+      "datePosted": "2026-12-12",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Acrisure Mortgage LLC"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-non-qm-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
