@@ -1,15 +1,15 @@
 {
   "raw_count": 250,
   "processed_count": 250,
-  "published_count": 114,
-  "ai_relevant_count": 201,
-  "remote_count": 101,
-  "visa_count": 20,
+  "published_count": 120,
+  "ai_relevant_count": 203,
+  "remote_count": 103,
+  "visa_count": 23,
   "salary_count": 7,
   "status_counts": {
-    "rejected": 49,
-    "published": 114,
-    "pending": 78,
+    "rejected": 47,
+    "published": 120,
+    "pending": 74,
     "expired": 9
   },
   "source_counts": {
@@ -19,18 +19,20 @@
     "greenhouse": 80
   },
   "category_counts": {
+    "Robotics": 24,
     "Data Science": 30,
-    "Data Analytics": 2,
-    "Robotics": 21,
-    "AI Engineering": 39,
+    "MLOps": 12,
     "Machine Learning": 7,
-    "MLOps": 11,
+    "AI Engineering": 42,
     "NLP": 3,
-    "AI Product": 1
+    "AI Product": 1,
+    "Data Analytics": 1
   },
   "country_counts": {
-    "Worldwide": 68,
+    "Worldwide": 72,
+    "Ireland": 2,
+    "Singapore": 1,
     "USA": 44,
-    "UK": 2
+    "UK": 1
   }
 }
