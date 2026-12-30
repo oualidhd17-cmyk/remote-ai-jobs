@@ -1,5 +1,121 @@
 [
   {
+    "id": "senior-security-engineer-insider-trust-robinhood-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-robinhood-senior-security-engineer-insider-trust",
+    "slug": "senior-security-engineer-insider-trust-robinhood-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-robinhood-senior-security-engineer-insider-trust",
+    "title": "Senior Security Engineer, Insider Trust",
+    "seo_title": "Remote Senior Security Engineer, Insider Trust Job | Robotics Jobs",
+    "seo_description": "Apply for a remote Senior Security Engineer, Insider Trust job at Robinhood in Worldwide. Explore RAG, AWS, DevOps and Sysadmin, Remote and remote AI jobs.",
+    "company": {
+      "name": "Robinhood",
+      "slug": "robinhood",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "AWS",
+      "DevOps and Sysadmin",
+      "Remote"
+    ],
+    "category": "Robotics",
+    "description_summary": "Headquarters: US, Remote Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/robinhood-senior-security-engineer-insider-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/robinhood-senior-security-engineer-insider-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "published_at": "2026-12-30",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Security Engineer, Insider Trust",
+      "description": "Headquarters: US, Remote Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human...",
+      "datePosted": "2026-12-30",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Robinhood"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/robinhood-senior-security-engineer-insider-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "product-manager-ai-inference-model-serving-mirantis-usa-remoteok-1139563",
+    "slug": "product-manager-ai-inference-model-serving-mirantis-usa-remoteok-1139563",
+    "title": "Product Manager - AI Inference & Model Serving",
+    "seo_title": "Remote Product Manager - AI Inference & Model Serving Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Product Manager - AI Inference & Model Serving job at Mirantis in USA. Explore Machine Learning, LLM, RAG, Kubernetes and remote AI...",
+    "company": {
+      "name": "Mirantis",
+      "slug": "mirantis",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "mid",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Machine Learning",
+      "LLM",
+      "RAG",
+      "Kubernetes",
+      "AWS",
+      "product"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-product-manager-ai-inference-model-serving-mirantis-1139563",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139563",
+    "published_at": "2026-12-29",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Product Manager - AI Inference & Model Serving",
+      "description": "Company Description Mirantis is the Kubernetes-native AI infrastructure company, enabling organizations to build and operate scalable, secure, and sovereign infrastructure for modern AI, machine learning, and data-intensive applications. By combining open...",
+      "datePosted": "2026-12-29",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Mirantis"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139563",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "associate-client-manager-retail-nielseniq-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nielseniq-associate-client-manager-retail",
     "slug": "associate-client-manager-retail-nielseniq-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nielseniq-associate-client-manager-retail",
     "title": "Associate Client Manager - Retail",
@@ -1253,62 +1369,6 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
-    "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
-    "title": "Applied AI Architect, Cyber",
-    "seo_title": "Remote Applied AI Architect, Cyber Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Cyber job at anthropic in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Seoul, South Korea",
-    "location_label": "Seoul, South Korea",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Seoul, South Korea"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
-    "published_at": "2026-12-28",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect, Cyber",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-28",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507447008",
     "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507447008",
     "title": "Applied AI Architect, Cyber",
@@ -1361,6 +1421,62 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
+    "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
+    "title": "Applied AI Architect, Cyber",
+    "seo_title": "Remote Applied AI Architect, Cyber Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Cyber job at anthropic in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Seoul, South Korea",
+    "location_label": "Seoul, South Korea",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Seoul, South Korea"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "published_at": "2026-12-28",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Cyber",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
     },
     "ai_relevant": true
   },
@@ -2232,60 +2348,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "technical-trainer-ping-identity-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-ping-identity-technical-trainer",
-    "slug": "technical-trainer-ping-identity-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-ping-identity-technical-trainer",
-    "title": "Technical Trainer",
-    "seo_title": "Remote Technical Trainer Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Technical Trainer job at Ping Identity in Worldwide. Explore RAG, DevOps and Sysadmin, Remote and remote AI jobs.",
-    "company": {
-      "name": "Ping Identity",
-      "slug": "ping-identity",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "Robotics",
-    "description_summary": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-25",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Technical Trainer",
-      "description": "Headquarters: USA - Remote About Ping Identity: At Ping Identity, we believe in making digital experiences both secure and seamless for all users, without compromise. We call this digital freedom. And it's not just something we provide our customers. It's...",
-      "datePosted": "2026-12-25",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Ping Identity"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/ping-identity-technical-trainer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -3272,62 +3334,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/chief-rebel-sales-development-representative-sdr-fintech?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-production-engineer-object-store-dgx-cloud-nvidia-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nvidia-senior-production-engineer-object",
-    "slug": "senior-production-engineer-object-store-dgx-cloud-nvidia-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-nvidia-senior-production-engineer-object",
-    "title": "Senior Production Engineer, Object Store - DGX Cloud",
-    "seo_title": "Remote Senior Production Engineer, Object Store - DGX Cloud Job | Data Science Jobs",
-    "seo_description": "Apply for a remote Senior Production Engineer, Object Store - DGX Cloud job at NVIDIA in Worldwide. Explore Python, RAG, Kubernetes, DevOps and Sysadmin...",
-    "company": {
-      "name": "NVIDIA",
-      "slug": "nvidia",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "RAG",
-      "Kubernetes",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "Data Science",
-    "description_summary": "Headquarters: US, CA, Santa Clara NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-24",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Production Engineer, Object Store - DGX Cloud",
-      "description": "Headquarters: US, CA, Santa Clara NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into...",
-      "datePosted": "2026-12-24",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "NVIDIA"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -4930,59 +4936,6 @@
     "ai_relevant": true
   },
   {
-    "id": "solutions-engineer-management-india-bangalore-remote-broadcom-worldwide-remoteok-1139438",
-    "slug": "solutions-engineer-management-india-bangalore-remote-broadcom-worldwide-remoteok-1139438",
-    "title": "Solutions Engineer Management (India, Bangalore, Remote)",
-    "seo_title": "Remote Solutions Engineer Management (India, Bangalore, Remote) Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Solutions Engineer Management (India, Bangalore, Remote) job at Broadcom in Worldwide. Explore RAG, devops and remote AI jobs.",
-    "company": {
-      "name": "Broadcom",
-      "slug": "broadcom",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Asia",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "devops"
-    ],
-    "category": "Robotics",
-    "description_summary": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139438",
-    "published_at": "2026-12-22",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Solutions Engineer Management (India, Bangalore, Remote)",
-      "description": "Please Note: 1. If you are a first time user, please create your candidateÂ login account before you apply for a job. (Click Sign In > Create Account) 2. If you already have a Candidate Account, please Sign-In before you apply. Job Description: KEY...",
-      "datePosted": "2026-12-22",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Broadcom"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139438",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "senior-react-full-stack-developer-lemon-io-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-lemon-io-senior-react-full-stack-developer-9",
     "slug": "senior-react-full-stack-developer-lemon-io-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-lemon-io-senior-react-full-stack-developer-9",
     "title": "Senior React Full-stack Developer",
@@ -5148,62 +5101,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "ai-sales-specialist-telco-cable-red-hat-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-red-hat-ai-sales-specialist-telco-cable",
-    "slug": "ai-sales-specialist-telco-cable-red-hat-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-red-hat-ai-sales-specialist-telco-cable",
-    "title": "AI Sales Specialist - Telco & Cable",
-    "seo_title": "Remote AI Sales Specialist - Telco & Cable Job | MLOps Jobs",
-    "seo_description": "Apply for a remote AI Sales Specialist - Telco & Cable job at Red Hat in Worldwide. Explore RAG, Kubernetes, AWS, Product and remote AI jobs.",
-    "company": {
-      "name": "Red Hat",
-      "slug": "red-hat",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Kubernetes",
-      "AWS",
-      "Product",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: Atlanta - MSO The Sales Specialist is responsible for leading and managing the most complex net new/strategic sales opportunities, often involving multiple stakeholders and significant revenue potential. This role may lead other professional...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "published_at": "2026-12-22",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "AI Sales Specialist - Telco & Cable",
-      "description": "Headquarters: Atlanta - MSO The Sales Specialist is responsible for leading and managing the most complex net new/strategic sales opportunities, often involving multiple stakeholders and significant revenue potential. This role may lead other professional...",
-      "datePosted": "2026-12-22",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Red Hat"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/red-hat-ai-sales-specialist-telco-cable?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -6400,7 +6297,7 @@
     "source_url": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "published_at": "2026-12-15",
     "expires_at": null,
-    "quality_score": 85,
+    "quality_score": 75,
     "status": "published",
     "schema": {
       "@context": "https://schema.org",
@@ -6654,60 +6551,6 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "mortgage-originator-no-experience-required-commercial-realty-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-commercial-realty-mortgage-originator",
-    "slug": "mortgage-originator-no-experience-required-commercial-realty-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-commercial-realty-mortgage-originator",
-    "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
-    "seo_title": "Remote Mortgage Originator NO EXPERIENCE REQUIRED Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Mortgage Originator NO EXPERIENCE REQUIRED job at Commercial Realty in Worldwide. Explore RAG, Management and Finance, Remote and...",
-    "company": {
-      "name": "Commercial Realty",
-      "slug": "commercial-realty",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Management and Finance",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: Raleigh, North Carolina Job Description Job Description We are seeking a motivated, self-driven Mortgage Loan Originator to join our growing direct lending platform. This is an excellent opportunity for an experienced OR NO EXPERIENCED sales...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "published_at": "2026-12-09",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
-      "description": "Headquarters: Raleigh, North Carolina Job Description Job Description We are seeking a motivated, self-driven Mortgage Loan Originator to join our growing direct lending platform. This is an excellent opportunity for an experienced OR NO EXPERIENCED sales...",
-      "datePosted": "2026-12-09",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Commercial Realty"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true

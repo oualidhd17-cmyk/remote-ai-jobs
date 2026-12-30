@@ -21,13 +21,6 @@
     "jobs_count": 6
   },
   {
-    "name": "Red Hat",
-    "slug": "red-hat",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 5
-  },
-  {
     "name": "Vultr",
     "slug": "vultr",
     "logo_url": null,
@@ -35,15 +28,29 @@
     "jobs_count": 5
   },
   {
-    "name": "NVIDIA",
-    "slug": "nvidia",
+    "name": "Red Hat",
+    "slug": "red-hat",
     "logo_url": null,
     "website": null,
-    "jobs_count": 3
+    "jobs_count": 4
+  },
+  {
+    "name": "Mirantis",
+    "slug": "mirantis",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "NielsenIQ",
     "slug": "nielseniq",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "NVIDIA",
+    "slug": "nvidia",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -105,6 +112,13 @@
     "jobs_count": 2
   },
   {
+    "name": "Robinhood",
+    "slug": "robinhood",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "UV Cyber",
     "slug": "uv-cyber",
     "logo_url": null,
@@ -128,13 +142,6 @@
   {
     "name": "Entrata",
     "slug": "entrata",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Mirantis",
-    "slug": "mirantis",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -170,13 +177,6 @@
   {
     "name": "SkyCell AG",
     "slug": "skycell-ag",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Ping Identity",
-    "slug": "ping-identity",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -322,13 +322,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Broadcom",
-    "slug": "broadcom",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "NetworkTigers, Inc.",
     "slug": "networktigers-inc",
     "logo_url": null,
@@ -422,13 +415,6 @@
   {
     "name": "Acrisure Mortgage LLC",
     "slug": "acrisure-mortgage-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Commercial Realty",
-    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
