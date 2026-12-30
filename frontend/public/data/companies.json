@@ -14,11 +14,18 @@
     "jobs_count": 11
   },
   {
+    "name": "Proxify AB",
+    "slug": "proxify-ab",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 8
+  },
+  {
     "name": "GitLab",
     "slug": "gitlab",
     "logo_url": null,
     "website": null,
-    "jobs_count": 6
+    "jobs_count": 5
   },
   {
     "name": "Vultr",
@@ -33,6 +40,13 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 4
+  },
+  {
+    "name": "Zscaler",
+    "slug": "zscaler",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
   },
   {
     "name": "Mirantis",
@@ -65,13 +79,6 @@
   {
     "name": "Oportun",
     "slug": "oportun",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Reddit",
-    "slug": "reddit",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -112,8 +119,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Robinhood",
-    "slug": "robinhood",
+    "name": "Rubrik Job Board",
+    "slug": "rubrik-job-board",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -147,13 +154,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Zscaler",
-    "slug": "zscaler",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "Salsify",
     "slug": "salsify",
     "logo_url": null,
@@ -177,6 +177,13 @@
   {
     "name": "SkyCell AG",
     "slug": "skycell-ag",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Reddit",
+    "slug": "reddit",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -287,20 +294,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Glean",
-    "slug": "glean",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "agiloft",
-    "slug": "agiloft",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "CDW",
     "slug": "cdw",
     "logo_url": null,
@@ -338,13 +331,6 @@
   {
     "name": "garden3d",
     "slug": "garden3d",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Code4AI",
-    "slug": "code4ai",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
