@@ -32,14 +32,14 @@
     "slug": "vultr",
     "logo_url": null,
     "website": null,
-    "jobs_count": 5
+    "jobs_count": 4
   },
   {
     "name": "Red Hat",
     "slug": "red-hat",
     "logo_url": null,
     "website": null,
-    "jobs_count": 4
+    "jobs_count": 3
   },
   {
     "name": "Zscaler",
@@ -77,8 +77,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Oportun",
-    "slug": "oportun",
+    "name": "Reddit",
+    "slug": "reddit",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -105,18 +105,18 @@
     "jobs_count": 2
   },
   {
-    "name": "Zoom",
-    "slug": "zoom",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
     "name": "Lemon.io",
     "slug": "lemon-io",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
+  },
+  {
+    "name": "Ad Hoc",
+    "slug": "ad-hoc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
   },
   {
     "name": "Rubrik Job Board",
@@ -135,6 +135,13 @@
   {
     "name": "Diaconia LLC",
     "slug": "diaconia-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Neuroscale AI",
+    "slug": "neuroscale-ai",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -175,15 +182,15 @@
     "jobs_count": 1
   },
   {
-    "name": "SkyCell AG",
-    "slug": "skycell-ag",
+    "name": "Oportun",
+    "slug": "oportun",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
   },
   {
-    "name": "Reddit",
-    "slug": "reddit",
+    "name": "SkyCell AG",
+    "slug": "skycell-ag",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -245,13 +252,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Sardine",
-    "slug": "sardine",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "eBay",
     "slug": "ebay",
     "logo_url": null,
@@ -261,6 +261,13 @@
   {
     "name": "Unisys",
     "slug": "unisys",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Zoom",
+    "slug": "zoom",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -317,13 +324,6 @@
   {
     "name": "NetworkTigers, Inc.",
     "slug": "networktigers-inc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Thomson Reuters",
-    "slug": "thomson-reuters",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -401,6 +401,13 @@
   {
     "name": "Acrisure Mortgage LLC",
     "slug": "acrisure-mortgage-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Commercial Realty",
+    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1

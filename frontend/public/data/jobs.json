@@ -527,6 +527,79 @@
     "ai_relevant": true
   },
   {
+    "id": "staff-devops-eng-ad-hoc-worldwide-remoteok-1139577",
+    "slug": "staff-devops-eng-ad-hoc-worldwide-remoteok-1139577",
+    "title": "Staff DevOps Eng",
+    "seo_title": "Remote Staff DevOps Eng Job | Robotics Jobs",
+    "seo_description": "Apply for a remote Staff DevOps Eng job at Ad Hoc in Worldwide. Explore RAG, design, ansible, sys admin and remote AI jobs.",
+    "company": {
+      "name": "Ad Hoc",
+      "slug": "ad-hoc",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Mc Lean",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": 110000,
+    "salary_max": 165000,
+    "salary_currency": "USD",
+    "skills": [
+      "RAG",
+      "design",
+      "ansible",
+      "sys admin",
+      "infosec",
+      "technical",
+      "customer support",
+      "dev",
+      "travel",
+      "devops",
+      "education",
+      "cloud"
+    ],
+    "category": "Robotics",
+    "description_summary": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139577",
+    "published_at": "2026-12-29",
+    "expires_at": null,
+    "quality_score": 100,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Staff DevOps Eng",
+      "description": "Ad Hoc is a technology company that empowers organizations to deliver scalable, impactful digital services. Using modern, agile methods, our team creates products that meet peopleâs needs and transform their experience of government. Work on things that...",
+      "datePosted": "2026-12-29",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Ad Hoc"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139577",
+      "jobLocationType": "TELECOMMUTE",
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 110000,
+          "maxValue": 165000,
+          "unitText": "YEAR"
+        }
+      }
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "analyst-relations-manager-rubrik-job-board-usa-remoteok-1139565",
     "slug": "analyst-relations-manager-rubrik-job-board-usa-remoteok-1139565",
     "title": "Analyst Relations Manager",
@@ -862,6 +935,78 @@
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/diaconia-llc-help-desk-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "founding-software-engineer-neuroscale-ai-worldwide-remoteok-1139578",
+    "slug": "founding-software-engineer-neuroscale-ai-worldwide-remoteok-1139578",
+    "title": "Founding Software Engineer",
+    "seo_title": "Remote Founding Software Engineer Job | MLOps Jobs",
+    "seo_description": "Apply for a remote Founding Software Engineer job at Neuroscale AI in Worldwide. Explore LLM, AWS, dev, design and remote AI jobs.",
+    "company": {
+      "name": "Neuroscale AI",
+      "slug": "neuroscale-ai",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "",
+    "location_label": "Worldwide",
+    "remote_type": "hybrid",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": 150000,
+    "salary_max": 200000,
+    "salary_currency": "USD",
+    "skills": [
+      "LLM",
+      "AWS",
+      "dev",
+      "design",
+      "saas",
+      "react",
+      "redis",
+      "hr",
+      "sys admin",
+      "infosec",
+      "exec",
+      "technical"
+    ],
+    "category": "MLOps",
+    "description_summary": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews,...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139578",
+    "published_at": "2026-12-29",
+    "expires_at": null,
+    "quality_score": 80,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Founding Software Engineer",
+      "description": "About Neuroscale Neuroscale is building Arbi, the AI recruiting platform: one system for an entire talent organization, from first touch to hired. Jobs and career pages, applications, sourcing and contact enrichment, sequences, interviews and AI interviews,...",
+      "datePosted": "2026-12-29",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Neuroscale AI"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139578",
+      "baseSalary": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "value": {
+          "@type": "QuantitativeValue",
+          "minValue": 150000,
+          "maxValue": 200000,
+          "unitText": "YEAR"
+        }
+      }
     },
     "ai_relevant": true
   },
@@ -2363,61 +2508,6 @@
     "ai_relevant": true
   },
   {
-    "id": "sales-account-manager-2-red-hat-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-red-hat-sales-account-manager-2",
-    "slug": "sales-account-manager-2-red-hat-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-red-hat-sales-account-manager-2",
-    "title": "Sales Account Manager 2",
-    "seo_title": "Remote Sales Account Manager 2 Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Sales Account Manager 2 job at Red Hat in Worldwide. Explore RAG, Kubernetes, DevOps and Sysadmin, Remote and remote AI jobs.",
-    "company": {
-      "name": "Red Hat",
-      "slug": "red-hat",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Kubernetes",
-      "DevOps and Sysadmin",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: Remote US NC About the job: The Red Hat Sales team is looking for a Commercial Account Executive to join us in North Carolina. You will be responsible for new account development & expanding existing accounts within an established territory. The...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "published_at": "2026-12-26",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Sales Account Manager 2",
-      "description": "Headquarters: Remote US NC About the job: The Red Hat Sales team is looking for a Commercial Account Executive to join us in North Carolina. You will be responsible for new account development & expanding existing accounts within an established territory. The...",
-      "datePosted": "2026-12-26",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Red Hat"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/red-hat-sales-account-manager-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "platform-professional-services-architect-remote-mex-crowdstrike-usa-remoteok-1139527",
     "slug": "platform-professional-services-architect-remote-mex-crowdstrike-usa-remoteok-1139527",
     "title": "Platform Professional Services Architect (Remote, MEX)",
@@ -2820,6 +2910,65 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "senior-machine-learning-platform-engineer-reddit-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-reddit-senior-machine-learning-platform-engineer",
+    "slug": "senior-machine-learning-platform-engineer-reddit-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-reddit-senior-machine-learning-platform-engineer",
+    "title": "Senior Machine Learning Platform Engineer",
+    "seo_title": "Remote Senior Machine Learning Platform Engineer Job | Machine Learning Jobs",
+    "seo_description": "Apply for a remote Senior Machine Learning Platform Engineer job at Reddit in Worldwide. Explore Python, Machine Learning, TensorFlow, PyTorch and remote...",
+    "company": {
+      "name": "Reddit",
+      "slug": "reddit",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "TensorFlow",
+      "PyTorch",
+      "Kubernetes",
+      "Spark",
+      "DevOps and Sysadmin",
+      "Remote"
+    ],
+    "category": "Machine Learning",
+    "description_summary": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "published_at": "2026-12-25",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Machine Learning Platform Engineer",
+      "description": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the...",
+      "datePosted": "2026-12-25",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Reddit"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -4007,74 +4156,6 @@
     "ai_relevant": true
   },
   {
-    "id": "fraud-ops-analyst-sardine-usa-remoteok-1139449",
-    "slug": "fraud-ops-analyst-sardine-usa-remoteok-1139449",
-    "title": "Fraud Ops Analyst",
-    "seo_title": "Remote Fraud Ops Analyst Job in USA | Data Science Jobs",
-    "seo_description": "Apply for a remote Fraud Ops Analyst job at Sardine in USA. Explore SQL, RAG, programming and remote AI jobs.",
-    "company": {
-      "name": "Sardine",
-      "slug": "sardine",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": 95000,
-    "salary_max": 120000,
-    "salary_currency": "USD",
-    "skills": [
-      "SQL",
-      "RAG",
-      "programming"
-    ],
-    "category": "Data Science",
-    "description_summary": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations....",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-fraud-ops-analyst-sardine-1139449",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139449",
-    "published_at": "2026-12-23",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Fraud Ops Analyst",
-      "description": "Who we are: Sardine is the leading agentic risk platform for fighting financial crime. Our integrated solution unifies data across risk teams to help organizations stop fraud in real time, prevent AI-driven attacks, and automate fraud and AML operations....",
-      "datePosted": "2026-12-23",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Sardine"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139449",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 95000,
-          "maxValue": 120000,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "senior-linux-security-engineer-ebay-usa-remoteok-1139484",
     "slug": "senior-linux-security-engineer-ebay-usa-remoteok-1139484",
     "title": "Senior Linux Security Engineer",
@@ -4295,63 +4376,6 @@
       "directApply": false,
       "url": "https://remoteok.com/remote-jobs/1139479",
       "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "sr-product-marketing-manager-zoom-usa-remoteok-1139471",
-    "slug": "sr-product-marketing-manager-zoom-usa-remoteok-1139471",
-    "title": "Sr. Product Marketing Manager",
-    "seo_title": "Remote Sr. Product Marketing Manager Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Sr. Product Marketing Manager job at Zoom in USA. Explore Generative AI, marketing and remote AI jobs.",
-    "company": {
-      "name": "Zoom",
-      "slug": "zoom",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Generative AI",
-      "marketing"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "What You Can Expect As the Senior Product Marketing Manager for Zoom Revenue Accelerator, you will own the ICPs, narrative, and messaging frameworks that guide how Zoom's AI-powered revenue intelligence portfolio goes to market, spanning conversation...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-product-marketing-manager-zoom-1139471",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139471",
-    "published_at": "2026-12-23",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Sr. Product Marketing Manager",
-      "description": "What You Can Expect As the Senior Product Marketing Manager for Zoom Revenue Accelerator, you will own the ICPs, narrative, and messaging frameworks that guide how Zoom's AI-powered revenue intelligence portfolio goes to market, spanning conversation...",
-      "datePosted": "2026-12-23",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Zoom"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139471",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
     },
     "ai_relevant": true
   },
@@ -4770,120 +4794,6 @@
         "@type": "Country",
         "name": "USA"
       }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "principal-software-engineer-cloud-networking-vultr-usa-remoteok-1139450",
-    "slug": "principal-software-engineer-cloud-networking-vultr-usa-remoteok-1139450",
-    "title": "Principal Software Engineer Cloud Networking",
-    "seo_title": "Remote Principal Software Engineer Cloud Networking Job in USA | Robotics Jobs",
-    "seo_description": "Apply for a remote Principal Software Engineer Cloud Networking job at Vultr in USA. Explore RAG, AWS, programming and remote AI jobs.",
-    "company": {
-      "name": "Vultr",
-      "slug": "vultr",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "AWS",
-      "programming"
-    ],
-    "category": "Robotics",
-    "description_summary": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139450",
-    "published_at": "2026-12-23",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Principal Software Engineer Cloud Networking",
-      "description": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of...",
-      "datePosted": "2026-12-23",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Vultr"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139450",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "senior-staff-software-engineer-r14418-oportun-worldwide-remoteok-1139447",
-    "slug": "senior-staff-software-engineer-r14418-oportun-worldwide-remoteok-1139447",
-    "title": "Senior Staff Software Engineer (R14418)",
-    "seo_title": "Remote Senior Staff Software Engineer (R14418) Job | Data Science Jobs",
-    "seo_description": "Apply for a remote Senior Staff Software Engineer (R14418) job at Oportun in Worldwide. Explore Python, RAG, Kubernetes, AWS and remote AI jobs.",
-    "company": {
-      "name": "Oportun",
-      "slug": "oportun",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Asia",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "RAG",
-      "Kubernetes",
-      "AWS",
-      "programming"
-    ],
-    "category": "Data Science",
-    "description_summary": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139447",
-    "published_at": "2026-12-23",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Staff Software Engineer (R14418)",
-      "description": "Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a...",
-      "datePosted": "2026-12-23",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Oportun"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139447",
-      "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
   },
@@ -5340,60 +5250,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/networktigers-inc-senior-php-developer-ai-assisted-part-time-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "tax-advisory-ai-solutions-specialist-thomson-reuters-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-thomson-reuters-tax-advisory-ai-solutions-spe",
-    "slug": "tax-advisory-ai-solutions-specialist-thomson-reuters-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-thomson-reuters-tax-advisory-ai-solutions-spe",
-    "title": "Tax Advisory AI Solutions Specialist",
-    "seo_title": "Remote Tax Advisory AI Solutions Specialist Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Tax Advisory AI Solutions Specialist job at Thomson Reuters in Worldwide. Explore AWS, Product, Remote and remote AI jobs.",
-    "company": {
-      "name": "Thomson Reuters",
-      "slug": "thomson-reuters",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "AWS",
-      "Product",
-      "Remote"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "Headquarters: United States of America, Eagan, Minnesota Tax Advisory AI Solutions Specialist Job Description: Our mission is to transform the tax advisory profession and support our customers' success year-round, equipping them to be strategic business...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-    "published_at": "2026-12-22",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Tax Advisory AI Solutions Specialist",
-      "description": "Headquarters: United States of America, Eagan, Minnesota Tax Advisory AI Solutions Specialist Job Description: Our mission is to transform the tax advisory profession and support our customers' success year-round, equipping them to be strategic business...",
-      "datePosted": "2026-12-22",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Thomson Reuters"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/thomson-reuters-tax-advisory-ai-solutions-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
@@ -6791,6 +6647,60 @@
     "ai_relevant": true
   },
   {
+    "id": "mortgage-originator-no-experience-required-commercial-realty-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-commercial-realty-mortgage-originator",
+    "slug": "mortgage-originator-no-experience-required-commercial-realty-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-commercial-realty-mortgage-originator",
+    "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
+    "seo_title": "Remote Mortgage Originator NO EXPERIENCE REQUIRED Job | MLOps Jobs",
+    "seo_description": "Apply for a remote Mortgage Originator NO EXPERIENCE REQUIRED job at Commercial Realty in Worldwide. Explore RAG, Management and Finance, Remote and...",
+    "company": {
+      "name": "Commercial Realty",
+      "slug": "commercial-realty",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Remote",
+    "location_label": "Remote - Worldwide",
+    "remote_type": "remote",
+    "employment_type": "contract",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "Management and Finance",
+      "Remote"
+    ],
+    "category": "MLOps",
+    "description_summary": "Headquarters: Raleigh, North Carolina Job Description Job Description We are seeking a motivated, self-driven Mortgage Loan Originator to join our growing direct lending platform. This is an excellent opportunity for an experienced OR NO EXPERIENCED sales...",
+    "apply_url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "source": "weworkremotely",
+    "source_url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+    "published_at": "2026-12-09",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
+      "description": "Headquarters: Raleigh, North Carolina Job Description Job Description We are seeking a motivated, self-driven Mortgage Loan Originator to join our growing direct lending platform. This is an excellent opportunity for an experienced OR NO EXPERIENCED sales...",
+      "datePosted": "2026-12-09",
+      "employmentType": "CONTRACTOR",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Commercial Realty"
+      },
+      "directApply": false,
+      "url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "jobLocationType": "TELECOMMUTE"
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "inside-sales-contractor-credit-wellness-llc-worldwide-remotive-2086540",
     "slug": "inside-sales-contractor-credit-wellness-llc-worldwide-remotive-2086540",
     "title": "Inside Sales Contractor",
@@ -6998,7 +6908,7 @@
       "Remote"
     ],
     "category": "NLP",
-    "description_summary": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are Meowtel.com, the #1 cat-sitting...",
+    "description_summary": "Headquarters: Dover, DE URL: https://meowtel.com This position is now closed. Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are...",
     "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "source": "weworkremotely",
     "source_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -7010,7 +6920,7 @@
       "@context": "https://schema.org",
       "@type": "JobPosting",
       "title": "Community Specialist (Support & Social Media) - Remote",
-      "description": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are Meowtel.com, the #1 cat-sitting...",
+      "description": "Headquarters: Dover, DE URL: https://meowtel.com This position is now closed. Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin America & The Philippines About Us We are...",
       "datePosted": "2026-12-01",
       "employmentType": "FULL_TIME",
       "hiringOrganization": {
