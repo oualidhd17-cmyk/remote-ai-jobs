@@ -28,6 +28,13 @@
     "jobs_count": 5
   },
   {
+    "name": "Zscaler",
+    "slug": "zscaler",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
     "name": "Red Hat",
     "slug": "red-hat",
     "logo_url": null,
@@ -40,13 +47,6 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 3
-  },
-  {
-    "name": "Zscaler",
-    "slug": "zscaler",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
   },
   {
     "name": "Mirantis",
@@ -65,13 +65,6 @@
   {
     "name": "System One",
     "slug": "system-one",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "Reddit",
-    "slug": "reddit",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -105,8 +98,8 @@
     "jobs_count": 2
   },
   {
-    "name": "Crisis Connections",
-    "slug": "crisis-connections",
+    "name": "Hiver",
+    "slug": "hiver",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -198,6 +191,13 @@
   {
     "name": "SkyCell AG",
     "slug": "skycell-ag",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Reddit",
+    "slug": "reddit",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -415,13 +415,6 @@
   {
     "name": "Acrisure Mortgage LLC",
     "slug": "acrisure-mortgage-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Commercial Realty",
-    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
