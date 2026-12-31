@@ -11,7 +11,7 @@
     "slug": "crowdstrike",
     "logo_url": null,
     "website": null,
-    "jobs_count": 11
+    "jobs_count": 9
   },
   {
     "name": "Proxify AB",
@@ -28,15 +28,15 @@
     "jobs_count": 5
   },
   {
-    "name": "Vultr",
-    "slug": "vultr",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 4
-  },
-  {
     "name": "Red Hat",
     "slug": "red-hat",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 3
+  },
+  {
+    "name": "Vultr",
+    "slug": "vultr",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -51,13 +51,6 @@
   {
     "name": "Mirantis",
     "slug": "mirantis",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -112,6 +105,34 @@
     "jobs_count": 2
   },
   {
+    "name": "Crisis Connections",
+    "slug": "crisis-connections",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Fundingo",
+    "slug": "fundingo",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Robinhood",
+    "slug": "robinhood",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "ÅURA",
+    "slug": "aura",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Ad Hoc",
     "slug": "ad-hoc",
     "logo_url": null,
@@ -128,13 +149,6 @@
   {
     "name": "UV Cyber",
     "slug": "uv-cyber",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Diaconia LLC",
-    "slug": "diaconia-llc",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -170,13 +184,6 @@
   {
     "name": "SerpNames.com",
     "slug": "serpnames-com",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Stellar",
-    "slug": "stellar",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -247,6 +254,13 @@
   {
     "name": "Think Ahead",
     "slug": "think-ahead",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "NielsenIQ",
+    "slug": "nielseniq",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
