@@ -2,12 +2,17 @@
   {
     "name": "Worldwide",
     "slug": "worldwide",
-    "jobs_count": 71
+    "jobs_count": 74
   },
   {
     "name": "USA",
     "slug": "usa",
     "jobs_count": 44
+  },
+  {
+    "name": "UK",
+    "slug": "uk",
+    "jobs_count": 2
   },
   {
     "name": "Ireland",
@@ -17,11 +22,6 @@
   {
     "name": "Singapore",
     "slug": "singapore",
-    "jobs_count": 1
-  },
-  {
-    "name": "UK",
-    "slug": "uk",
     "jobs_count": 1
   }
 ]

@@ -11,7 +11,7 @@
     "slug": "crowdstrike",
     "logo_url": null,
     "website": null,
-    "jobs_count": 9
+    "jobs_count": 11
   },
   {
     "name": "Proxify AB",
@@ -28,15 +28,15 @@
     "jobs_count": 5
   },
   {
-    "name": "Zscaler",
-    "slug": "zscaler",
+    "name": "NVIDIA",
+    "slug": "nvidia",
     "logo_url": null,
     "website": null,
-    "jobs_count": 3
+    "jobs_count": 4
   },
   {
-    "name": "Red Hat",
-    "slug": "red-hat",
+    "name": "Zscaler",
+    "slug": "zscaler",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -49,15 +49,22 @@
     "jobs_count": 3
   },
   {
-    "name": "Mirantis",
-    "slug": "mirantis",
+    "name": "Samsara",
+    "slug": "samsara",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
   },
   {
-    "name": "NVIDIA",
-    "slug": "nvidia",
+    "name": "BrowserStack",
+    "slug": "browserstack",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 2
+  },
+  {
+    "name": "Mirantis",
+    "slug": "mirantis",
     "logo_url": null,
     "website": null,
     "jobs_count": 2
@@ -98,6 +105,13 @@
     "jobs_count": 2
   },
   {
+    "name": "POS+",
+    "slug": "pos",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Hiver",
     "slug": "hiver",
     "logo_url": null,
@@ -107,6 +121,13 @@
   {
     "name": "Fundingo",
     "slug": "fundingo",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "VetsEZ",
+    "slug": "vetsez",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -168,6 +189,13 @@
     "jobs_count": 1
   },
   {
+    "name": "Red Hat",
+    "slug": "red-hat",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "Salsify",
     "slug": "salsify",
     "logo_url": null,
@@ -191,13 +219,6 @@
   {
     "name": "SkyCell AG",
     "slug": "skycell-ag",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Reddit",
-    "slug": "reddit",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -282,34 +303,6 @@
   {
     "name": "Zoom",
     "slug": "zoom",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "BrowserStack",
-    "slug": "browserstack",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Hugging Face",
-    "slug": "hugging-face",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "OpsMill",
-    "slug": "opsmill",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "PetVet Care Centers",
-    "slug": "petvet-care-centers",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -415,6 +408,13 @@
   {
     "name": "Acrisure Mortgage LLC",
     "slug": "acrisure-mortgage-llc",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "Commercial Realty",
+    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
