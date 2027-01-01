@@ -28,6 +28,13 @@
     "jobs_count": 5
   },
   {
+    "name": "Zscaler",
+    "slug": "zscaler",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 4
+  },
+  {
     "name": "NVIDIA",
     "slug": "nvidia",
     "logo_url": null,
@@ -35,8 +42,8 @@
     "jobs_count": 4
   },
   {
-    "name": "Zscaler",
-    "slug": "zscaler",
+    "name": "Samsara",
+    "slug": "samsara",
     "logo_url": null,
     "website": null,
     "jobs_count": 3
@@ -47,20 +54,6 @@
     "logo_url": null,
     "website": null,
     "jobs_count": 3
-  },
-  {
-    "name": "Samsara",
-    "slug": "samsara",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
-  },
-  {
-    "name": "BrowserStack",
-    "slug": "browserstack",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 2
   },
   {
     "name": "Mirantis",
@@ -135,6 +128,13 @@
   {
     "name": "VetsEZ",
     "slug": "vetsez",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
+    "name": "BrowserStack",
+    "slug": "browserstack",
     "logo_url": null,
     "website": null,
     "jobs_count": 1
@@ -294,20 +294,6 @@
     "jobs_count": 1
   },
   {
-    "name": "Unisys",
-    "slug": "unisys",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Zoom",
-    "slug": "zoom",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "CDW",
     "slug": "cdw",
     "logo_url": null,
@@ -408,13 +394,6 @@
   {
     "name": "Acrisure Mortgage LLC",
     "slug": "acrisure-mortgage-llc",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Commercial Realty",
-    "slug": "commercial-realty",
     "logo_url": null,
     "website": null,
     "jobs_count": 1

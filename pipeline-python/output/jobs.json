@@ -192,6 +192,125 @@
     "ai_relevant": true
   },
   {
+    "id": "sr-manager-core-operations-samsara-usa-remoteok-1139615",
+    "slug": "sr-manager-core-operations-samsara-usa-remoteok-1139615",
+    "title": "Sr. Manager, Core Operations",
+    "seo_title": "Remote Sr. Manager, Core Operations Job in USA | Data Science Jobs",
+    "seo_description": "Apply for a remote Sr. Manager, Core Operations job at Samsara in USA. Explore SQL, RAG, Tableau, exec and remote AI jobs.",
+    "company": {
+      "name": "Samsara",
+      "slug": "samsara",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "SQL",
+      "RAG",
+      "Tableau",
+      "exec"
+    ],
+    "category": "Data Science",
+    "description_summary": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operationsâ¢ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-sr-manager-core-operations-samsara-1139615",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139615",
+    "published_at": "2026-12-31",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Sr. Manager, Core Operations",
+      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operationsâ¢ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their...",
+      "datePosted": "2026-12-31",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Samsara"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139615",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "account-executive-commercial-private-equity-zscaler-usa-remoteok-1139614",
+    "slug": "account-executive-commercial-private-equity-zscaler-usa-remoteok-1139614",
+    "title": "Account Executive, Commercial - Private Equity",
+    "seo_title": "Remote Account Executive, Commercial - Private Equity Job in USA | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Account Executive, Commercial - Private Equity job at Zscaler in USA. Explore LLM, RAG, AWS, Generative AI and remote AI jobs.",
+    "company": {
+      "name": "Zscaler",
+      "slug": "zscaler",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "intern",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "LLM",
+      "RAG",
+      "AWS",
+      "Generative AI",
+      "sales"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users,...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-account-executive-commercial-private-equity-zscaler-1139614",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139614",
+    "published_at": "2026-12-31",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Account Executive, Commercial - Private Equity",
+      "description": "Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users,...",
+      "datePosted": "2026-12-31",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "Zscaler"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139614",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "senior-advertising-account-executive-6sense-usa-remoteok-1139610",
     "slug": "senior-advertising-account-executive-6sense-usa-remoteok-1139610",
     "title": "Senior Advertising Account Executive",
@@ -2763,63 +2882,6 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
-    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
-    "title": "Applied AI Architect",
-    "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Tokyo, Japan",
-    "location_label": "Tokyo, Japan",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Tokyo, Japan"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
-    "published_at": "2026-12-28",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-28",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
     "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
     "title": "Applied AI Architect",
@@ -2877,11 +2939,11 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
-    "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
-    "title": "Applied AI Architect, Cyber",
-    "seo_title": "Remote Applied AI Architect, Cyber Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Cyber job at anthropic in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
+    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
+    "title": "Applied AI Architect",
+    "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
     "company": {
       "name": "anthropic",
       "slug": "anthropic",
@@ -2890,8 +2952,8 @@
     },
     "country": "Worldwide",
     "city": null,
-    "location": "Seoul, South Korea",
-    "location_label": "Seoul, South Korea",
+    "location": "Tokyo, Japan",
+    "location_label": "Tokyo, Japan",
     "remote_type": "hybrid",
     "employment_type": "internship",
     "experience_level": "intern",
@@ -2901,17 +2963,18 @@
     "salary_currency": null,
     "skills": [
       "Python",
+      "Machine Learning",
       "LLM",
       "RAG",
       "AWS",
       "Applied AI",
-      "Seoul, South Korea"
+      "Tokyo, Japan"
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
     "published_at": "2026-12-28",
     "expires_at": null,
     "quality_score": 75,
@@ -2919,7 +2982,7 @@
     "schema": {
       "@context": "https://schema.org",
       "@type": "JobPosting",
-      "title": "Applied AI Architect, Cyber",
+      "title": "Applied AI Architect",
       "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
       "datePosted": "2026-12-28",
       "employmentType": "INTERN",
@@ -2928,7 +2991,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
     },
     "ai_relevant": true
   },
@@ -2985,6 +3048,62 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
+    "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
+    "title": "Applied AI Architect, Cyber",
+    "seo_title": "Remote Applied AI Architect, Cyber Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Cyber job at anthropic in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Seoul, South Korea",
+    "location_label": "Seoul, South Korea",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Seoul, South Korea"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "published_at": "2026-12-28",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Cyber",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
     },
     "ai_relevant": true
   },
@@ -4861,172 +4980,6 @@
     "ai_relevant": true
   },
   {
-    "id": "associate-systems-admin-unisys-usa-remoteok-1139481",
-    "slug": "associate-systems-admin-unisys-usa-remoteok-1139481",
-    "title": "Associate Systems Admin",
-    "seo_title": "Remote Associate Systems Admin Job in USA | Robotics Jobs",
-    "seo_description": "Apply for a remote Associate Systems Admin job at Unisys in USA. Explore RAG, devops and remote AI jobs.",
-    "company": {
-      "name": "Unisys",
-      "slug": "unisys",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "entry",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "devops"
-    ],
-    "category": "Robotics",
-    "description_summary": "What success looks like in this role: Systems Administration Familiarity : Gain familiarity with systems administration concepts, practices, and methodologies. Standard Duties : Perform standard systems administration duties with guidance, including:...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139481",
-    "published_at": "2026-12-23",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Associate Systems Admin",
-      "description": "What success looks like in this role: Systems Administration Familiarity : Gain familiarity with systems administration concepts, practices, and methodologies. Standard Duties : Perform standard systems administration duties with guidance, including:...",
-      "datePosted": "2026-12-23",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Unisys"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139481",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "head-of-product-and-technology-finance-zoom-usa-remoteok-1139480",
-    "slug": "head-of-product-and-technology-finance-zoom-usa-remoteok-1139480",
-    "title": "Head of Product and Technology Finance",
-    "seo_title": "Remote Head of Product and Technology Finance Job in USA | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Head of Product and Technology Finance job at Zoom in USA. Explore product and remote AI jobs.",
-    "company": {
-      "name": "Zoom",
-      "slug": "zoom",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "product"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "What You Can Expect As Head of Product & Technology Finance, you will shape how Zoom invests more than $1B each year across product, engineering, security, DevOps and infrastructure. Day to day, you will partner with senior Product and Technology leaders on...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-product-and-technology-finance-zoom-1139480",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139480",
-    "published_at": "2026-12-23",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Head of Product and Technology Finance",
-      "description": "What You Can Expect As Head of Product & Technology Finance, you will shape how Zoom invests more than $1B each year across product, engineering, security, DevOps and infrastructure. Day to day, you will partner with senior Product and Technology leaders on...",
-      "datePosted": "2026-12-23",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Zoom"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139480",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      }
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "associate-technical-program-manager-browserstack-worldwide-remoteok-1139479",
-    "slug": "associate-technical-program-manager-browserstack-worldwide-remoteok-1139479",
-    "title": "Associate Technical Program Manager",
-    "seo_title": "Remote Associate Technical Program Manager Job | Robotics Jobs",
-    "seo_description": "Apply for a remote Associate Technical Program Manager job at BrowserStack in Worldwide. Explore RAG, exec and remote AI jobs.",
-    "company": {
-      "name": "BrowserStack",
-      "slug": "browserstack",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Asia",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "exec"
-    ],
-    "category": "Robotics",
-    "description_summary": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-associate-technical-program-manager-browserstack-1139479",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139479",
-    "published_at": "2026-12-23",
-    "expires_at": null,
-    "quality_score": 85,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Associate Technical Program Manager",
-      "description": "Who are we and what do we do? BrowserStack is the worldâs leading cloud-based software testing platform, empowering over 50,000 customersâincluding Amazon, Microsoft, Meta, and Googleâto deliver high-quality software at speed. Founded in 2011 by Ritesh...",
-      "datePosted": "2026-12-23",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "BrowserStack"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139479",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "client-executive-phoenix-az-cdw-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-cdw-client-executive-phoenix-az",
     "slug": "client-executive-phoenix-az-cdw-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-cdw-client-executive-phoenix-az",
     "title": "Client Executive - Phoenix, AZ",
@@ -6679,60 +6632,6 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497045008",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "mortgage-originator-no-experience-required-commercial-realty-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-commercial-realty-mortgage-originator",
-    "slug": "mortgage-originator-no-experience-required-commercial-realty-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-commercial-realty-mortgage-originator",
-    "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
-    "seo_title": "Remote Mortgage Originator NO EXPERIENCE REQUIRED Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Mortgage Originator NO EXPERIENCE REQUIRED job at Commercial Realty in Worldwide. Explore RAG, Management and Finance, Remote and...",
-    "company": {
-      "name": "Commercial Realty",
-      "slug": "commercial-realty",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "contract",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Management and Finance",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: Raleigh, North Carolina Job Description Job Description We are seeking a motivated, self-driven Mortgage Loan Originator to join our growing direct lending platform. This is an excellent opportunity for an experienced OR NO EXPERIENCED sales...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "published_at": "2026-12-09",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Mortgage Originator NO EXPERIENCE REQUIRED",
-      "description": "Headquarters: Raleigh, North Carolina Job Description Job Description We are seeking a motivated, self-driven Mortgage Loan Originator to join our growing direct lending platform. This is an excellent opportunity for an experienced OR NO EXPERIENCED sales...",
-      "datePosted": "2026-12-09",
-      "employmentType": "CONTRACTOR",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Commercial Realty"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/commercial-realty-mortgage-originator-no-experience-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
