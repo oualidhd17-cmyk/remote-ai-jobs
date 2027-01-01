@@ -105,6 +105,13 @@
     "jobs_count": 2
   },
   {
+    "name": "6sense",
+    "slug": "6sense",
+    "logo_url": null,
+    "website": null,
+    "jobs_count": 1
+  },
+  {
     "name": "POS+",
     "slug": "pos",
     "logo_url": null,
@@ -280,13 +287,6 @@
     "jobs_count": 1
   },
   {
-    "name": "NielsenIQ",
-    "slug": "nielseniq",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
     "name": "eBay",
     "slug": "ebay",
     "logo_url": null,
@@ -450,13 +450,6 @@
   {
     "name": "Expensify",
     "slug": "expensify",
-    "logo_url": null,
-    "website": null,
-    "jobs_count": 1
-  },
-  {
-    "name": "Sanctuary Computer",
-    "slug": "sanctuary-computer",
     "logo_url": null,
     "website": null,
     "jobs_count": 1

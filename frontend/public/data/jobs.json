@@ -192,6 +192,63 @@
     "ai_relevant": true
   },
   {
+    "id": "senior-advertising-account-executive-6sense-usa-remoteok-1139610",
+    "slug": "senior-advertising-account-executive-6sense-usa-remoteok-1139610",
+    "title": "Senior Advertising Account Executive",
+    "seo_title": "Remote Senior Advertising Account Executive Job in USA | MLOps Jobs",
+    "seo_description": "Apply for a remote Senior Advertising Account Executive job at 6sense in USA. Explore RAG, sales and remote AI jobs.",
+    "company": {
+      "name": "6sense",
+      "slug": "6sense",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "USA",
+    "city": null,
+    "location": "US Only",
+    "location_label": "Remote - USA",
+    "remote_type": "remote",
+    "employment_type": "full-time",
+    "experience_level": "senior",
+    "visa_sponsorship": false,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "RAG",
+      "sales"
+    ],
+    "category": "MLOps",
+    "description_summary": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.Â We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and...",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-advertising-account-executive-6sense-1139610",
+    "source": "remoteok",
+    "source_url": "https://remoteok.com/remote-jobs/1139610",
+    "published_at": "2026-12-31",
+    "expires_at": null,
+    "quality_score": 85,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Senior Advertising Account Executive",
+      "description": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency.Â We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and...",
+      "datePosted": "2026-12-31",
+      "employmentType": "FULL_TIME",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "6sense"
+      },
+      "directApply": false,
+      "url": "https://remoteok.com/remote-jobs/1139610",
+      "jobLocationType": "TELECOMMUTE",
+      "applicantLocationRequirements": {
+        "@type": "Country",
+        "name": "USA"
+      }
+    },
+    "ai_relevant": true
+  },
+  {
     "id": "customer-implementation-analyst-pos-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-pos-customer-implementation-analyst",
     "slug": "customer-implementation-analyst-pos-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-pos-customer-implementation-analyst",
     "title": "Customer Implementation Analyst",
@@ -4746,73 +4803,6 @@
     "ai_relevant": true
   },
   {
-    "id": "senior-research-analyst-nielseniq-usa-remoteok-1139477",
-    "slug": "senior-research-analyst-nielseniq-usa-remoteok-1139477",
-    "title": "Senior Research Analyst",
-    "seo_title": "Remote Senior Research Analyst Job in USA | Robotics Jobs",
-    "seo_description": "Apply for a remote Senior Research Analyst job at NielsenIQ in USA. Explore AWS, customer support and remote AI jobs.",
-    "company": {
-      "name": "NielsenIQ",
-      "slug": "nielseniq",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "USA",
-    "city": null,
-    "location": "US Only",
-    "location_label": "Remote - USA",
-    "remote_type": "remote",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": 58100,
-    "salary_max": 74100,
-    "salary_currency": "USD",
-    "skills": [
-      "AWS",
-      "customer support"
-    ],
-    "category": "Robotics",
-    "description_summary": "Company Description Location: US-Remote, must be based in US at time of application. Â About this jobÂ Innovation matters. With best-in-class research and predictive analytical tools, BASES is at the core of our client's new product ideas, product messaging...",
-    "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-research-analyst-nielseniq-1139477",
-    "source": "remoteok",
-    "source_url": "https://remoteok.com/remote-jobs/1139477",
-    "published_at": "2026-12-23",
-    "expires_at": null,
-    "quality_score": 100,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Senior Research Analyst",
-      "description": "Company Description Location: US-Remote, must be based in US at time of application. Â About this jobÂ Innovation matters. With best-in-class research and predictive analytical tools, BASES is at the core of our client's new product ideas, product messaging...",
-      "datePosted": "2026-12-23",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "NielsenIQ"
-      },
-      "directApply": false,
-      "url": "https://remoteok.com/remote-jobs/1139477",
-      "jobLocationType": "TELECOMMUTE",
-      "applicantLocationRequirements": {
-        "@type": "Country",
-        "name": "USA"
-      },
-      "baseSalary": {
-        "@type": "MonetaryAmount",
-        "currency": "USD",
-        "value": {
-          "@type": "QuantitativeValue",
-          "minValue": 58100,
-          "maxValue": 74100,
-          "unitText": "YEAR"
-        }
-      }
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "senior-linux-security-engineer-ebay-usa-remoteok-1139484",
     "slug": "senior-linux-security-engineer-ebay-usa-remoteok-1139484",
     "title": "Senior Linux Security Engineer",
@@ -6026,7 +6016,7 @@
     "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008",
     "published_at": "2026-12-17",
     "expires_at": null,
-    "quality_score": 95,
+    "quality_score": 85,
     "status": "published",
     "schema": {
       "@context": "https://schema.org",
@@ -6088,7 +6078,7 @@
     "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5455618008",
     "published_at": "2026-12-17",
     "expires_at": null,
-    "quality_score": 95,
+    "quality_score": 85,
     "status": "published",
     "schema": {
       "@context": "https://schema.org",
@@ -6155,7 +6145,7 @@
     "source_url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
     "published_at": "2026-12-17",
     "expires_at": null,
-    "quality_score": 85,
+    "quality_score": 75,
     "status": "published",
     "schema": {
       "@context": "https://schema.org",
@@ -6213,7 +6203,7 @@
     "source_url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
     "published_at": "2026-12-17",
     "expires_at": null,
-    "quality_score": 85,
+    "quality_score": 75,
     "status": "published",
     "schema": {
       "@context": "https://schema.org",
@@ -6267,7 +6257,7 @@
     "source_url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
     "published_at": "2026-12-17",
     "expires_at": null,
-    "quality_score": 85,
+    "quality_score": 75,
     "status": "published",
     "schema": {
       "@context": "https://schema.org",
@@ -7084,60 +7074,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/expensify-customer-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "head-of-technology-sanctuary-computer-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-sanctuary-computer-head-of-technology-1",
-    "slug": "head-of-technology-sanctuary-computer-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-sanctuary-computer-head-of-technology-1",
-    "title": "Head of Technology",
-    "seo_title": "Remote Head of Technology Job | Data Science Jobs",
-    "seo_description": "Apply for a remote Head of Technology job at Sanctuary Computer in Worldwide. Explore RAG, Full-Stack Programming, Remote and remote AI jobs.",
-    "company": {
-      "name": "Sanctuary Computer",
-      "slug": "sanctuary-computer",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "intern",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Full-Stack Programming",
-      "Remote"
-    ],
-    "category": "Data Science",
-    "description_summary": "Headquarters: New York City URL: https://sanctuary.computer We are hiring a Head of Technology for the garden3d creative collective, to lead engineering at Sanctuary Computer and garden3d in the era of agentic computer code. Original job posting link...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "published_at": "2026-11-16",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Head of Technology",
-      "description": "Headquarters: New York City URL: https://sanctuary.computer We are hiring a Head of Technology for the garden3d creative collective, to lead engineering at Sanctuary Computer and garden3d in the era of agentic computer code. Original job posting link...",
-      "datePosted": "2026-11-16",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Sanctuary Computer"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/sanctuary-computer-head-of-technology-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
