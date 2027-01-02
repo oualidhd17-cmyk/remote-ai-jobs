@@ -3063,63 +3063,6 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
-    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
-    "title": "Applied AI Architect",
-    "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
-    "company": {
-      "name": "anthropic",
-      "slug": "anthropic",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Tokyo, Japan",
-    "location_label": "Tokyo, Japan",
-    "remote_type": "hybrid",
-    "employment_type": "internship",
-    "experience_level": "intern",
-    "visa_sponsorship": true,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "Python",
-      "Machine Learning",
-      "LLM",
-      "RAG",
-      "AWS",
-      "Applied AI",
-      "Tokyo, Japan"
-    ],
-    "category": "AI Engineering",
-    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
-    "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
-    "published_at": "2026-12-28",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Applied AI Architect",
-      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-      "datePosted": "2026-12-28",
-      "employmentType": "INTERN",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "anthropic"
-      },
-      "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
-    },
-    "ai_relevant": true
-  },
-  {
     "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
     "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5476577008",
     "title": "Applied AI Architect",
@@ -3177,11 +3120,11 @@
     "ai_relevant": true
   },
   {
-    "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
-    "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
-    "title": "Applied AI Architect, Cyber",
-    "seo_title": "Remote Applied AI Architect, Cyber Job | AI Engineering Jobs",
-    "seo_description": "Apply for a remote Applied AI Architect, Cyber job at anthropic in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "id": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
+    "slug": "applied-ai-architect-anthropic-worldwide-greenhouse-anthropic-5509643008",
+    "title": "Applied AI Architect",
+    "seo_title": "Remote Applied AI Architect Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect job at anthropic in Worldwide. Explore Python, Machine Learning, LLM, RAG and remote AI jobs.",
     "company": {
       "name": "anthropic",
       "slug": "anthropic",
@@ -3190,8 +3133,8 @@
     },
     "country": "Worldwide",
     "city": null,
-    "location": "Seoul, South Korea",
-    "location_label": "Seoul, South Korea",
+    "location": "Tokyo, Japan",
+    "location_label": "Tokyo, Japan",
     "remote_type": "hybrid",
     "employment_type": "internship",
     "experience_level": "intern",
@@ -3201,17 +3144,18 @@
     "salary_currency": null,
     "skills": [
       "Python",
+      "Machine Learning",
       "LLM",
       "RAG",
       "AWS",
       "Applied AI",
-      "Seoul, South Korea"
+      "Tokyo, Japan"
     ],
     "category": "AI Engineering",
     "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
-    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
     "source": "greenhouse",
-    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
     "published_at": "2026-12-28",
     "expires_at": null,
     "quality_score": 75,
@@ -3219,7 +3163,7 @@
     "schema": {
       "@context": "https://schema.org",
       "@type": "JobPosting",
-      "title": "Applied AI Architect, Cyber",
+      "title": "Applied AI Architect",
       "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
       "datePosted": "2026-12-28",
       "employmentType": "INTERN",
@@ -3228,7 +3172,7 @@
         "name": "anthropic"
       },
       "directApply": false,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008"
     },
     "ai_relevant": true
   },
@@ -3285,6 +3229,62 @@
       },
       "directApply": false,
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507447008"
+    },
+    "ai_relevant": true
+  },
+  {
+    "id": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
+    "slug": "applied-ai-architect-cyber-anthropic-worldwide-greenhouse-anthropic-5507449008",
+    "title": "Applied AI Architect, Cyber",
+    "seo_title": "Remote Applied AI Architect, Cyber Job | AI Engineering Jobs",
+    "seo_description": "Apply for a remote Applied AI Architect, Cyber job at anthropic in Worldwide. Explore Python, LLM, RAG, AWS and remote AI jobs.",
+    "company": {
+      "name": "anthropic",
+      "slug": "anthropic",
+      "logo_url": null,
+      "website": null
+    },
+    "country": "Worldwide",
+    "city": null,
+    "location": "Seoul, South Korea",
+    "location_label": "Seoul, South Korea",
+    "remote_type": "hybrid",
+    "employment_type": "internship",
+    "experience_level": "intern",
+    "visa_sponsorship": true,
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "skills": [
+      "Python",
+      "LLM",
+      "RAG",
+      "AWS",
+      "Applied AI",
+      "Seoul, South Korea"
+    ],
+    "category": "AI Engineering",
+    "description_summary": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "source": "greenhouse",
+    "source_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008",
+    "published_at": "2026-12-28",
+    "expires_at": null,
+    "quality_score": 75,
+    "status": "published",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": "JobPosting",
+      "title": "Applied AI Architect, Cyber",
+      "description": "About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy...",
+      "datePosted": "2026-12-28",
+      "employmentType": "INTERN",
+      "hiringOrganization": {
+        "@type": "Organization",
+        "name": "anthropic"
+      },
+      "directApply": false,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507449008"
     },
     "ai_relevant": true
   },
@@ -6183,60 +6183,6 @@
       },
       "directApply": false,
       "url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "jobLocationType": "TELECOMMUTE"
-    },
-    "ai_relevant": true
-  },
-  {
-    "id": "mortgage-originator-team-leader-remote-mortgage-and-beyond-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-mortgage-and-beyond-mortgage-originator",
-    "slug": "mortgage-originator-team-leader-remote-mortgage-and-beyond-worldwide-weworkremotely-https-weworkremotely-com-remote-jobs-mortgage-and-beyond-mortgage-originator",
-    "title": "Mortgage Originator - Team Leader - Remote",
-    "seo_title": "Remote Mortgage Originator - Team Leader - Remote Job | MLOps Jobs",
-    "seo_description": "Apply for a remote Mortgage Originator - Team Leader - Remote job at Mortgage and Beyond in Worldwide. Explore RAG, Management and Finance, Remote and...",
-    "company": {
-      "name": "Mortgage and Beyond",
-      "slug": "mortgage-and-beyond",
-      "logo_url": null,
-      "website": null
-    },
-    "country": "Worldwide",
-    "city": null,
-    "location": "Remote",
-    "location_label": "Remote - Worldwide",
-    "remote_type": "remote",
-    "employment_type": "full-time",
-    "experience_level": "senior",
-    "visa_sponsorship": false,
-    "salary_min": null,
-    "salary_max": null,
-    "salary_currency": null,
-    "skills": [
-      "RAG",
-      "Management and Finance",
-      "Remote"
-    ],
-    "category": "MLOps",
-    "description_summary": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales,...",
-    "apply_url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "source": "weworkremotely",
-    "source_url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-    "published_at": "2026-12-17",
-    "expires_at": null,
-    "quality_score": 75,
-    "status": "published",
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "JobPosting",
-      "title": "Mortgage Originator - Team Leader - Remote",
-      "description": "Headquarters: Dallas, Texas Job Description Job Description As a Team Lead: Learn to be a \"Business Owner\" - Recruit and inspire your Mortgage \"Team\" (with support and guidance) Help train and coach self-sourcing loan officers in prospecting, sales,...",
-      "datePosted": "2026-12-17",
-      "employmentType": "FULL_TIME",
-      "hiringOrganization": {
-        "@type": "Organization",
-        "name": "Mortgage and Beyond"
-      },
-      "directApply": false,
-      "url": "https://weworkremotely.com/remote-jobs/mortgage-and-beyond-mortgage-originator-team-leader-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
       "jobLocationType": "TELECOMMUTE"
     },
     "ai_relevant": true
